@@ -2,942 +2,942 @@
 
 ## Razděl 1
 
-1 Na početku bylo Slovo, i to Slovo bylo u Boga, i Bogom bylo Slovo. 
-2 To bylo na početku u Boga.
-3 Vse čto stalo se, stalo se črěz Slovo, i bez Njego ničto ne stalo se, čto stalo se.
-4 V Njem byl život, i život byl to světlo ljudsko.
-5 I to světlo světi v mraku, ale mrak jego ne objel.
-6 Byl člověk poslany od Boga, ktoromu ime bylo Joan.
-7 On prišel na svědočstvo, daby svědčil o tom světlu, daby črěz njego vsi uvěrili.
-8 Ne byl on to světlo, ale prišel, daby svědčil o tom světlu.
-9 Bylo istinno světlo, ktoro osvěča každogo člověka, ktory prihodi na svět.
-10 Na světu byl, i svět črěz Njego učinjeny jest; ale Jego svět ne poznal.
-11 K svojej vlastnosti prišel, ale Jego vlastni Jego ne prijeli.
-12 Vsim, ktori Jego prijeli, dal tu moč, daby se stali synami Božjimi, to jest tym, ktori věret v Jego ime.
-13 Ktori ne od krvi, ne od voli těla, ne od volji muža, ale od Boga narodženi sut.
-14 I to Slovo tělom se stalo, i žilo medžu nami, i jesmo viděli jego slavu, slavu Jednorodnogo od Otca, polno milosti i pravdy.
-15 Joan svědčil o Njem, i rěkl glasno: On Jest tym, o ktorom pověděl: Ktory poslě mně prijde, stal se prěd mnoju; ibo byl prvy. 
-16 I iz Njego polnosti vsi jesmo prijeli i lasku za lasku.
-17 Ibo zakon črěz Mojzesa jest dany, a laska i pravda črěz Jesusa Hristosa stala se.
-18 Boga nikto nikogda ne viděl: Jednorodny Syn, ktory jest v lonu Otcevskom, nam pověděl.
-19 A to jest svědočstvo Joana: poslali Židi iz Jerusalema svečenniki i Leviti, daby jego se spytali: Kto ty jesi?
-20 I vyznaval, a ne odrěkl, a vyznaval, da ja ne jesm Hristos.
-21 I spytali jego: Čto že ty? Ty jesi Ilija? A on rěkl: Ne jesm. A oni: Prorok ty? i odgovoril: Ne jesm.
-22 Rěkli jemu tako: Kto že ty jesi, da byhmo odgovor dali tym, ktori nas poslali? Čto povědaš o sobě?
-23 Rěkl: Ja jesm glasom, ktory kriči na pustynji: gotovite put Gospodina, kako pověděl prorok Izaja.
-24 A ti, ktori byli poslani, byli od farisejev.
-25 I spytali jego i rěkli jemu: Čemu že ty krestiš, jestli ty ne jesi Hristos, ne Ilija, ne prorok?
-26 Odgovoril jim Joan: Ja krešču vodoju; ale posrěd vas stoji Toj, ktorogo vy ne znajete.
-27 Toj jest, ktory poslě mně prijde, ktory prěd mnoju byl, ktoromu ja ne jesm godny, dabyh razvezal obuvi Jego.
+1 Na početku (~načelu) bylo Slovo, i Slovo bylo u Boga, i Bogom bylo Slovo.
+2 To bylo na početku (~načelu) u Boga.
+3 Vse stalo se črěz (~prěz) Njego, i bez Njego ničto ne stalo se, čto stalo se.
+4 V Njem byl život (~žitje), i život (~žitje) byl světlo ljudij.
+5 I světlo světi v mraku, a mrak jego ne objel.
+6 Byl člověk poslany od Boga, ktoromu (~kojemu) bylo ime Joan.
+7 On prišel na svědočstvo, daby svědčil o světlu, daby vsi črěz (~prěz) njego uvěrili.
+8 On ne byl světlo, ale prišel, daby svědčil o světlu.
+9 Bylo istinno světlo, ktoro (~koje) osvětljaje vsakogo člověka, prihodečego na toj svět.
+10 Na světu byl, i svět črěz (~prěz) Njego stal se, a svět Jego ne poznal.
+11 Prišel v Svoje, a Svoji Jego ne prijeli.
+12 A vsim, ktori (~koji) Jego prijeli, dal vlast stati se synami Božjimi, tym, ktori (~koji) věret v Jego ime,
+13 ktori (~koji) ne iz krvi, ni iz volje tělesnoj, ni iz volje muža, ale iz Boga sut rodženi.
+14 I Slovo stalo se tělom i prěbyvalo medžu nami. I jesmo viděli Jego slavu, slavu kako Jedinorodnogo (~jedinogo rodženogo) od Otca, polnogo milosti (~łaski[pl]) i pravdy (~istiny).
+15 Joan svědči o Njem i kriči, govoreči: To jest Toj, o ktorom (~kojem) jesm rěkl: Ktory (~koj) prijde za mnoju, stal se prěd mnoju, ibo (~zatože) byl prěd mnoju.
+16 I iz Jego polnosti (~obilja) my vsi jesmo prijeli, i milost (~łaskę[pl]) za milost (~łaskę[pl]).
+17 Ibo (~zatože) zakon (~prawo[pl]) byl dany črěz (~prěz) Mojzesa, a milost (~łaska[pl]) i pravda (~istina) stala se črěz (~prěz) Jesusa Hristosa.
+18 Boga nikto nikogda ne viděl. Jedinorodny (~jedini rodženy) Syn, ktory (~koj) jest v lonu Otca, On objavil.
+19 I to jest svědočstvo Joana, kogda Židi (~Jevreji) poslali iz Jerusalema kaplanov i Levitov k njemu, daby jego pytali (~sprosili[ru]): Kto (~koj) ty jesi?
+20 I on priznal i ne odrěkl se, i priznal: Ja ne jesm Hristos.
+21 I pytali (~sprosili[ru]) jego: Čto že togda? Ty jesi Ilija? I rěkl: Ne jesm. Ty jesi prorok? I odgovoril (~odpověděl): Ne.
+22 Togda jemu rěkli: Kto (~koj) jesi? Dabyhmo dali odgovor (~odpověd) tym, ktori (~koji) nas poslali. Čto govoriš o samom sobě?
+23 Rěkl: Ja jesm glas zovučego na pustynji: Izpravite put (~stežku) Gospodnji, kako rěkl prorok Izaja.
+24 A ti, ktori (~koji) byli poslani, byli iz farisejev.
+25 I pytali (~sprosili[ru]) jego i rěkli jemu: Čemu že krestiš, jestli ty ne jesi Hristos, ni Ilija, ni prorok?
+26 Joan jim odgovoril (~odpověděl), govoreči: Ja krešču vodoju, ale posrěd vas stoji Toj, ktorogo (~kojego) vy ne znajete.
+27 To jest Toj, ktory (~koj) prijde za mnoju, ktory (~koj) stal se prěd mnoju. Ja ne jesm dostojen razvezati remenjev na Jego sandalah.
 28 To se stalo v Betaniji za Jordanom, kde Joan krestil.
-29 A zautra uzrěl Joan Jesusa idučego k njemu, i rěkl: Vot Baranok Božji, ktory gladi grěh světa.
-30 Toj jest, o ktorom ja pověděl, da ide za mnoju Muž, ktory stal se prěd mnoju; ibo byl prvy.
-31 Jesm jego ne znal, no on byl objavjeny Izraelu, tomu ja prišel krestiti vodoju.
-32 I svědčil Joan: Jesm viděl Duha shodečego kako golub s neba, i ostal se na Njem.
-33 Jesm Jego ne znal. No Toj, ktory poslal mene krestiti vodoju, rěkl mně: Na kogo bys viděl Duha shodečego i ostavšego se na Njem, On jest Tym, ktory kresti Duhom Svetym.
-34 I jesm viděl i svědčil, da on jest Synom Božjem.
-35 Zautra snova stal Joan tam i dva jego učenikov.
-36 I viděvši Jesusa idučego, rěkl: Vot Baranok Božji.
-37 I slyšali to jego oba učenikov, i šli za Jesusom.
-38 I obrativši se Jesus i uviděvši jih za soboju iduči, rěkl jim: Čego iščete? A oni Jemu rěkli: Rabi! (to jest: Učitelj), kde živeš?
-39 Rěkl jim: Pojdite i ogledajte. Prišli i viděli, kde žil, i ostali pri Njem ovogo dnja; bylo okolo desetoj časiny.
-40 A byl Andrej, brat Simona Petra, jedin iz dvoh, ktori to slyšali od Joana, i šli za Njim.
-41 On najprvo strětl Simona, brata svojego, i rěkl jemu: Jesmo našli Mesijasa, (to jest Hristosa).
-42 I privedl go do Jesusa. A pogledavši na njego Jesus, rěkl: Ty jesi Simon, syn Joana; ty budeš nazyvany Kefas, to jest Petr.
-43 A zautra htěl Jesus pojdti do Galileje, i našel Filipa i rěkl jemu: Pojdi za Mnoju.
-44 A Filip byl iz Betsaidy, iz grada Andreja i Petra.
-45 Filip našel Natanaela i rěkl jemu: Jesmo našli Ovogo, o ktorom pisal Mojzes v zakonu i proroki - Jesusa, Syna Josefa, iz Nazareta.
-46 I rěkl jemu Natanael: Či može iz Nazareta byti něčto dobro? Rěkl jemu Filip: Pojdi, i ogledaj!
-47 Viděvši Jesus Natanaela kak prihodil k Njemu, rěkl o njem: Vot istinno Izraelec, v ktorom ne jest prědavstva.
-48 Rěkl jemu Natanael: Odkud mene znaš? Odgovoril Jesus i rěkl jemu: Skorěje než tebe Filip prizval, kogda jesi byl pod figoju, Jesm viděl tebe.
-49 Odgovoril Natanael i rěkl Jemu: Učitelju! Ty jesi Synom Božjem, ty jesi Kraljem izraelskym.
-50 Odgovoril Jesus i rěkl jemu: Jesm tobě že rěkl: Jesm viděl tebe pod figoju. Večše věčij nad tym uzriš.
-51 I rěkl jemu: Istinno, istinno govorju vam: Od togo času uzrite nebo otvorjeno i angeli Božje vstupajuče i shodivše na Syna Člověčskogo.
+29 Na drugy denj uviděl Joan Jesusa, kako ide k njemu, i rěkl: Gledajte, Baranok Božji, gledajte, Toj, ktory (~koj) bere grěh světa.
+30 To jest Toj, o ktorom (~kojem) jesm rěkl: Za mnoju ide muž, ktory (~koj) stal se prěd mnoju, ibo (~zatože) byl prěd mnoju.
+31 I ja Jego ne znal, ale daby byl objavjeny Izraelu, zato jesm prišel krestiti vodoju.
+32 I Joan svědčil, govoreči: Jesm viděl Duha, ktory (~koj) shodil kako golubica s neba i ostal na Njem.
+33 I ja Jego ne znal, ale Toj, ktory (~koj) mene poslal krestiti vodoju, rěkl mi: Na kogo (~kojego) uvidiš Duha shodečego i ostavajučego na Njem, to jest Toj, ktory (~koj) kresti Duhom Svetym.
+34 I ja jesm viděl i svědčil, da (~že) On jest Syn Božji.
+35 Na drugy denj snova stojal tam Joan i dva iz jego učenikov.
+36 I pogledavši na Jesusa, kako ide, rěkl: Gledajte, Baranok Božji.
+37 I oba učeniki slyšali jego tako govorečego i pošli za Jesusom.
+38 A Jesus obrativši se i uviděvši, da (~že) idut za Njim, rěkl jim: Čego iščete (~probujete najdti)? Oni Jemu rěkli: Rabbi (to jest, prěvodženo: Učitelju), kde živeš?
+39 Rěkl jim: Pojdite i pogledajte. Prišli i uviděli, kde žive, i ostali u Njego v toj denj. A bylo okolo desetoj časiny.
+40 Andrej, brat Simona Petra, byl jedin iz dvoh, ktori (~koji) to slyšali od Joana i pošli za Njim.
+41 On najprvo našel svojego brata Simona i rěkl jemu: Jesmo našli Mesijasa (to jest, prěvodženo: Hristos).
+42 I privedl jego k Jesusu. A Jesus pogledal na njego i rěkl: Ty jesi Simon, syn Jony; ty budeš nazyvany Kefas, to jest, prěvodženo: Petr.
+43 Na drugy denj htěl (~iskal[bg]) idti do Galileje i našel Filipa. I rěkl jemu Jesus: Pojdi za Mnoju.
+44 A Filip byl iz Betsaidy, iz grada (~města[cs,sk]) Andreja i Petra.
+45 Filip našel Natanaela i rěkl jemu: Jesmo našli Togo, o ktorom (~kojem) pisal Mojzes v zakonu (~prawie[pl]) i proroki: Jesusa, syna Josefa, iz Nazareta.
+46 I rěkl jemu Natanael: Či (~li) može iz Nazareta byti něčto dobrogo? Rěkl jemu Filip: Pojdi i pogledaj.
+47 Jesus uviděl Natanaela, kako ide k Njemu, i rěkl o njem: Gledajte, istinny Izraelec, v ktorom (~kojem) ne jest obmana.
+48 Rěkl Jemu Natanael: Odkud mene znaješ? Jesus odgovoril (~odpověděl) i rěkl jemu: Prěd tym, kako tebe Filip pozval, kogda jesi byl pod figovym drěvom, jesm tebe viděl.
+49 Natanael Jemu odgovoril (~odpověděl) i rěkl: Rabbi (~Učitelju), Ty jesi Syn Božji, Ty jesi kralj Izraela.
+50 Jesus odgovoril (~odpověděl) i rěkl jemu: Zatože (~ibo) jesm tobě rěkl: Viděl jesm tebe pod figovym drěvom, věriš. Večše od togo uvidiš.
+51 I rěkl jemu: Istinno, istinno govorju vam: Uvidite odkryto nebo i angelov Božjih vozhodečih i shodečih na Syna Člověčskogo.
 
 ## Razděl 2
 
-1 A tretjego dnja byla svatba v Kaně Galilejskoj, i tam byla mati Jesusa.
-2 Byli pozvani Jesus i Jego učeniki na ovu svatbu.
-3 A kogdy ne bylo vina, rěkla mati Jesusa Jemu: Vina ne imajut.
-4 Rěkl jej Jesus: Čto ja imam s toboju, ženo? Ješče ne došla Moja časina.
-5 Rěkla Jego mati slugam: Čto vam rěkl, učinite.
-6 Tam bylo šest kamennyh džbanov, postavjenyh po židovskom obyčaju očiščenja, v ktoryh každy imal dva ili tri vědra.
-7 Rěkl jim Jesus: Napolnite džbany vodoju; i napolnili je do vrha.
-8 Togda jim rěkl: Načrpajte nyně (~ tutčas) i donesite staršemu svatby. I donesli.
-9 A kogdy starši svatby degustoval vodu, ktora stala se vinom (a ne znal, odkud jest; ale slugi znali, ktori črpali vodu), kazal do sebe starši mladoženiha;
-10 I rěkl jemu: Každy člověk najprvo vozme dobro vino, a kogdy se napijut, togda gorše; a ty dobro vino shranil do sego vrěmene.
-11 Toj početok čudes učinil Jesus v Kaně Galilejskoj, i objavil Svoju Slavu; i uvěrili v Njego Jego učeniki.
-12 Potom stupil do Kafarnauma, on i mati Jego i brati Jego i učeniki Jego, i žili tam několiko dnjev.
-13 A blizko byla židovska Pasha; i vstupil Jesus do Jerusalema.
-14 I našel v svetilišču tyh, ktori prodavali voli i ovce i golubi, i tyh, ktori trgovali s pěnezami.
-15 A učinil bič iz vezala, vsih izgnal iz svetilišča, i ovce i voli: a tym, ktori trgovali s pěnezami, pěnezy razsypal i stoly povratil;
-16 A tym, ktori golubi prodavali, rěkl: Iznesite to odtud, a ne činite doma Otca Mojego domom kupca.
-17 I vozpametali sobě učeniki Jego, že jest napisano: Usrdnost doma Tvojego sje Mene.
-18 Togda odgovorili Židi i rěkli Jemu: Kaky znak nam pokažeš, da to činiš?
-19 Odgovoril Jesus i rěkl jim: Razvalite to svetilišče, a vo trěh dnjah postavju ju.
-20 Rěkli togdy Židi: Četyrideset i šest let strojili to svetilišče, a Ty ju vo trěh dnjah postaviš?
-21 Ale On govoril o svetilišču Těla Svojego.
-22 Kogda vozkresnul, spomněli učeniki Jego, da jim to pověděl; i uvěrili Pismu i slovu, ktoro rěkl Jesus.
-23 A kogdy byl v Jerusalemu v Pashu v den svety, mnogo jih uvěrilo v ime Jego, videči čuda Jego, ktore činil.
-24 Ale Jesus ne pověril jim Samogo Sebe, ibo on znal vsih,
-25 A ne potrěboval, aby Jemu někto svědočstvo daval o člověku; zato da on znal, čto bylo v člověku.
+1 I tretjego dnja byla svatba v Kaně Galilejskoj, i tam byla mati (~majka) Jesusa.
+2 I pozvany byl na svatbu i Jesus i Jego učeniki.
+3 I kogda ne dostavalo vina, rěkla Jemu mati (~majka) Jesusa: Vina ne imajut.
+4 I rěkl jej Jesus: Čto Mně s toboju, ženo? Ješče ne prišla Moja časina.
+5 Rěkla Jego mati (~majka) slugam: Čto-nebud vam rěče, učinite.
+6 A tam bylo šest kamennyh džbanov, postavjenyh po obyčaju očiščenja Židov (~Jevrejev), i každy (~vsaky) iměl dvě ili (~abo) tri měry.
+7 Rěkl jim Jesus: Napolnite džbany vodoju. I napolnili je až do vrha.
+8 I rěkl jim Jesus: Načrpajte tutčas (~nyně) i nesite staršemu svatby. I odnesli.
+9 A kogda starši svatby vkusil vodu, ktora (~koja) stala se vinom, a ne znal, odkud jest (ale slugi, ktori (~koji) načrpali vodu, znali), pozval starši svatby mladoženiha
+10 i rěkl jemu: Vsaky člověk najprvo davaje dobro vino, a kogda se napijut, togda gorše. A ty jesi shranil dobro vino až do tutčas (~nyně).
+11 Toj početok (~načelo) znamenij učinil Jesus v Kaně Galilejskoj, i objavil Svoju slavu, i uvěrili v Njego Jego učeniki.
+12 Potom (~poslě) sošel do Kafarnauma On i Jego mati (~majka), i Jego brati, i Jego učeniki, i ostali tam ne mnogo dnjev.
+13 I blizko byla Pasha Židov (~Jevrejev), i Jesus vstupil do Jerusalema.
+14 I našel v svetilišču tyh, ktori (~koji) prodavali volov, ovce i golubov, i tyh, ktori (~koji) tam sěděli i měnjali pěnezy (~monety).
+15 I kogda učinil bič iz povrazov (~vezala,verevok[ru],rsznur[pl]), izgnal vsih iz svetilišča, i ovce i volov, i razsypal pěnezy (~monety) tyh, ktori (~koji) jih měnjali, i provrgnul (~przewracał[pl]) stoly.
+16 I tym, ktori (~koji) prodavali golubov, rěkl: Vozmite to odtud, i ne činite doma Mojego Otca domom trgovanja.
+17 I spomněli sobě Jego učeniki, da (~že) jest napisano: Revnost (~horlivost[cs], żarliwość[pl]) za Tvoj dom sjela Mene.
+18 Togda Židi (~Jevreji) odgovorili (~odpověděli) i rěkli Jemu: Kako znamenje nam pokažeš, da (~že) to činiš?
+19 Jesus odgovoril (~odpověděl) i rěkl jim: Razrušite to svetilišče, a za tri dni postavju jego.
+20 Togda Židi (~Jevreji) rěkli: Četyrideset i šest lět (~godov) budovali to svetilišče, a Ty jego za tri dni postaviš?
+21 A On govoril o svetilišču Svojego těla.
+22 Togda, kogda vstal iz mrtvyh, spomněli sobě Jego učeniki, da (~že) to govoril, i uvěrili Pismu i slovu, ktoro (~koje) rěkl Jesus.
+23 A kogda byl v Jerusalemu na Pashu, v denj sveta, mnogi uvěrili v Jego ime, viděvši Jego znamenja, ktore (~koje) činil.
+24 Ale sam Jesus ne dověrjal se jim, zatože (~ibo) On znal vsih,
+25 i ne trěboval, daby někto svědčil o člověku, ibo (~zatože) On sam znal, čto bylo v člověku.
 
 ## Razděl 3
 
-1 Byl někaky člověk iz farisejev, imenom Nikodem, židovsky načelnik.
-2 On prišel k Jesusu v noči i rěkl Jemu: Rabi! Znajemo, da Ty Jesi prišel od Boga kako učitelj; ibo nikto ne može činiti tyh čudes, ktore Ty činiš, jestli že Bog ne byl by s Toboju.
-3 Odgovoril Jesus i rěkl jemu: Istinno, istinno govorju tobě: Jestli se kto ne narodi snova, ne može viděti Kraljevstva Božjego.
-4 Rěkl Jemu Nikodem: Kako može se člověk naroditi, kogda jest stary? Či može vtoro vstupiti vo život svojej materi i naroditi se?
-5 Odgovoril Jesus: Istinno, istinno govorju tobě: Jestli že se někto ne narodi iz vody i Duha, ne može vstupiti do Kraljevstva Božjego.
-6 To, čto se narodilo iz těla, tělom jest, a to, čto se narodilo iz Duha, duhom jest.
-7 Ne divi se, že Jesm rěkl tobě: Vy musite se snova naroditi.
-8 Větr, kde hče, věje, i glas jego slyšiš, ale ne znaš, odkud prihodi i kudy ide; tako jest s každym, ktory se narodil iz Duha.
-9 Odgovoril Nikodem i rěkl Jemu: Kako to može byti?
-10 Odgovoril Jesus i rěkl jemu: Ty jesi učiteljem v Izraelu, a togo ne znaš?
-11 Istinno, istinno govorju tobě, da to, čto znajemo, govorimo, a to, čto jesmo viděli, svědčimo: ale svědočstva našego ne prijmate.
-12 Kogda Jesm vam zemne věči povědal, a jeste ne věrili, kako, jestli budu vam nebeske povědati, uvěrite?
-13 A nikto ne vstupil do neba, toliko Toj, ktori shodil s neba, Syn Člověčsky, ktory jest v nebu.
-14 A kako Mojzes zmiju na pustynji vozvysil, tako ima byti vozvyšeny Syn Člověčsky,
-15 aby každy, kto v Njego věri, ne pogynul, ale iměl věčny život.
-16 Ibo tak Bog ljubil svět, da dal Syna Svojego Jedinstvenogo, aby každy, ktory v Njego věri, ne pogynul, ale iměl věčny život.
-17 Ibo ne poslal Bog Syna Svojego na svět, aby sudil svět, ale aby svět byl spaseny črěz Njego.
-18 Kto věri v Njego, ne bude sudženy; ale kto ne věri, už jest sudženy, da ne pověril v ime Jedinstvenogo Syna Božjego.
-19 A sud opira se na tom, da světlo prišlo na svět, ale ljudi boljše ljubili temnost než světlo; ibo byli zle dělesa jih.
-20 Každy ibo, kto zle čini, nenavidi světla i ne ide na světlo, aby ne byli izstavjene dělesa jego.
-21 No kto čini pravdu, prihodi k světlu, aby byli javne dělesa jego, kak v Bogu sut učinjene.
-22 Potom prišel Jesus i učeniki Jego do Judejskoj zemje, i tam prěbyval s njimi i krestil.
-23 Krestil tož i Joan v Enonu, blizko Salima; ibo tam bylo mnogo vod, a ljudi prihodili i prijeli krest.
-24 Ibo ješče Joan ne byl dany do vezenja.
-25 Vozbudila se besěda medžu učenikami Joana i medžu Židami o očiščenju.
-26 I prišli do Joana i rěkli jemu: Učitelju! Toj, ktory byl s Toboju za Jordanom, komu jesi dal svědočstvo, Toj kresti, a vsi idut do Njego.
-27 Odgovoril Joan: Ne može ničto prijeti člověk, jestli by mu ne bylo dano s neba.
-28 Vy sami jeste mně svědkami, da jesm rěkl: Ne jesm ja Hristos, ale jesm poslany prěd Njim.
-29 Kto ima ženu, toj jest mladoženih, a prijatelj mladoženiha, ktory stoji s njim i sluha jego, raduje se glasom mladoženiha; Ta radost jest moja i izpolnila se.
-30 On povinen rasti, a ja povinen smenšati se.
-31 Kto od gory prišel, nad vsim jest; kto iz zemji jest, zemny jest i zemne věči govori; Toj, ktory prišel iz neba, nad vsim jest.
-32 A čto viděl i slyšal, to On svědči, ale svědočstva Jego nikto ne prijmaje.
-33 Kto prijmaje svědočstvo Jego, toj posvědčal, da Bog jest istinny.
-34 Ibo toj, ktorogo Bog poslal, slovo Božje govori; ibo ne pod měroju da jemu Bog Duha.
-35 Otec ljubi Syna, i vse dal v ruky Jego.
-36 Kto věri v Syna, ima život věčny; ale kto ne věri Synu, ne ogledaje života, no gněv Božji ostane nad njim.
+1 A byl jedin člověk iz farisejev, imenem Nikodem, načelnik Židov (~Jevrejev).
+2 On prišel k Jesusu v noči i rěkl Jemu: Rabbi (~Učitelju), znajemo, da (~že) Ty jesi prišel od Boga kako učitelj, ibo (~zatože) nikto ne može tvoriti te znamenja, ktore (~koje) Ty tvoriš, jestli Bog ne jest s njim.
+3 Jesus odgovoril (~odpověděl) i rěkl jemu: Istinno, istinno govorju tobě: Jestli se kto (~koj) ne narodi snova, ne može viděti Kraljevstva Božjego.
+4 Rěkl k Njemu Nikodem: Kako se može člověk naroditi, kogda jest stary? Či (~li) može vtory raz vojdti v lono (~utrobu) svojej matere (~majky) i naroditi se?
+5 Jesus odgovoril (~odpověděl): Istinno, istinno govorju tobě: Jestli se kto (~koj) ne narodi iz vody i Duha Svetogo, ne može vojdti do Kraljevstva Božjego.
+6 Čto se narodilo iz těla, tělo jest, a čto se narodilo iz Duha, duh jest.
+7 Ne divi se, da (~že) jesm tobě rěkl: Trěba vam snova se naroditi.
+8 Duh věje, kde hče (~iska[bg]), i Jego glas slyšiš, ale ne znaješ, odkud prihodi ili (~abo) kamo (~kudy) ide. Tako jest so vsakym, ktory (~koj) se narodil iz Duha.
+9 Nikodem odgovoril (~odpověděl) i rěkl Jemu: Kako to može byti?
+10 Jesus odgovoril (~odpověděl) i rěkl jemu: Ty jesi učitelj v Izraelu, a togo ne znaješ?
+11 Istinno, istinno govorju tobě, da (~že) govorimo to, čto znajemo, i svědčimo o tom, čto jesmo viděli, a naše svědočstvo ne prijmajete.
+12 Jestli jesm vam rěkl zemne věči (~stvari), a ne věrite, kako uvěrite, jestli vam rěčem nebeske?
+13 I nikto ne všel na nebo, jedino (~toliko) Toj, ktory (~koj) sošel iz neba, Syn Člověčsky, ktory (~koj) jest na nebesah.
+14 I kako Mojzes voznesl zmiju na pustynji, tako trěba, daby byl vozneseny Syn Člověčsky,
+15 daby vsaky, kto (~koj) věri v Njego, ne pogynul, ale iměl život (~žitje) věčny.
+16 Ibo (~zatože) Bog tako ljubil svět, da (~že) dal Svojego Jedinorodnogo (~jedinogo rodženogo) Syna, daby vsaky, kto (~koj) věri v Njego, ne pogynul, ale iměl život (~žitje) věčny.
+17 Ibo (~zatože) Bog ne poslal Svojego Syna na svět, daby sudil svět, ale daby svět byl spaseny črěz (~prěz) Njego.
+18 Kto (~koj) věri v Njego, ne jest osudženy; a kto (~koj) ne věri, uže (~veče) jest osudženy, zatože (~ibo) ne věri v ime Jedinorodnogo (~jedinogo rodženogo) Syna Božjego.
+19 A to jest sud: da (~že) světlo prišlo na svět, a ljudi ljubili veče mrak než (~nego[jug],otkolkoto[bg]) světlo, ibo (~zatože) jih děla byli zle.
+20 Ibo (~zatože) vsaky, kto (~koj) zlo čini, nenavidi (~mrzi[jug]) světlo i ne ide k světlu, daby jego děla ne byli odkryte.
+21 Ale kto (~koj) čini pravdu (~istinu), ide k světlu, daby jego děla byli javne, ibo (~zatože) sut učinjene v Bogu.
+22 Potom (~poslě) prišel Jesus i Jego učeniki v Judejsku zemju, i tam prěbyval s njimi i krestil.
+23 A takože Joan krestil v Enonu, blizko Salima, ibo (~zatože) tam bylo mnogo vody, i ljudi prihodili i byli kreščeni.
+24 Ibo (~zatože) Joan ješče ne byl vrgnuty (~metany) v vezenje (~tjurmu[ru],zatvor[sr]).
+25 I stal se spor medžu učenikami Joana i Židami (~Jevrejami) o očiščenju.
+26 I prišli k Joanu i rěkli jemu: Rabbi (~Učitelju), Toj, ktory (~koj) byl s toboju za Jordanom, o ktorom (~kojem) ty jesi svědčil, gledaj, On kresti, i vsi idut k Njemu.
+27 Joan odgovoril (~odpověděl) i rěkl: Člověk ne može ničego prijeti, jestli jemu ne bude dano s neba.
+28 Vy sami jeste mi svědki, da (~že) jesm rěkl: Ja ne jesm Hristos, ale jesm poslany prěd Njim.
+29 Kto (~koj) ima nevěstu, jest mladoženih. A prijatelj mladoženiha, ktory (~koj) stoji i slyši jego, radostju se raduje iz povoda glasa mladoženiha. Tako ta moja radost jest izpolnjena.
+30 Jemu trěba rasti, a mně byti menšim.
+31 Kto (~koj) prihodi od gory (~planiny[bg]), jest nad vsimi. Kto (~koj) jest od zemje, od zemje jest i od zemje govori. Kto (~koj) prihodi s neba, jest nad vsimi.
+32 I svědči o tom, čto viděl i slyšal, a Jego svědočstva nikto ne prijmaje.
+33 Kto (~koj) prijel Jego svědočstvo, potvrdil, da (~že) Bog jest istinny.
+34 Ibo (~zatože) Toj, ktorogo (~kojego) Bog poslal, govori Božje slova, ibo (~zatože) Bog ne davaje Duha po měrě.
+35 Otec ljubi Syna i vse dal v Jego ruku.
+36 Kto (~koj) věri v Syna, ima život (~žitje) věčny. A kto (~koj) ne věri Synu, ne uvidi života (~žitja), ale gněv Božji ostavaje na njem.
 
 ## Razděl 4
 
-1 A kogda Jesus uznal, da slyšali fariseji, da Jesus veče učenikov činil i krestil, neželi Joan,
-2 (hot sam Jesus ne krestil, toliko Jego učeniki),
-3 ostavil židovsku zemju i odšel nazad do Galileje.
-4 A imal prějdti črěz Samariju.
-5 I prišel do sela v Samariji, ktoro nazyvajut Syhar, blizko zemjedělišča, ktoro dal Jakob Josefu, synu svojemu.
-6 I byla tam studnja Jakoba; Jesus byl na stežkě izmučeny, sěděl na studnji; a bylo okolo šestoj časiny.
-7 I prišla žena iz Samarije črpati vodu. I rěkl Jesus do njej: Daj Mně piti!
-8 (Ibo jego učeniki odšli do grada, aby kupili jedu.)
-9 Rěkla Jemu togdy ona, žena samaritanska: Kako že Ty byvši Židom, prosiš mene napoja, od ženy samaritanskoj? (ibo Židi ne besědujut s samaritanami.)
-10 Odgovoril Jesus i rěkl jej: Bys znala toj dar božji, i kym jest Toj, ktori tobě govori: Daj Mně piti. Ty bys Jego prosila, a dal by tobě vodu živu.
-11 I rěkla Jemu žena: Gospodi! Ne imaš i čim načrpati, a studnja jest gluboka, odkud že togda imaš tu vodu živu?
-12 Či Ty ješče večši, neželi otec naš Jakob, ktory nam dal tu studnju, i sam iz njej pil, i syni jego, i iměnje jego?
-13 Odgovoril Jesus i rěkl jej: Každy, ktory pije tu vodu, snova bude bolje žedati;
-14 ale kto by pil onu vodu, ktoru Ja jemu dam, ne bude žedati na věky; ale ta voda, ktoru Ja jemu dam, stane se v njem iztočnikom vody, ktora izplyva k věčnomu životu.
-15 Rěkla Jemu žena: Gospodi! Daj mně tu vodu, aby ja ne žedala i ne tu črpati hodila.
-16 Rěkl jej Jesus: Idi, kaži do sebe svojego muža i vrati tu.
-17 Odgovorila žena i rěkla: Ne imam muža. Odgovoril jej Jesus: Dobre jesi rěkla: Ne imam muža.
-18 Ibo pet mužev jesi iměla, a nyně toj, kogo imaš, ne jest muž tvoj; to jesi pravdu rěkla.
-19 Rěkla Jemu žena: Gospodi! Vidžu, da Ty jesi prorokom.
-20 Otci naši na toj gorě hvalili Boga, a vy povědate, da v Jerusalemu jest město, v ktorom Boga trěba hvaliti.
-21 Odgovoril jej Jesus: Ženo! Věri Mně, da ide čas, kogda ne na toj gorě, ne v Jerusalemu ne budete hvaliti Otca.
-22 Vy hvalite, čego ne znate; a my hvalimo, čto znamo; ibo izbavjenje jest iz Židov.
-23 Ale prijde čas, i nyně jest, kogda istinni hvalitelji budut čtiti Otca v Duhu i v pravdě.
-24 Duh jest Bogom. A ti, ktori by Jego hvalili, povinni Jego čtiti v Duhu i v pravdě. 
-25 Rěkla Jemu žena: Znam, da prijde Mesijas, kogo nazyvajut Hristosom. Toj, kogda prijde, oglasi nam vse.
-26 Rěkl jej Jesus: Ja Jesm Toj, ktory s toboju govori.
-27 A v tom prišli učeniki Jego, i divili se, da so ženoju govori; No nikto ne rěkl: O čto se pytaš, ili čemu s njeju razgovarjaš?
-28 I ostavila žena vědro svoje, a pošla do grada i rěkla ovym ljudam:
-29 Pojdite, ogledajte Člověka, ktory mně pověděl vse, čego jesm činila. Či li On jest Hristos?
-30 I vyšli iz grada i prišli do Njego.
-31 A medžu tym prosili Jego učeniki, govoreči: Učitelju! Jedaj.
-32 A On jim rěkl: Imam Ja krmu iz jedy, o ktoroj vy ne znate.
-33 Govorili togdy učeniki medžu soboju: Či Jemu někto prinosil jedu?
-34 Rěkl jim Jesus: Moje jest jedivo, dabyh činil volju ovogo, ktory Mene poslal i dokončil děl Jego.
-35 Či vy ne govorite, da ješče četyri měsece, a sbože prijde? O to vam povědam: Voznesite oči vaše, a uzrite na polja, da sut už běle od sboža.
-36 A kto žne, bere zaplatu, i sbiraje plod do věčnogo života, daby i toj, ktory sěje, radoval se zajedno s tym, ktory žne.
-37 Ibo v tom istinno jest ovo prislovje: Da jedin sěje, a drugi žne.
-38 Jesm poslal vas žeti to, čego jeste ne dělali; drugi dělali, a jeste vstupili do roboty jih.
-39 Togdy iz grada ovogo mnogo Samaritanov uvěrilo Jemu črěz pověst ovoj ženy, ktora svědčila: On mně vse pověděl, čto jesm činila.
-40 A kogda prišli k njemu Samaritani, prosili Jego, daby u njih ostal; i ostal tam črěz dva dni.
-41 I bolje jih uvěrilo črěz slova Jego.
-42 A ovoj ženě govorili: I už ne črěz tvoju pověst věrimo; Nyně my sami slyšali i znajemo, da On Jest pravym Spasiteljem světa, Hristos.
-43 A po dvoma dnjah vyšel odtud i pošel do Galileje.
-44 Ibo sam Jesus svědočstvo dal, da prorok v otčině Svojej ne jest ččeny.
-45 A kogda prišel do Galileje, prijeli jego Galilejci. Viděli vse, čto činil v Jerusalemu na prazdnik; ibo i oni prišli na prazdnik.
-46 I tako prišel Jesus nazad do Kany Galilejskoj, kde učinil iz vody vino. I byl někaky carski služebnik v Kafarnaumu, čijego syn bolěl (~ hvorěl).
-47 On slyšal, da Jesus prišel iz Judejskoj zemje do Galileje, i šel k Njemu, prosil Jego, daby prišel i uzdravil jego syna, ibo on umiral.
-48 Jesus rěkl jemu: Jestli ne vidite znakov i čudes, ne věrite.
-49 Carski služebnik odgovoril Jemu: Gospodi, prijdi, prědže než umre moje děte.
-50 Jesus mu rěkl: Idi, tvoj syn jest živy. I uvěril člověk slovu, ktoro jemu rěkl Jesus, i pošel.
-51 I kako on šel, prišli jego slugi i objavili: Tvoje děte živo.
-52 I pytal jih o časině, v ktoroj jemu bylo lěpše; i odgovorili jemu, da včera o sedmoj časině ostavila jego gorečka.
-53 I uznal otec, da to byla ta časina, o ktoroj jemu rěkl Jesus: Tvoj syn živy. I uvěril on sam i ves jego dom.
-54 To jest vtory znak, ktory učinil Jesus, priševši iz Judejskoj zemje do Galileje.
+1 Kogda Jesus uznal, da (~že) fariseji uslyšali, da (~že) Jesus ima i kresti veče učenikov než (~nego[jug],otkolkoto[bg]) Joan
+2 (ale sam Jesus ne krestil, jedino (~toliko) Jego učeniki),
+3 ostavil Judejsku zemju i snova odšel do Galileje.
+4 A trěba Jemu bylo projdti črěz (~prěz) Samariju.
+5 Togda prišel do grada (~města[cs,sk]) v Samariji, ktory (~koj) se nazyvaje Syhar, blizko polja, ktoro (~koje) Jakob dal svojemu synu Josefu.
+6 A tam byla studnja (~kolodec[ru], bunar[srbcr], kladenec[bg]) Jakoba. Jesus, utomljeny od puti (~stežky), sěděl tako pri studnji. Bylo okolo šestoj časiny.
+7 Prišla žena iz Samarije načrpati vody. Rěkl jej Jesus: Daj Mi piti.
+8 (Ibo (~zatože) Jego učeniki odšli do grada (~města[cs,sk]) kupiti jedlo.)
+9 Togda rěkla Jemu ta žena Samaritanka: Kako Ty, buduči Žid (~Jevrej), prosiš piti od mene, ktora (~koja) jesm žena Samaritanka? Ibo (~zatože) Židi (~Jevreji) ne družet se so Samaritanami.
+10 Jesus odgovoril (~odpověděl) i rěkl jej: Jestliby jesi znala dar Božji i kto (~koj) jest Toj, ktory (~koj) tobě govori: Daj Mi piti, ty by Jego, može byti, sama prosila, i On by tobě dal živu vodu.
+11 Rěkla Jemu žena: Gospodine, ne imaš ničego, čim načrpati, a studnja (~kolodec[ru], bunar[srbcr], kladenec[bg]) jest gluboka. Odkud že imaš živu vodu?
+12 Či (~li) Ty jesi večši od našego otca Jakoba, ktory (~koj) nam dal studnju (~kolodec[ru], bunar[srbcr], kladenec[bg]) i sam iz njej pil, i jego syni, i jego skot?
+13 Jesus odgovoril (~odpověděl) i rěkl jej: Vsaky, kto (~koj) pije od toj vody, snova bude žedati (~hotěti piti);
+14 ale kto (~koj) bude piti od vody, ktoru (~koju) Ja jemu dam, ne bude žedati (~hotěti piti) na věky. Ale voda, ktoru (~koju) Ja jemu dam, stane se v njem izvorom (~iztokom, žrodlom) vody, ktora (~koja) teče v život (~žitje) věčny.
+15 Rěkla k Njemu žena: Gospodine, daj mi tu vodu, dabyh ne žedala (~ne hotěla piti) i ne prihodila tut črpati.
+16 Rěkl jej Jesus: Idi, pozovi svojego muža i prijdi tut.
+17 Žena odgovorila (~odpověděla) i rěkla: Ne imam muža. Rěkl jej Jesus: Dobro jesi rěkla: Ne imam muža.
+18 Ibo (~zatože) jesi iměla pet mužev, a toj, kogo (~kojego) tutčas (~nyně) imaš, ne jest tvoj muž. V tom jesi rěkla pravdu (~istinu).
+19 Rěkla Jemu žena: Gospodine, vidžu, da (~že) Ty jesi prorok.
+20 Naši otci klanjali se na toj gorě (~planině[bg]), a vy govorite, da (~že) v Jerusalemu jest město, kde trěba klanjati se.
+21 Rěkl jej Jesus: Ženo, věri Mi, da (~že) prihodi časina, kogda ni na toj gorě (~planině[bg]), ni v Jerusalemu ne budete klanjati se Otcu.
+22 Vy klanjajete se tomu, čego ne znajete; my klanjajemo se tomu, čto znajemo, ibo (~zatože) spasenje jest iz Židov (~Jevrejev).
+23 Ale prihodi časina, i uže (~veče) jest, kogda ti, ktori (~koji) se istinno klanjajut, budut klanjati se Otcu v duhu i pravdě (~istině). Ibo (~zatože) i Otec išče (~probuje najdti) takyh, ktori (~koji) Jemu se klanjajut.
+24 Bog jest Duh, i ti, ktori (~koji) se Jemu klanjajut, trěba, daby se klanjali v duhu i pravdě (~istině).
+25 Rěkla Jemu žena: Znam, da (~že) prijde Mesijas (ktory (~koj) se nazyvaje Hristos). Kogda On prijde, objavi nam vse.
+26 Rěkl jej Jesus: To jesm Ja, ktory (~koj) govorju s toboju.
+27 I momentalno prišli Jego učeniki i divili se, da (~že) govoril so ženoju. Ale nikto ne rěkl: Čego iščeš (~probuješ najdti)? ili (~abo): Čemu govoriš s njeju?
+28 Togda žena ostavila svoj džban, odšla do grada (~města[cs,sk]) i rěkla tym ljudam:
+29 Pojdite i pogledajte člověka, ktory (~koj) mi pověděl (~govoril) vse, čto jesm činila. Či (~li) On jest Hristos?
+30 Togda vyšli (~izšli) iz grada (~města[cs,sk]) i šli k Njemu.
+31 A medžu tym prosili Jego učeniki, govoreči: Rabbi (~Učitelju), jedi.
+32 A On jim rěkl: Ja imam jedlo k jedenju, o ktorom (~kojem) vy ne znajete.
+33 Togda učeniki govorili jedin k drugomu: Či (~li) Jemu někto prinesl jesti?
+34 Rěkl jim Jesus: Moje jedlo jest, dabyh tvoril volju Togo, ktory (~koj) Mene poslal, i dokončil Jego dělo.
+35 Či (~li) vy ne govorite, da (~že) ješče četyri měsece, i prijde žetva? Gledajte, govorju vam: Voznesite vaše oči i pogledajte na polja, ibo (~zatože) uže (~veče) sut běle k žetvě.
+36 I kto (~koj) žne, prijmaje nagradu i sbiraje plod v život (~žitje) věčny, daby se zajedno radovali i toj, kto (~koj) sěje, i toj, kto (~koj) žne.
+37 Ibo (~zatože) v tom jest istinno slovo: Jedin jest, kto (~koj) sěje, a drugy jest, kto (~koj) žne.
+38 Ja jesm vas poslal žeti to, nad čim vy ne trudili se. Drugi se trudili, a vy jeste vošli v jih trud.
+39 A iz togo grada (~města[cs,sk]) mnogi Samaritani uvěrili v Njego iz povoda slova ženy, ktora (~koja) svědčila: On mi pověděl (~govoril) vse, čto jesm činila.
+40 Togda, kogda Samaritani prišli k Njemu, prosili Jego, daby tam ostal. I ostal tam dva dni.
+41 I mnogo veče jih uvěrilo v Njego iz povoda Jego slova.
+42 I govorili ženě: Uže (~veče) ne věrimo iz povoda tvojej rěči, ibo (~zatože) my sami jesmo slyšali i znajemo, da (~že) On istinno jest Spasitelj (~Zbawiciel[pl]) světa.
+43 A po dvoh dnjah vyšel (~izšel) odtud i odšel do Galileje.
+44 Ibo (~zatože) sam Jesus svědčil, da (~že) prorok v svojej otčině ne ima česti.
+45 Togda, kogda prišel do Galileje, Galilejci Jego prijeli, ibo (~zatože) viděli vse, čto učinil v Jerusalemu v denj sveta. Ibo (~zatože) i oni prišli na denj sveta.
+46 Togda snova prišel do Kany Galilejskoj, kde učinil iz vody vino. I byl někaky kraljevsky služebnik, ktorogo (~kojego) syn byl boljny (~hvory) v Kafarnaumu.
+47 On, kogda uslyšal, da (~že) Jesus prišel iz Judeje do Galileje, odšel k Njemu i prosil Jego, daby sošel i uzdravil jego syna, ibo (~zatože) počel (~načel) umirati.
+48 Togda Jesus rěkl k njemu: Jestli ne uvidite znamenij i čudes, ne věrite.
+49 Rěkl k Njemu kraljevsky služebnik: Gospodine, sojdi, prěd tym, kako umre moj syn.
+50 Rěkl jemu Jesus: Idi, tvoj syn žive. Člověk uvěril slovu, ktoro (~koje) jemu rěkl Jesus, i šel.
+51 A kogda uže (~veče) shodil, vyšli (~izšli) jemu naprotiv jego slugi i pověděli (~govorili) jemu, govoreči, da (~že) jego syn žive.
+52 Togda pytal (~sprosil[ru]) jih o časinu, v ktoroj (~kojoj) jemu stalo lěpje (~lučše[ru]). I rěkli jemu: Včera (~juče[srbcr]) v sedmoj časině ostavila jego gorečka (~temperatura).
+53 Togda otec poznal, da (~že) to byla ta časina, v ktoroj (~kojoj) Jesus jemu rěkl: Tvoj syn žive. I uvěril on sam i ves (~cěly) jego dom.
+54 To bylo vtoro znamenje, ktoro (~koje) učinil Jesus, kogda prišel iz Judeje do Galileje.
 
 ## Razděl 5
 
-1 Potom bylo židovsko sveto, i vstupil Jesus do Jerusalema.
-2 A v Jerusalemu byla pri kaluži ovc jezero, ktoro nazyvajut po židovsku Betsaidu, imajuča pet kolumnad.
-3 V tyh ležalo mnogo veliko nemočnyh, slěpyh, hromyh, izsosanyh, ktori čekali dviženja vody.
-4 A angel Gospodina v něktoro vrěme stupal v jezero i voznesla se voda; i kto prvy stupil do toj vody, stal se zdravym, ravnodušno kaku hvorobu iměl.
-5 A tam byl něktory člověk trideset i osm let s hvoroboju.
-6 Kogda jego Jesus uzrěl ležečego, i poznavši, da už dolgo vrěme hvoroval, rěkl jemu: Hčeš byti zdravym?
-7 Govoril Jemu hvory: Gospodine! Ne jest člověka, ktory by mene dal do jezera, kogda byvaje dviženja vody; ale kogda ja idu, ini prěd mnoju vstupajut.
-8 Rěkl jemu Jesus: Vstani, vozmi lože tvoje, i idi.
-9 I momentalno on stal se zdravym, i vzel lože svoje, i pošel. A byla subota.
-10 Togdy rěkli Židi uzdravjenomu: Subota jest, ne godi se tobě lože nositi.
-11 Odgovoril jim: Toj, kory mene uzdravil, mně rěkl: Vozmi lože tvoje, i idi.
-12 I pytali jego: Kto jest Toj Člověk, ktory tobě pověděl: Vozmi lože tvoje, i idi?
-13 A uzdravjeny ne znal, kym On byl; ibo Jesus pošel, ibo mnogo ljudij bylo na ovom městu.
-14 Potom jego Jesus našel v svetilišču i rěkl jemu: Jesi stal zdravym, ne grěši bolje, aby ničego goršego na tebe ne prišlo.
-15 A odšel člověk, pověděl Židam, da to byl Jesus, ktory jego uzdravil.
-16 I potom Židi prěslědovali Jesusa i iskali, kako by jego ubili, da to učinil v subotu.
-17 A Jesus jim odgovoril: Otec Moj do togo dnja rabota, i Ja rabotaju.
-18 Zato togdy bolje iskali Židi, kako by Jego ubili, ne toliko, da lamal subotu, ale da i Otca Svojego zval Bogom, čto činilo Jego ravnym Bogu.
-19 Odgovoril togdy Jesus i rěkl jim: Istinno, istinno govorju vam, ne može Syn sam od Sebe ničto činiti, jedino čto vidi, da Otec čini; ibo čtokoli On čini, to takože i Syn čini.
-20 Ibo Otec ljubi Syna i ukazyvaje Jemu vse, čto sam čini, i boljše Jemu nad te děla pokaže, byste se vy divili.
-21 Ibo kako Otec budi mrtvyh i oživjaje, tako i Syn, ktoryh hče, oživjaje.
-22 Ibo Otec nikogo ne sudi, no vsaky sud dal Synu,
-23 Aby vsi čtili Syna, tako kako čtet Otca; kto ne čti Syna, ne čti i Otca, ktory Jego poslal.
-24 Istinno, istinno govorju vam: Kto slovo Moje sluša i v Togo věri, ktory Mene poslal, imaje život věčny i ne prijde na sud, ale prěšel iz smrti do života.
-25 Istinno, istinno govorju vam: Ide čas i tutčas jest, kogdy mrtvi uslyšet glas Syna Božjego, a ti, ktori uslyšet, živut budut.
-26 Ibo kako Otec imaje život sam v Sobě, tako dal i Synu, aby iměl život v samom Sobě.
-27 I dal Jemu moč i sud činiti; ibo jest Synom Člověčjim.
-28 Ne divite se tomu; ibo prijde čas, v ktorom vsi, ktori sut v grobah, uslyšet glas Jego;
-29 I pojdut ti, ktori dobro činili, na vozkrešenje života; ale ti, ktori zlo činili, na vozkrešenje suda.
-30 Ne mogu Ja sam od Sebe ničto činiti; kako slyšu, tako sudžu, a sud Moj jest spravědlivy; ibo ne išču volje mojej, ale volju togo, ktory Mene poslal, Otca.
-31 Ako Ja sam o Sobě posvědčaju, Moje svědočstvo ne jest istinno.
-32 Iny jest, ktory o Mene svědči, i znam, da istinno jest svědočstvo, ktoro on izda o Mně.
-33 Vy jeste posylali poslannikov k Joanu, a on dal svědočstvo istině.
-34 Ale Ja ne od člověka svědočstva beru, no to govorju, aby vy byli spaseni.
-35 On byl svěčeju gorečeju, a vy jeste htěli kratko radovati se v světlu jego.
-36 Ale Ja imam svědočstvo boljše než Joana; Sut děla, ktore Mně dal Otec, byh je izpolnil. Te same děla, ktore ja činju, svědčet o Mně, da Mene Otec poslal.
-37 A Otec, ktory Mene poslal, on sam svědčil o Mně. Jego jeste glasa nikogda ne slyšali, i jeste osoby Jego ne viděli;
-38 I slova Jego ne imate v sobě; ibo, kogo On poslal, tomu ne věrite.
-39 Razbirajte Pisma; ibo vy myslite, eq v njih život věčny imate, a one svědočstvo davajut o Mně.
-40 A k Mně prijdti ne hčete, aby vy život iměli.
-41 Hvaly od ljudij ne beru.
-42 Ale Jesm vas poznal. Milosti Božjej ne imate v sobě.
-43 Jesm prišel v imenu Otca Mojego, a ne prijmete Mene: ako by prišel iny v imenu svojem, ovogo prijmete.
-44 Kako vy možete věriti. Vy, ktori hvalu jedin od drugogo prijmate, hvaly, ktora jest od samogo Boga, ne iščete?
-45 Ne myslite, byh Ja vas iměl obviniti prěd Otcem; jest, ktory obvini vas, Mojzes, v ktorom vy naděju imate.
-46 Ibo jestli byste věrili Mojzesu, věrili byste i Mně; ibo on o Mně pisal.
-47 Ale jestli jego Pismam ne věrite, Mojim slovam věriti budete?
+1 Potom (~poslě) byl denj sveta Židov (~Jevrejev), i Jesus vstupil do Jerusalema.
+2 A v Jerusalemu jest jezero ovc, ktoro (~koje) se po jevrejsky nazyvaje Betsaida i ima pet hal.
+3 V njih ležalo veliko množstvo boljnyh (~hvoryh), slěpyh, hromyh, izsušenyh, ktori (~koji) čekali na dviženje (~ruch[pl,uk],pohyb[cz,sk]) vody.
+4 Ibo (~zatože) angel Gospodnji v svoje vrěme shodil v jezero i voda se dvigala. I kto (~koj) prvy vstupil v jezero poslě dviženja vody, ozdravjal od vsakoj bolěznji (~hvoroby), ktoru (~koju) iměl.
+5 A byl tam jedin člověk, ktory (~koj) byl boljny (~hvory) trideset i osm lět (~godov).
+6 Kogda Jesus uviděl jego ležečego i poznal, da (~že) uže (~veče) dolgo vrěme byl boljny (~hvory), rěkl jemu: Hčeš (~iskaš[bg]) byti zdrav?
+7 Boljny (~hvory) Jemu odgovoril (~odpověděl): Gospodine, ne imam člověka, ktory (~koj) by mene, kogda se voda dvigne, spustil v jezero. Ibo (~zatože) poka (~dokolě) ja idu, drugy prěd mnoju sojde.
+8 Rěkl jemu Jesus: Vstani, vozmi tvoje lože i idi.
+9 I momentalno toj člověk stal se zdrav, i vzel svoje lože, i hodil. A v toj denj byla subota.
+10 Togda Židi (~Jevreji) govorili tomu, ktory (~koj) byl uzdravjeny: Jest subota, ne jest tobě dozvoljeno nesti tvoje lože.
+11 On jim odgovoril (~odpověděl): Toj, ktory (~koj) mene uzdravil, rěkl mi: Vozmi tvoje lože i idi.
+12 Togda jego pytali (~sprosili[ru]): Kto (~koj) jest toj člověk, ktory (~koj) tobě rěkl: Vozmi tvoje lože i idi?
+13 Ale toj, ktory (~koj) byl uzdravjeny, ne znal, kto (~koj) to byl, ibo (~zatože) Jesus odstupil od tolpy (~množstva ljudij), ktora (~koja) byla na tom městu.
+14 Potom (~poslě) jego Jesus našel v svetilišču i rěkl jemu: Gledaj, stal jesi zdrav. Uže (~veče) ne grěši, daby ti se ne stalo něčto gorše.
+15 Toj člověk odšel i pověděl (~govoril) Židam (~Jevrejam), da (~že) to byl Jesus, ktory (~koj) jego uzdravil.
+16 Zato Židi (~Jevreji) prěslědovali Jesusa, ibo (~zatože) to činil v subotu.
+17 A Jesus jim odgovoril (~odpověděl): Moj Otec dělaje až do tutčas (~nyně), i Ja dělaju.
+18 Zato Židi (~Jevreji) ješče veče iskali Jego ubiti, ibo (~zatože) ne jedino (~toliko) rušil subotu, ale i nazyval Boga Svojim Otcem, i tako činil Sebe ravnym Bogu.
+19 Togda Jesus odgovoril (~odpověděl) i rěkl jim: Istinno, istinno govorju vam: Syn ne može sam od Sebe ničego činiti, jedino (~toliko) to, čto vidi Otca činečego. Ibo (~zatože) čto-nebud On čini, to takože čini i Syn.
+20 Ibo (~zatože) Otec ljubi Syna i pokazyvaje Jemu vse, čto sam čini. I pokaže Jemu večše děla od tyh, daby se vy divili.
+21 Ibo (~zatože) kako Otec vozdvigaje mrtvyh i davaje jim život (~žitje), tako i Syn davaje život (~žitje), komu hče (~iska[bg]).
+22 Ibo (~zatože) Otec nikogo ne sudi, ale vsaky sud dal Synu,
+23 daby vsi čtili Syna, kako čtet Otca. Kto (~koj) ne čti Syna, ne čti Otca, ktory (~koj) Jego poslal.
+24 Istinno, istinno govorju vam, da (~že) kto (~koj) slyši Moje slovo i věri Tomu, ktory (~koj) Mene poslal, ima život (~žitje) věčny i ne prijde na sud, ale prěšel iz smrti v život (~žitje).
+25 Istinno, istinno govorju vam, da (~že) prihodi časina, i uže (~veče) jest, kogda mrtvi uslyšet glas Syna Božjego, i ti, ktori (~koji) uslyšet, budut živi.
+26 Ibo (~zatože) kako Otec ima život (~žitje) v samom Sobě, tako dal i Synu iměti život (~žitje) v samom Sobě,
+27 i dal Jemu vlast tvoriti sud, ibo (~zatože) jest Syn Člověčsky.
+28 Ne divite se tomu, ibo (~zatože) prihodi časina, v ktoroj (~kojoj) vsi, ktori (~koji) sut v grobah, uslyšet glas Syna Božjego,
+29 i izojdut: ti, ktori (~koji) činili dobro, v vozkrešenje života (~žitja), a ti, ktori (~koji) činili zlo, v vozkrešenje suda.
+30 Ja ne mogu sam od Sebe ničego činiti. Kako slyšu, tako sudžu, i Moj sud jest pravedny, ibo (~zatože) ne išču (~probuju najdti) Mojej volje, ale volju Togo, ktory (~koj) Mene poslal.
+31 Jestli Ja svědču sam o Sobě, Moje svědočstvo ne jest istinno.
+32 Drugy jest, ktory (~koj) svědči o Mně, i znam, da (~že) istinno jest svědočstvo, ktorym (~kojim) svědči o Mně.
+33 Vy jeste poslali k Joanu, i on svědčil o pravdě (~istině).
+34 Ale Ja ne prijmaju svědočstva od člověka, ale to govorju, dabyste vy byli spaseni.
+35 On byl svěča, ktora (~koja) gorěla i světila, a vy jeste htěli (~iskali[bg]) na kratko vrěme radovati se v jego světlu.
+36 Ale Ja imam svědočstvo večše od svědočstva Joana. Ibo (~zatože) děla, ktore (~koje) Mi dal Otec, dabyh je dokončil, te same děla, ktore (~koje) Ja tvorju, svědčet o Mně, da (~že) Mene Otec poslal.
+37 I Otec, ktory (~koj) Mene poslal, sam svědčil o Mně. Vy nikogda jeste ne slyšali Jego glasa, ni viděli Jego obraza (~vida),
+38 i ne imate Jego slova, ktoro (~koje) by ostavalo v vas, ibo (~zatože) ne věrite Tomu, ktorogo (~kojego) On poslal.
+39 Izslědujte Pisma, ibo (~zatože) vy myslite, da (~že) v njih imate život (~žitje) věčny. I one sut, ktore (~koje) svědčet o Mně.
+40 A ne hčete (~iskate[bg]) prijdti ko Mně, dabyste iměli život (~žitje).
+41 Slavy od ljudij ne prijmaju.
+42 Ale jesm vas poznal, da (~že) ne imate v sobě ljubve (~miłości[pl]) k Bogu.
+43 Ja jesm prišel v imenu Mojego Otca, a Mene ne prijmajete. Jestli prijde drugy v svojem imenu, togo prijmete.
+44 Kako vy možete věriti, ktori (~koji) prijmajete slavu jedin od drugogo, a slavy, ktora (~koja) jest od jedinogo Boga, ne iščete (~probujete najdti)?
+45 Ne myslite, da (~že) Ja vas budu obvinjati prěd Otcem. Jest, kto (~koj) vas obvinjaje: Mojzes, na ktorogo (~kojego) se nadějete.
+46 Ibo (~zatože) jestli byste věrili Mojzesu, věrili byste, može byti, i Mně, ibo (~zatože) on pisal o Mně.
+47 Ale jestli ne věrite jego pismam, kako uvěrite Mojim slovam?
 
 ## Razděl 6
 
-1 Potom odšel Jesus za Galilejsko morě, ktoro jest Tiberijadsko;
-2 I šel z Njim veliki narod, ibo viděli Jego čudesa, ktore činil nad boljnymi.
-3 I izšel Jesus na goru, i sěděl tam so Svojimi učenikami;
-4 A byla blizko Pasha, židovsko sveto.
-5 Togda voznesl Jesus oči i viděl, da veliky narod ide k Njemu, i rěkl Filipu: Odkud kupimo hlěba, daby se najeli?
-6 (Ale to govoril, pokušajuči jego; ibo On znal, čto iměl činiti.)
-7 Odgovoril Jemu Filip: Za dvěstě grošev hlěba ne jim ne bude dostatočno, hot by každy iz njih malo sobě vzel.
+1 Potom (~poslě) odšel Jesus na drugu stranu Galilejskogo morja, ktoro (~koje) jest Tiberijadsko.
+2 I šla za Njim velika tolpa (~množstvo ljudij), ibo (~zatože) viděli znamenja, ktore (~koje) tvoril nad boljnymi (~hvorymi).
+3 Togda Jesus všel na goru (~planinu[bg]) i tam sěděl so Svojimi učenikami.
+4 A blizko byla Pasha, denj sveta Židov (~Jevrejev).
+5 Kogda Jesus voznesl oči i uviděl, da (~že) k Njemu ide velmi (~mnogo) velika tolpa (~množstvo ljudij), rěkl Filipu: Odkud kupimo hlěby, daby ti jeli?
+6 A to govoril, pokušajuči jego, ibo (~zatože) sam znal, čto iměl tvoriti.
+7 Filip Jemu odgovoril (~odpověděl): Hlěbov za dvěstě denarijev (~srěbrnyh monet) jim ne dostane, daby každy (~vsaky) vzel hot malo.
 8 Rěkl Jemu jedin iz Jego učenikov, Andrej, brat Simona Petra:
-9 Jest tu jedin hlapec, ktory imaje pet hlěbov ječmennyh i dvě ryby; ale čto to jest na toliko mnogyh?
-10 Togda rěkl Jesus: Kažite narodu posědati. A bylo travy dostatočno na tom městu, i sědělo mužev v čislu okolo pet tysečev.
-11 Vzel togdy Jesus ti hlěby, a poblagodaril i razdal učenikam, a učeniki sědečim; takože i iz tyh ryb, koliko kto htěl.
-12 A kogda byli nasyčeni, rěkl Svojim učenikam: Sberite te ostatky, daby ničto ne izgynulo.
-13 I sbirali i napolnili dvanadset košev ostatkov iz pet hlěbov ječmennyh, ktore ostali.
-14 A ti ljudi, viděvši čudo, ktoro učinil Jesus, govorili: To jest istinny prorok, ktory iměl prijdti na svět.
-15 Togda Jesus poznavši, da iměli prijdti i shvatiti Jego, daby Jego učinili kraljem, utekl nazad sam jedin na goru.
-16 A kogda byl večer, pošli Jego učeniki do morja.
-17 I vstupili do lodi, jehali za morje do Kafarnauma, i už bylo temno, a Jesus ne prišel do njih.
-18 A morje, kogda povstal veliky větr, počelo se buriti.
-19 Kogda pluli (~ plavali lodju) črěz približno dvadeset pet ili trideset stadijev, uzrěli Jesusa, idučego po morju, približajučego se k lodi, i prěstrašili se.
-20 A On jim rěkl: To Ja JESM, ne bojite se.
-21 I vzeli Jego ohotno do lodi, i v tom momentu lod priplula do zemje, do ktoroj jehali.
-22 Na zautra ljud, ktory byl za morjem, viděl, da tam ne bylo drugoj lodi, toliko jednogo, do ktorogo vstupili Jego učeniki, i da Jesus ne všel do lodi so Svojimi učenikami, a toliko sami Jego učeniki ujehali;
-23 (I prišli druge lodi iz Tiberijady, blizko do ovogo města, kde jedli hlěb po blagodarjenju Gospodinu.)
-24 Kogda ljud viděl, da tam ne bylo Jesusa, ne Jego učenikov, vstupili i oni do lodi i prěpluli do Kafarnauma, iščuči Jesusa;
-25 I našli Jego za morjem, rěkli Jemu: Učitelju! kogda jesi Tu pribyl?
-26 Odgovoril jim Jesus i rěkl: Istinno, istinno govorju vam: Iščete Mene ne za to, da jeste viděli čudesa, ale da jeste jedli hlěb, i jeste najedli se.
-27 Starajte se ne o jedu, ktora pogyna, ale o jedu, ktora trvaje k věčnomu životu, ktory vam da Syn Člověčsky; ibo Jego zapečatal Bog Otec.
-28 Rěkli togdy Jemu: Čto budemo činiti, byhmo činili děla Božje?
-29 Odgovoril Jesus i rěkl jim: To jest dělo Božje, byste věrili v Togo, kogo On poslal.
-30 Rěkli Jemu togdy: Kaky znak Ty činiš, byhmo viděli i věrili Tobě? Čto činiš?
-31 Otci naši jedli mannu na pustynji, kako jest napisano: Hlěb s neba dal jim do jedanja.
-32 Rěkl jim togdy Jesus: Istinno, istinno govorju vam: Ne Mojzes vam dal hlěb s neba, ale Otec Moj da vam hlěb istinny s neba.
-33 Ibo hlěb Božji Toj jest, ktory stupaje s neba i život da světu.
-34 Togdy Jemu rěkli: Gospodine! daj nam vsegda togo hlěba.
-35 I rěkl jim Jesus: Ja Jesm hlěb života; kto do Mene prihodi, ne bude gladovati, a kto věri v Mene, nikogda žedati ne bude.
-36 Ale Jesm vam pověděl: jeste viděli Mene, a ne věrite.
-37 Vse, čto Mně davaje Otec, do Mene prijde, a togo, kto do Mene prijde, ne izkydnu proč.
-38 Ibo Jesm stupil s neba, ne abyh činil volju Svoju, ale volju Togo, ktory Mene poslal.
-39 A to jest volja Togo, ktory Mene poslal, Otca, dabyh iz vsego togo, čto Mně dal, ničto ne tratil, ale dabyh to vozkresil v poslědnjem dnju.
-40 A to jest volja Togo, ktory Mene poslal, daby každy, ktory vidi Syna, a věri v Njego, iměl život věčny; a Ja Jego vozkrešu v ovom poslědnjem dnju.
-41 I roptali Židi o Njem, da rěkl: Ja Jesm hlěb, ktory s neba stupil.
-42 I govorili: Či ne jest to Jesus, Syn Josefa, kogo my otca i mati znajemo; kako togda On pověda: Jesm s neba stupil?
-43 Togda odgovoril Jesus i rěkl jim: Ne roptajte medžu soboju.
-44 Nikto do Mene prijdti ne može, jestli Otec Moj, ktory Mene poslal, Jego ne pritegne; i Ja jego vozkrešu v poslědnjem dnju.
-45 Napisano jest u prorokov: I budut vsi poučeni od Boga; Každy, ktory slyšal od Otca, i naučil se, prihodi do Mene.
-46 To ne, aby kto viděl Otca, kromě Togo, kto jest od Boga; On viděl Otca.
-47 Istinno, istinno govorju vam: Kto věri v Mene, ima věčny život.
-48 Ja Jesm hlěbom života.
-49 Oči vaši jedli mannu na pustynji, a umrli.
-50 To jest hlěb, ktory s neba shodi; jestli by jego kto jedl, ne umre.
-51 Ja Jesm hlěbom živym, ktory shodil s neba: jestli by kto jedl od togo hlěba, živy bude na věky; a hlěb, ktory Ja dam, jest Tělo Moje, ktoro Ja dam za život sveta.
-52 Sporili se togdy Židi medžu soboju i kazali: Kako že Toj može nam dati Tělo Svoje do jedenja?
-53 I rěkl jim Jesus: Istinno, istinno govorju vam: Jestli ne budete jedli Těla Syna Člověčskogo, i pili krvi Jego, ne imate života v sobě.
-54 Kto je Tělo Moje, a pije Krov Moju, ima život věčny, a Ja jego vozbudžu v ovom poslědnjem dnju.
-55 Ibo Tělo Moje istinno jest jedoju, a Krov Moja istinno jest napojem.
-56 Kto je Tělo Moje i pije Krov Moju, vo Mně žive, a Ja v njem.
-57 Kako Mene poslal živy Otec, i Ja živu črěz Otca; tak kto Mene je, živy bude črěz Mene.
-58 To jest hlěb, ktory shodil s neba, ne kako oči vaši jedli mannu, a umrli; kto je toj hlěb, živy bude na věky.
-59 To govoril v synagogě, kak učil v Kafarnaumu.
-60 Mnogi togdy iz učenikov Jego slyšeče to, govorili: Tvrda to jest besěda, kto že jej slušati može?
-61 No znajuči Jesus sam v Sobě, da o tom roptajut Jego učeniki, rěkl jim: To vas uraža?
-62 Čto, jestli byste viděli Syna Člověčskogo vstupajučego, tudy, kde byl najprvo?
-63 Duh jest, ktory oživjaje, tělo ničto ne pomaga; slovesa, ktore Ja vam govorju, sut duhom i životom.
-64 No sut něktori iz vas, ktori ne věret; od početka znal Jesus, ktori byli ti, ktori ne věrili, i kym jest, ktory Jego iměl izdati;
-65 I govoril: nikto ne može prijdti do Mene, jestli by Jemu ne bylo dano od Otca Mojego.
-66 Od togo vrěmena mnogo učenikov Jego odšlo nazad, a už s Njim ne hodili.
-67 Togda rěkl Jesus ovym dvanadsetom: Tož vy hčete li odidti?
-68 I odgovoril Jemu Simon Petr: Gospodine! Do kogo pojdemo? Ty imaš slovesa života věčnogo;
-69 A my věrimo i jesmo poznali, da ty Jesi Hristos, Syn Boga živogo.
-70 Odgovoril jim Jesus: Či Jesm Ja ne dvanadset iz vas izbral? a jedin iz vas jest djablom.
-71 A to govoril o Judasu iskariotskom, synu Simona; ibo Jego toj izdati iměl, byvši jednym iz ovyh dvanadseti.
+9 Jest tu jedin mlady člověk (~junak), ktory (~koj) ima pet ječmennyh hlěbov i dvě ryby. Ale čto to jest za toliko mnogyh?
+10 Togda Jesus rěkl: Prikažite ljudam sěsti. A na tom městu bylo mnogo travy. Togda sědnuli muži, v čislu okolo pet tysečij.
+11 Togda Jesus vzel hlěby, blagodaril i razdal sědečim, i takože od ryb, koliko htěli (~iskali[bg]).
+12 A kogda se nasytili, rěkl Svojim učenikam: Sberite ostatky, ktore (~koje) ostali, daby ničto ne bylo izgubjeno.
+13 Togda sobrali i napolnili dvanadset košev ostatkov od pet ječmennyh hlěbov, ktore (~koje) ostali od tyh, ktori (~koji) jeli.
+14 Togda ti ljudi, kogda uviděli znamenje, ktoro (~koje) učinil Jesus, govorili: To jest istinno prorok, ktory (~koj) ima prijdti na svět.
+15 Togda Jesus, kogda poznal, da (~že) hčut (~iskat[bg]) prijdti i shvatiti Jego, daby Jego učinili kraljem, snova utekl na goru (~planinu[bg]) sam jedin.
+16 A kogda nastal večer, Jego učeniki sošli k morju.
+17 I vstupili v lodku (~čoln, malu lod) i plyvli na drugu stranu morja do Kafarnauma. I uže (~veče) byl mrak, a Jesus ješče ne prišel k njim.
+18 A morje bylo burno, ibo (~zatože) vějal silny větr.
+19 Kogda uže (~veče) veslami prěplyvli okolo dvadeset pet ili (~abo) trideset stadijev (~grečskyh měr dolžiny), uviděli Jesusa hodečego po morju i približajučego se k lodkě (~čolnu, maloj lodi), i prěstrašili se.
+20 A On jim rěkl: To Ja JESM. Ne bojite se.
+21 Togda htěli (~iskali[bg]) Jego vzeti v lodku (~čoln, malu lod), i momentalno lodka (~čoln, mala lod) byla pri zemji, kamo (~kudy) plyvli.
+22 Na drugy denj tolpa (~množstvo ljudij), ktora (~koja) stojala na drugoj straně morja, viděla, da (~že) tam ne bylo drugoj lodky (~čolna, maloj lodi), jedino (~toliko) jedna, i da (~že) Jesus ne vstupil so Svojimi učenikami v lodku (~čoln, malu lod), ale da (~že) Jego učeniki odplyvli sami.
+23 A druge lodky (~čolny, male lodi) prišli iz Tiberijady blizko města, kde jeli hlěb, kogda Gospod blagodaril.
+24 Togda, kogda tolpa (~množstvo ljudij) uviděla, da (~že) tam ne bylo Jesusa ni Jego učenikov, vstupili v lodky (~čolny, male lodi) i prišli do Kafarnauma, daby našli Jesusa.
+25 I kogda Jego našli na drugoj straně morja, rěkli Jemu: Rabbi (~Učitelju), kogda jesi tut prišel?
+26 Jesus jim odgovoril (~odpověděl) i rěkl: Istinno, istinno govorju vam: Iščete (~probujete najdti) Mene ne zatože (~ibo) jeste viděli znamenja, ale zatože (~ibo) jeste jeli od hlěbov i nasytili se.
+27 Starajte se ne o jedlo, ktoro (~koje) propadaje, ale o jedlo, ktoro (~koje) ostavaje v život (~žitje) věčny, ktoro (~koje) vam da Syn Člověčsky. Ibo (~zatože) Jego potvrdil svojeju pečatju Bog Otec.
+28 Togda rěkli k Njemu: Čto imamo činiti, dabyhmo dělali děla Božje?
+29 Jesus odgovoril (~odpověděl) i rěkl jim: To jest dělo Božje, dabyste věrili v Togo, ktorogo (~kojego) On poslal.
+30 Togda Jemu rěkli: Kako že znamenje Ty tvoriš, dabyhmo uviděli i věrili Tobě? Čto dělaješ?
+31 Naši otci jeli mannu na pustynji, kako jest napisano: Hlěb s neba dal jim jesti.
+32 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Ne Mojzes vam dal hlěb s neba, ale Moj Otec davaje vam istinny hlěb s neba.
+33 Ibo (~zatože) hlěb Božji jest Toj, ktory (~koj) shodi s neba i davaje život (~žitje) světu.
+34 Togda rěkli k Njemu: Gospodine, davaj nam vsegda (~vždy[zap]) toj hlěb.
+35 A Jesus jim rěkl: Ja jesm hlěb života (~žitja). Kto (~koj) prihodi ko Mně, ne bude gladny, i kto (~koj) věri v Mene, nikogda ne bude žedati (~hotěti piti).
+36 Ale jesm vam rěkl, da (~že) jeste Mene i viděli, a ne věrite.
+37 Vse, čto Mi davaje Otec, prijde ko Mně, i togo, kto (~koj) prihodi ko Mně, ne izkydnu (~izmetnu[bg],izbacim[srbcr], wyrzucę[pl]) von,
+38 ibo (~zatože) jesm sošel iz neba ne daby tvoril Moju volju, ale volju Togo, ktory (~koj) Mene poslal.
+39 A to jest volja Otca, ktory (~koj) Mene poslal, dabyh iz vsego, čto Mi dal, ničego ne izgubil, ale dabyh to vozkresil v poslědnji denj.
+40 A to jest volja Mojego Otca, ktory (~koj) Mene poslal, daby vsaky, kto (~koj) vidi Syna i věri v Njego, iměl život (~žitje) věčny, i Ja jego vozkrešu v poslědnji denj.
+41 Togda Židi (~Jevreji) roptali (~szemrali[pl]) o Njem, zatože (~ibo) rěkl: Ja jesm živy hlěb, ktory (~koj) jesm sošel s neba.
+42 I govorili: Či (~li) to ne jest Jesus, syn Josefa, ktorogo (~kojego) otca i mati (~majku) my znajemo? Kako že tutčas (~nyně) govori: Jesm sošel s neba?
+43 Togda Jesus odgovoril (~odpověděl) i rěkl jim: Ne roptajte (~ne szemrajcie[pl]) medžu soboju.
+44 Nikto ne može prijdti ko Mně, jestli jego ne pritegne (~privuče[jug]) Otec, ktory (~koj) Mene poslal. I Ja jego vozkrešu v poslědnji denj.
+45 Jest napisano u prorokov: I budut vsi naučeni od Boga. Vsaky, kto (~koj) slyšal od Otca i naučil se, prihodi ko Mně.
+46 Ne da (~že) by někto viděl Otca, jedino (~toliko) Toj, ktory (~koj) jest od Boga, On viděl Otca.
+47 Istinno, istinno govorju vam: Kto (~koj) věri v Mene, ima život (~žitje) věčny.
+48 Ja jesm hlěb života (~žitja).
+49 Vaši otci jeli mannu na pustynji i umrli.
+50 To jest hlěb, ktory (~koj) shodi iz neba, daby kto (~koj) od njego je, ne umrl.
+51 Ja jesm živy hlěb, ktory (~koj) jesm sošel s neba. Jestli kto (~koj) bude jesti od togo hlěba, bude žiti na věky. A hlěb, ktory (~koj) Ja dam, jest Moje tělo za život (~žitje) světa.
+52 Togda se Židi (~Jevreji) sporili medžu soboju, govoreči: Kako nam On može dati Svoje tělo jesti?
+53 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Jestli ne budete jesti těla Syna Člověčskogo i piti Jego krvi, ne budete iměti života (~žitja) v sobě.
+54 Kto (~koj) je Moje tělo i pije Moju krov, ima život (~žitje) věčny, i Ja jego vozkrešu v poslědnji denj.
+55 Ibo (~zatože) Moje tělo istinno jest jedlo, i Moja krov istinno jest pitje.
+56 Kto (~koj) je Moje tělo i pije Moju krov, ostavaje vo Mně, i Ja v njem.
+57 Kako Mene poslal živy Otec, i Ja živu črěz (~prěz) Otca, tako i kto (~koj) je Mene, i on bude žiti črěz (~prěz) Mene.
+58 To jest hlěb, ktory (~koj) sošel s neba. Ne kako vaši otci jeli mannu i umrli. Kto (~koj) je toj hlěb, bude žiti na věky.
+59 To rěkl v synagogě, učeči v Kafarnaumu.
+60 Togda mnogi iz Jego učenikov, kogda to uslyšali, rěkli: Tvrdo jest to slovo, i kto (~koj) može jego slušati?
+61 A Jesus, znajuči v Sobě, da (~že) Jego učeniki o tom roptajut (~szemrzą[pl]), rěkl jim: Či (~li) se o to spotknete (~odpadete)?
+62 Čto togda, jestli uvidite Syna Člověčskogo vozhodečego tamo, kde byl prvo?
+63 Duh jest, ktory (~koj) davaje život (~žitje); tělo ničego ne pomaga. Slova, ktore (~koje) jesm vam govoril, sut duh i život (~žitje).
+64 Ale sut něktori iz vas, ktori (~koji) ne věret. Ibo (~zatože) Jesus od početka (~načala) znal, kto (~koj) sut ti, ktori (~koji) ne věret, i kto (~koj) Jego ima prědati.
+65 I govoril: Zato jesm vam rěkl, da (~že) nikto ne može prijdti ko Mně, jestli jemu ne bude dano od Mojego Otca.
+66 Od togo vrěmena mnogi iz Jego učenikov odšli nazad i uže (~veče) ne hodili s Njim.
+67 Togda Jesus rěkl Dvanadseti: Či (~li) i vy hčete (~iskate[bg]) odidti?
+68 Simon Petr Jemu odgovoril (~odpověděl): Gospodine, k komu pojdemo? Ty imaš slova věčnogo života (~žitja).
+69 I my jesmo uvěrili i poznali, da (~že) Ty jesi Hristos, Syn Božji.
+70 Jesus jim odgovoril (~odpověděl): Či (~li) Ja vas, dvanadset, ne izbral? A jedin iz vas jest djabol.
+71 A govoril o Judasu Iskariotskom, synu Simona, ibo (~zatože) on, jedin iz Dvanadseti, iměl Jego prědati.
 
 ## Razděl 7
 
-1 Potom hodil Jesus po Galileji; ibo ne htěl byvati v zemji Judejskoj, ibo Židi iskali Jego ubiti.
-2 I bylo blizko židovskogo sveta šatorov.
-3 Togda rěkli Jemu brati Jego: odidi odsud, i idi do Judejskoj zemje, daby učeniki Tvoji viděli děla tvoje, ktore činiš.
-4 Ibo nikto ne čini ničego v tajnosti, kto hoče byti viděny; jestli Ty take věči činiš, javi se svetu.
-5 Ibo i brati Jego ne věrili v Njego.
-6 I rěkl jim Jesus: Čas Moj ješče ne došel; ale čas vaš vsegda jest gotovy.
-7 Ne može vas svět nenaviděti, ale Mene nenavidi; ibo Ja svědču o Njem, da děla jego zle sut.
-8 Idite že vy na to sveto, Ja že ješče ne idu na toj denj svety; ibo Moj čas ješče ne izpolnil se.
-9 A to jim povědavši, ostal v Galileji.
-10 A kogdy pošli brati Jego, togda i On pošel na sveto, ne javno, ale kakoby tajemno.
-11 A Židi iskali Jego v sveto i govorili: Kde že On jest?
-12 I bylo o Njem veliko roptanje medžu ljudami; ibo jedni govorili: On jest dobry; a drugi govorili: Ne, On obmanyva ljudij.
-13 O Njem nikto javno ne govoril, za bojaznj prěd židami.
-14 A kogdy už minula polovina sveta, vstupil Jesus do svetilišča i učil.
-15 I divili se Židi, I govorili: Kako že On zna Pismo, kak ne učil se?
-16 Odgovoril jim Jesus i rěkl: Nauka Moja ne jest Moja, ale Togo, ktory poslal Mene.
-17 Jestli by kto htěl tvoriti volju Jego, toj bude mogl poznati, jestli ta nauka jest od Boga, ili Ja sam od Sebe govorju.
-18 Kto od samogo sebe govori, hvaly vlastnoj išče; ale kto išče hvaly Togo, ktory poslal Jego, toj jest pravdivy, a ne jest v njem nespravědlivosti.
-19 Či vam Mojzes ne dal zakona? A ne jedin iz vas ne čini zakona. Čemu iščete Mene ubiti?
-20 Odgovoril narod i rěkl: Djabla imaš; kto Tebe išče ubiti?
-21 Odgovoril Jesus i rěkl jim: Jedno dělo Jesm tvoril, a vsi se tomu divite!
-22 Zato Mojzes dal vam obrězanje (toliko ono ne bylo od Mojzesa, ale od otcev), a v subotu obrěžete člověka.
-23 Jestli člověk prijma obrězanje v subotu, aby ne byl narušeny zakon Mojzesa. Čemu se na Mene gněvate, da Jesm cělogo člověka uzdravil v subotu?
-24 Ne sudite po viděnju, ale sudite spravědlivym sudom.
-25 Govorili togdy něktori iz Jerusalema: Či to ne jest Toj, ktorogo iščut ubiti?
-26 Vot, On javno govori, a ničto Jemu ne govoret. Či pravdivo poznali starši, da On jest istinno Hristos?
-27 Ale my znamo, odkud On jest; no kogda Hristos prijde, nikto ne bude znal, odkud byl.
-28 Togdy Jesus v svetilišču učil i govoril: I Mene znate, i odkud Jesm, znate; a Jesm ne prišel sam v Mojem imenu, ale Toj jest pravdivy, ktory poslal Mene i vy ne znate.
-29 A Jego Ja znam; ibo Jesm od Njego, a On poslal Mene.
-30 I iskali, kako by Jego pojmati; ale ne jedin ne dvignul na Njego ruky; ibo ješče ne prišla časina Jego.
-31 I mnogo jih iz naroda uvěrili v Jesusa i govorili: Hristos, kogda prijde, li veče čudesov učini, než  On učinil?
-32 A slyšali fariseji, da to narod o Njem roptal; i poslali fariseji i starši svečenniki slugy, daby Jego pojmali.
-33 Rěkl jim Jesus: Ješče na malo vrěme Jesm s vami; potom pojdu do Togo, ktory Mene poslal.
-34 Iskati Mene budete, ale ne najdete; a kde Ja budu, vy prijdti ne možete.
-35 Govorili Židi medžu soboju: Kudy Toj pojde, da my Jego ne najdemo? Či do Grkov pojde i bude učiti jih?
-36 Čto to za slovo, ktoro izrěkl: Iskati Mene budete, ale ne najdete, i kde Ja budu, vy prijdti ne možete?
-37 A v poslědnjem dnju velikogo ovogo prazdnika stal Jesus i kazal glasno: Jestli li kto žeda vodu, nehaj do Mene prijde, i pije.
-38 Kto věri v Mene, kako govori Pismo: rěky vody živoj iztekut iz života jego.
-39 (A to govoril o Duhu, kogo prijeti iměli věreči v Jesusa; ibo ješče ne byl dany Duh Svety, zatože ješče Jesus ne byl slavjeny.)
-40 Mnogo jih togdy iz ovogo naroda, slyšeči te slovesa, govorili: Toj jest istinno prorokom.
-41 A drugi govorili: Toj jest Hristos; ale něktori govorili: Či iz Galileji prijde Hristos?
-42 Či ne govori Pismo, da iz sěmena Davida i iz městečka Betlehema, kde byl David, prijde Hristos?
-43 A tako razdělil se za Njego narod.
-44 I hotěli Jego něktori iz njih pojmati; ale ne jedin ne směl se dotknuti Jego rukoju svojeju.
-45 Prišli togdy slugy k staršim svečennikam i k farisejam; ktori jim rěkli: Čego jeste Jego ne privedli?
-46 Odgovorili slugi: Nikogda tak ne govoril člověk, kak Toj Člověk.
-47 I odgovorili jim fariseji: Či i vy jeste obmanuti?
-48 Či někto uvěril v Njego iz starših ili iz farisejev?
-49 Toliko ti ljudi, ktori ne znajut zakona, prokleti sut.
-50 I rěkl jim Nikodem, ktory prišel nočju k Njemu, ktory byl jedin iz njih:
-51 Či zakon naš sudi člověka, kak ješče jego ne razpytal i poznal, čto čini?
-52 I oni jemu odgovorili i rěkli: Či i ty jesi iz Galileje? Razbiraj Pismo i uvidiš, da prorok iz Galileje ne voznese se.
-53 I pošel každy do svojego doma.
+1 Potom (~poslě) Jesus hodil po Galileji, ibo (~zatože) ne htěl (~iskal[bg]) hoditi po Judeji, zatože (~ibo) Židi (~Jevreji) iskali Jego ubiti.
+2 A blizko byl denj sveta Židov (~Jevrejev), Sveto Šatorov.
+3 Togda rěkli k Njemu Jego brati: Odidi odtud i idi do Judeje, daby i Tvoji učeniki viděli Tvoje děla, ktore (~koje) tvoriš.
+4 Ibo (~zatože) nikto ne čini ničego v tajnosti, kogda sam hče (~iska[bg]) byti javno izvěstny. Jestli to tvoriš, pokaži Sebe světu.
+5 Ibo (~zatože) ni Jego brati ne věrili v Njego.
+6 Togda rěkl jim Jesus: Moj čas (~vrěme) ješče ne prišel, a vaš čas (~vrěme) jest vsegda (~vždy[zap]) gotovy.
+7 Svět ne može vas nenaviděti (~mrziti[jug]), ale Mene nenavidi (~mrzi[jug]), zatože (~ibo) Ja svědču o njem, da (~že) jego děla sut zle.
+8 Vy idite na toj denj sveta; Ja ne idu na toj denj sveta, ibo (~zatože) Moj čas (~vrěme) ješče ne izpolnil se.
+9 Kogda jim to rěkl, sam ostal v Galileji.
+10 A kogda Jego brati odšli, togda i On odšel na denj sveta, ne javno, ale kako v tajnosti.
+11 Togda Židi (~Jevreji) iskali Jego v denj sveta i govorili: Kde jest On?
+12 I bylo o Njem mnogo roptanja (~szemrania[pl]) v tolpě (~množstvu ljudij). Ibo (~zatože) jedni govorili: On jest dobry. A drugi govorili: Ne, ale obmanyvaje ljudij.
+13 Ale nikto o Njem javno ne govoril iz straha prěd Židami (~Jevrejami).
+14 A kogda uže (~veče) byla polovina dnjev sveta, Jesus vstupil v svetilišče i učil.
+15 I divili se Židi (~Jevreji), govoreči: Kako On zna Pisma, kogda se ne učil?
+16 Jesus jim odgovoril (~odpověděl) i rěkl: Moja nauka ne jest Moja, ale Togo, ktory (~koj) Mene poslal.
+17 Jestli kto (~koj) hče (~iska[bg]) tvoriti Jego volju, pozna o toj naukě, či (~li) jest od Boga, ili (~abo) Ja govorju sam od Sebe.
+18 Kto (~koj) govori sam od sebe, išče (~probuje najdti) svojej slavy. Ale kto (~koj) išče (~probuje najdti) slavy Togo, ktory (~koj) jego poslal, toj jest istinny i v njem ne jest nepravdy (~nespravědlivosti).
+19 Či (~li) vam Mojzes ne dal zakona (~prawa[pl])? A nikto iz vas ne izpolnjaje zakona (~prawa[pl]). Čemu iščete (~probujete najdti) Mene ubiti?
+20 Tolpa (~množstvo ljudij) odgovorila (~odpověděla) i rěkla: Imaš demona (~črta). Kto (~koj) Tebe išče (~probuje najdti) ubiti?
+21 Jesus odgovoril (~odpověděl) i rěkl jim: Jedno dělo jesm učinil, i vsi se divite.
+22 Zato Mojzes dal vam obrězanje (ne da (~že) jest od Mojzesa, ale od otcev), i v subotu činite obrězanje člověku.
+23 Jestli člověk prijmaje obrězanje v subotu, daby ne byl narušeny zakon (~prawo[pl]) Mojzesa, čemu se na Mene gněvate, da (~že) jesm cělogo člověka uzdravil v subotu?
+24 Ne sudite po vidu, ale sudite pravednym sudom.
+25 Togda něktori iz Jerusalema govorili: Či (~li) to ne jest Toj, ktorogo (~kojego) iščut (~probujut najdti) ubiti?
+26 I gledajte, javno govori, i ničego Jemu ne govoret. Či (~li) načelniki istinno poznali, da (~že) On jest Hristos?
+27 Ale my znajemo, odkud On jest. A kogda Hristos prijde, nikto ne znaje, odkud jest.
+28 Togda Jesus kričal v svetilišču, učeči i govoreči: I Mene znajete, i odkud jesm, znajete. A sam od Sebe ne jesm prišel, ale istinny jest Toj, ktory (~koj) Mene poslal, ktorogo (~kojego) vy ne znajete.
+29 Ja Jego znaju, ibo (~zatože) jesm od Njego, i On Mene poslal.
+30 Togda iskali Jego shvatiti, ale nikto ne položil na Njego ruky, ibo (~zatože) ješče ne prišla Jego časina.
+31 A mnogi iz tolpy (~množstva ljudij) uvěrili v Njego i govorili: Kogda Hristos prijde, či (~li) učini veče znamenij, než (~nego[jug],otkolkoto[bg]) Toj tvori?
+32 Fariseji uslyšali, da (~že) tolpa (~množstvo ljudij) to o Njem roptala (~szemrał tłum[pl]), i načelniki i fariseji poslali služebnikov, daby Jego shvatili.
+33 Togda rěkl jim Jesus: Ješče malo vrěmena jesm s vami, i idu k Tomu, ktory (~koj) Mene poslal.
+34 Budete Mene iskati (~probovati najdti), a ne najdete. I kde Ja jesm, vy ne možete prijdti.
+35 Togda Židi (~Jevreji) rěkli medžu soboju: Kamo (~kudy) On ima idti, da (~že) Jego ne najdemo? Či (~li) ima idti k tym, ktori (~koji) sut razsějani medžu poganami, i učiti poganov?
+36 Čto to jest za slovo, ktoro (~koje) rěkl: Budete Mene iskati (~probovati najdti), a ne najdete, i kde Ja jesm, vy ne možete prijdti?
+37 A v poslědnji veliky denj sveta stojal Jesus i kričal, govoreči: Jestli kto (~koj) žeda (~hče piti), nehaj prijde ko Mně i pije.
+38 Kto (~koj) věri v Mene, kako govori Pismo, iz jego vnutrnosti budut tekti rěky živoj vody.
+39 A to rěkl o Duhu, ktorogo (~kojego) imali prijeti ti, ktori (~koji) věret v Njego. Ibo (~zatože) Duh ješče ne byl dany, zatože (~ibo) Jesus ješče ne byl proslavjeny.
+40 Togda mnogi iz toj tolpy (~množstva ljudij), kogda uslyšali te Jego slova, govorili: To jest istinno prorok.
+41 Drugi govorili: To jest Hristos. A něktori govorili: Či (~li) Hristos prijde iz Galileje?
+42 Či (~li) ne govori Pismo, da (~že) Hristos prijde iz sěmena Davida i iz Betlehema, sela (~vsi[zap]), kde byl David?
+43 Tako iz povoda Njego nastal razdor v tolpě (~množstvu ljudij).
+44 A něktori iz njih htěli (~iskali[bg]) Jego shvatiti, ale nikto ne položil na Njego ruky.
+45 Togda služebniki prišli k najvysšim kaplanam i farisejam. I oni jim rěkli: Čemu jeste Jego ne privedli?
+46 Služebniki odgovorili (~odpověděli): Nikogda ne govoril člověk tako, kako toj Člověk.
+47 Togda jim fariseji odgovorili (~odpověděli): Či (~li) i vy jeste obmanuti?
+48 Či (~li) uvěril v Njego někto iz načelnikov ili (~abo) iz farisejev?
+49 Ale ta tolpa (~množstvo ljudij), ktora (~koja) ne znaje zakona (~prawa[pl]), jest prokleta.
+50 Rěkl k njim Nikodem, toj, ktory (~koj) prišel k Njemu v noči i byl jedin iz njih:
+51 Či (~li) naš zakon (~prawo[pl]) sudi člověka, jestli prvo jego ne uslyši i ne pozna, čto čini?
+52 Odgovorili (~odpověděli) i rěkli jemu: Či (~li) i ty jesi Galilejec? Izslěduj Pisma i pogledaj, da (~že) iz Galileje prorok ne vstavaje.
+53 I vratil se každy (~vsaky) do svojego doma.
 
 ## Razděl 8
 
-1 A Jesus pošel na Goru Maslinovu.
-2 Potom rano prišel do svetilišča, i cěly narod sobral se k Njemu; usědl i učil jih.
-3 I privedli k Njemu učeni v Pismu i fariseji ženu, ktoro zastano pri prěljubstvu, i postavivši ju posrěd,
-4 rěkli Jemu: Učitelju! Tu ženu zastali pri samom činu prěljubstva;
-5 A v zakonu nam Mojzes pověděl take kamenovati; a Ty čto govoriš?
-6 A to govorili, izkušajuči Jego, daby mogli Jego obviniti. A Jesus sklonivši se dolu, pisal prstom na zemji.
-7 A kogda ne ustali pytati Jego, On voznesl se, rěkl jim: Kto jest bez grěha iz vas, nehaj na nju prvy kamen kydne.
-8 A sklonivši se dolu, pisal na zemji.
-9 A kogda oni to uslyšali, jedin za drugym izhodil, počevši od starših do poslědnyh, poka toliko sam Jesus ostal, a žena posrěd stojala.
-10 A voznesši se Jesus rěkl jej: Ženo! Kde sut oni, ktori na tebe se skaržili? Nikto tebe ne osudil?
-11 A ova žena rěkla: Nikto, Gospodine! A Jesus jej rěkl: A tož Ja tebe ne osudžu; idi že, a uže veče ne grěši.
-12 A vot snova jim rěkl Jesus: Ja Jesm světlo světa; kto mně slěduje, ne bude hodil v temnosti, ale bude iměti světlo života.
-13 I rěkli Jemu togdy fariseji: Ty sam o Sobě svědčiš, a svědočstvo Tvoje ne jest istinno.
-14 Odgovoril Jesus jim: Hot ja svědču sam o Sobě, jednako istinno jest svědočstvo Moje; ibo znam, odkud prišel i kudy idu; no vy ne znate, odkud jesm prišel i kudy idu.
-15 Vy po tělu sudite; ale Ja nikogo ne sudžu.
-16 A jestli Ja sudžu, Moj sud jest pravdivy, ibo Ja ne jesm sam, ale Jesm s Otcem, ktory Mene poslal.
-17 V vašem zakonu jest napisano, da svědočstvo dvoh ljudij jest pravdivo.
-18 Ja Jesm, ktory sam o Sobě davaju svědočstvo, i Moj Otec, ktory poslal Mene, svědočstvo davaje o Mně.
-19 Potom govorili Jemu: Kde jest Tvoj Otec? Jesus odgovoril: Ne znajete ne Mene, ne Mojego Otca. Byste znali Mene, znali byste i Mojego Otca.
-20 Te slova govoril Jesus v skarbnici, učil v svetilišču, i nikto Jego ne pojmal, ibo Jego čas ješče ne prišel.
-21 On jim govoril: Ja odhodžu, i budete Mene iskati, a umrete v vašem grěhu. Kudy Ja idu, vy ne možete prijdti.
-22 Židi govorili: Či on ubije Sebe, da kaže: Kudy Ja idu, vy ne možete prijdti?
-23 Jesus jim govoril: Vy jeste iz nizkosti, a Ja iz vyšiny. Vy jeste iz togo světa, a Ja ne Jesm iz togo světa.
-24 Slědovateljno Ja vam govoril, da umrete v grěhah vaših. Jestli ne věrite, da Ja JESM, umrete v vaših grěhah.
-25 Oni Jego pytali: Kto Ty jesi? Jesus jim odgovoril: Početok, ktory do vas govorju.
-26 Mnogo imam o vas govoriti i suditi. Ale Toj, ktory poslal Mene, jest pravdivy, i Ja govorju svetu to, čto slyšal od Njego.
-27 Oni ne razuměli, da jim govoril o Otcu.
-28 Jim Jesus govoril: Kogdy vozysite Syna Člověčskogo, poznate, da Ja JESM, i ne činim ničego sam od Sebe, ale govorju tako, kako Mene naučil Moj Otec.
-29 A Toj, ktory poslal Mene, jest so Mnoju. Otec Mene ne ostavil samogo, ibo Ja vsegda činim to, čto Jemu se podoba.
-30 Kogdy On to govoril, mnogo jih uvěrilo v Njego.
-31 Togdy rěkl Jesus Židam, ktori Jemu uvěrili: Jestli vy ostanete v Mojem slovu, istinno učenikami Mojimi budete;
-32 Poznajete pravdu, i pravda vas osvobodi.
-33 I odgovorili Jemu: My jesmo sěme Abrahama, a nikogda jesmo ne služili nikomu; kako že ty govoriš: Svobodnymi budete?
-34 Odgovoril jim Jesus: Istinno, istinno govorju vam, i da každy, kto čini grěh, slugoju jest grěha.
-35 A sluga ne žive v domu na věky, ale Syn žive na věky.
-36 Ibo jestli vas Syn osvobodi, istinno svobodnymi budete.
-37 Znam, da jeste sěmenom Abrahama; ale iščete Mene ubiti, ibo slovo Moje ne imaje u vas města.
-38 Ja, čto Jesm viděl u Otca Mojego, govorju, a vy činite tož to, čto jeste viděli u otca vašego.
-39 Odgovorili Jemu i rěkli: Otec naš jest Abraham. Rěkl jim Jesus: Byste byli synami Abrahama, činili byste učinky Abrahama.
-40 Ale nyně iščete, abyste Mene ubili, Člověka Togo, ktory vam pravdu govoril, ktoru Jesm slyšal od Boga; Togo Abraham ne činil.
-41 Vy činite učinky otca vašego. Rěkli Jemu togdy: My iz prěljubstva ne jesmo splodženi, jedinogo že Otca imamo, Boga.
-42 Togdy jim rěkl Jesus: By Bog byl Otcem vašim, togdy byste Mene ljubili, ibo Jesm od Boga izšel i prišel, a ne sam od Sebe prišel. On Mene poslal.
-43 Čemu sloves Mojih ne pojmate? Až ne možete slušati rěči mojej.
-44 Vaš otec jest djabol. Vy želanja otca vašego činiti hčete; on byl ubijceju od početka i v pravdě ne ostal, ubo v njem pravdy ne imaš: kogda govori, lže. Ibo jest lžecem i otcem lži.
-45 A jestli pravdu govorju, ne věrite Mně.
-46 Kto iz vas obvini Mene za grěh? Jestli pravdu govorju, čemu vy Mně ne věrite?
-47 Kto jest od Boga, slov Božjih sluša; po tomu vy ne slušate, da vy ne jeste od Boga.
-48 Odgovorili togdy Židi i rěkli Jemu: Či my ne dobro govorimo, da ty jesi Samaritaninom i črta imaš?
-49 Odrěkl Jesus: Ja ne imam črta, ale čču Otca Mojego; a vy jeste Mene ne čtili.
-50 Ja ne išču slavy Mojej; jest On, kto išče i sudi.
-51 Istinno, istinno govorju vam: Jestli kto slova Moje zadržati bude, smrti ne uzri na věky.
-52 Togdy Jemu rěkli Židi: Tutčas jesmo poznali, da črta imaš. Abraham umrl i proroki; a ty govoriš: Jestli kto slova Moje zadržati bude, smrti ne obgleda na věky.
-53 Či Ty jesi boljši od otca našego Abrahama, ktory umrl? I proroki umrli. Za kogo Ty se činiš?
-54 Odgovoril Jesus: Jestli Ja sam Sebe hvalju, slava Moja ničto ne jest. Jest Otec Moj, ktory Mene hvali, o kom vy govorite, da On jest vaš Bog.
-55 Ale Jego ne znajete. A Ja Jego znam; i jestli byh rěkl, da Jego ne znam, byl byh podobny vam, lžecem; ale Jego znam i slovesa Jego strěgu.
-56 Abraham, vaš otec, s radostju želal, aby viděl Moj denj; i viděl i radoval se.
-57 Togdy rěkli Židi Jemu: Petdeset lět Ty ješče ne imaš, a Abrahama jesi viděl?
-58 Rěkl jim Jesus: Istinno, istinno govorju vam: Skorěje než Abraham byl, JA JESM.
-59 Vozdvignuli togdy kamenje, aby na Njego metnuti; ale Jesus skryl se i izšel iz svetilišča.
+1 A Jesus odšel na Olivnu goru (~planinu[bg]).
+2 I rano utrom snova prišel v svetilišče, i ves (~cěly) narod prišel k Njemu, i On sědnuvši učil jih.
+3 I učeni v Pismu i fariseji privedli ženu, pojmanu v prěljubstvu, i postavili ju na srědinu,
+4 i rěkli Jemu: Učitelju, ta žena tutčas (~nyně) byla pojmana v prěljubstvu.
+5 A v zakonu (~prawie[pl]) nam Mojzes prikazal (~skomandoval) takyh kamenovati (~ubivati kamenjem). A Ty čto govoriš?
+6 A to govorili, pokušajuči Jego, daby mogli Jego obviniti. A Jesus, naklonivši se dolu, pisal prstom po zemji.
+7 A kogda Jego dalje pytali (~sprosili[ru]), vstal i rěkl jim: Kto (~koj) iz vas jest bez grěha, nehaj prvy kydne (~metne[bg],baci[srbcr], rzuci[pl]) na nju kamenj.
+8 I snova naklonivši se, pisal po zemji.
+9 A kogda to uslyšali, izhodili jedin za drugym, počinajuči (~načinajuči) od starějših. I ostal sam Jesus i žena, ktora (~koja) stojala na srědině.
+10 A Jesus vstal i rěkl jej: Ženo, kde sut ti, ktori (~koji) tebe obvinjali? Nikto tebe ne osudil?
+11 Ona rěkla: Nikto, Gospodine. A Jesus rěkl: Ni Ja tebe ne osudžu. Idi i uže (~veče) ne grěši.
+12 Togda Jesus snova k njim govoril, govoreči: Ja jesm světlo světa. Kto (~koj) ide za Mnoju, ne hodi v mraku, ale bude iměti světlo života (~žitja).
+13 Togda Jemu rěkli fariseji: Ty svědčiš sam o Sobě; Tvoje svědočstvo ne jest istinno.
+14 Jesus odgovoril (~odpověděl) i rěkl jim: I jestli Ja svědču sam o Sobě, Moje svědočstvo jest istinno, ibo (~zatože) znaju, odkud jesm prišel i kamo idu. A vy ne znajete, odkud prihodžu ili (~abo) kamo idu.
+15 Vy sudite po tělu; Ja nikogo ne sudžu.
+16 A jestli Ja sudžu, Moj sud jest istinny, ibo (~zatože) ne jesm sam, ale Ja i Otec, ktory (~koj) Mene poslal.
+17 I v vašem zakonu (~prawie[pl]) jest napisano, da (~že) svědočstvo dvoh ljudij jest istinno.
+18 Ja jesm, ktory (~koj) svědču sam o Sobě, i svědči o Mně Otec, ktory (~koj) Mene poslal.
+19 Togda Jemu govorili: Kde jest Tvoj Otec? Jesus odgovoril (~odpověděl): Ne znajete ni Mene, ni Mojego Otca. Jestliby jeste znali Mene, može byti, znali byste i Mojego Otca.
+20 Te slova Jesus govoril pri skarbničkě, učeči v svetilišču. I nikto Jego ne shvatil, ibo (~zatože) ješče ne prišla Jego časina.
+21 Togda jim Jesus snova rěkl: Ja odhodžu, i budete Mene iskati (~probovati najdti), i umrete v vašem grěhu. Kamo Ja idu, vy ne možete prijdti.
+22 Togda Židi (~Jevreji) govorili: Či (~li) ubije samogo Sebe, zatože (~ibo) rěkl: Kamo Ja idu, vy ne možete prijdti?
+23 I govoril jim: Vy jeste od dola, Ja jesm od gory (~svyše). Vy jeste od togo světa, Ja ne jesm od togo světa.
+24 Zato jesm vam rěkl, da (~že) umrete v vaših grěhah. Ibo (~zatože) jestli ne uvěrite, da (~že) Ja jesm, umrete v vašem grěhu.
+25 Togda Jemu govorili: Kto (~koj) Ty jesi? Rěkl jim Jesus: Početok (~načelo), Ja, ktory (~koj) i govorju vam.
+26 Mnogo imam o vas govoriti i suditi. Ale Toj, ktory (~koj) Mene poslal, jest istinny, i Ja govorju na světu to, čto jesm slyšal od Njego.
+27 I ne poznali, da (~že) jim govoril o Bogu kako o Svojem Otcu.
+28 Togda rěkl jim Jesus: Kogda voznesete Syna Člověčskogo, togda poznajete, da (~že) Ja JESM i da (~že) ničego ne činju sam od Sebe, ale govorju to, kako Mene naučil Otec.
+29 I Toj, ktory (~koj) Mene poslal, jest so Mnoju i ne ostavil Mene samogo, ibo (~zatože) Ja vsegda (~vždy[zap]) tvorju to, čto jest Jemu ugodno.
+30 Kogda On to govoril, mnogi uvěrili v Njego.
+31 Togda Jesus govoril k Židam (~Jevrejam), ktori (~koji) Jemu uvěrili: Jestli vy ostanete v Mojem slovu, istinno budete Moji učeniki,
+32 i poznajete pravdu (~istinu), i pravda (~istina) vas osvobodi.
+33 Odgovorili (~odpověděli) Jemu: My jesmo sěme Abrahama i nikogda nikomu ne služili. Kako Ty govoriš: Budete svobodni?
+34 Jesus jim odgovoril (~odpověděl): Istinno, istinno govorju vam, da (~že) vsaky, kto (~koj) čini grěh, jest rab (~sluga) grěha.
+35 A rab (~sluga) ne ostavaje v domu na věky, ale syn ostavaje na věky.
+36 Togda jestli vas Syn osvobodi, istinno budete svobodni.
+37 Znaju, da (~že) jeste syni Abrahama, ale iščete (~probujete najdti) Mene ubiti, ibo (~zatože) Moje slovo ne ima v vas města.
+38 Ja govorju to, čto jesm viděl u Mojego Otca, a vy činite to, čto jeste viděli u vašego otca.
+39 Odgovorili (~odpověděli) i rěkli Jemu: Naš otec jest Abraham. Rěkl jim Jesus: Jestli jeste syni Abrahama, tvorite děla Abrahama.
+40 Ale tutčas (~nyně) iščete (~probujete najdti) Mene ubiti, člověka, ktory (~koj) jesm vam govoril pravdu (~istinu), ktoru (~koju) jesm slyšal od Boga. Togo Abraham ne činil.
+41 Vy tvorite děla vašego otca. Togda Jemu rěkli: My ne jesmo rodženi iz bluda; jedinogo Otca imamo, Boga.
+42 Togda rěkl jim Jesus: Jestliby Bog byl vaš Otec, istinno byste Mene ljubili, ibo (~zatože) Ja jesm izšel od Boga i prišel. Ibo (~zatože) ne jesm prišel sam od Sebe, ale On Mene poslal.
+43 Čemu ne razumějete Mojej rěči? Zatože (~ibo) ne možete slušati Mojego slova.
+44 Vy jeste od otca djabla i hčete (~iskate[bg]) tvoriti pohoty vašego otca. On byl ubijca od početka (~načala) i ne stojal v pravdě (~istině), ibo (~zatože) v njem ne jest pravdy (~istiny). Kogda govori lož (~kłamstwo[pl]), govori od svojego, ibo (~zatože) jest lžec (~kłamca[pl]) i otec lži.
+45 A Mně, zatože (~ibo) govorju pravdu (~istinu), ne věrite.
+46 Kto (~koj) iz vas Mene obvini iz grěha? Jestli vam govorju pravdu (~istinu), čemu Mi ne věrite?
+47 Kto (~koj) jest od Boga, slyši Božje slova. Zato vy ne slyšite, ibo (~zatože) ne jeste od Boga.
+48 Togda Židi (~Jevreji) odgovorili (~odpověděli) i rěkli Jemu: Či (~li) ne govorimo prav, da (~že) Ty jesi Samaritanin i imaš demona (~črta)?
+49 Jesus odgovoril (~odpověděl): Ja ne imam demona (~črta), ale davaju čest Mojemu Otcu, a vy Mene obezčestili.
+50 A Ja ne išču (~probuju najdti) Mojej slavy. Jest Toj, ktory (~koj) išče (~probuje najdti) i sudi.
+51 Istinno, istinno govorju vam: Jestli kto (~koj) shrani Moje slovo, ne uvidi smrti na věky.
+52 Togda Židi (~Jevreji) rěkli: Tutčas (~nyně) jesmo poznali, da (~že) imaš demona (~črta). Abraham umrl i proroki, a Ty govoriš: Jestli kto (~koj) shrani Moje slovo, ne vkusi smrti na věky.
+53 Či (~li) Ty jesi večši od našego otca Abrahama, ktory (~koj) umrl? I proroki umrli. Za kogo (~kojego) Sebe imaš?
+54 Jesus odgovoril (~odpověděl): Jestli Ja slavju samogo Sebe, Moja slava ničego ne jest. Jest Moj Otec, ktory (~koj) Mene slavi, o ktorom (~kojem) vy govorite, da (~že) jest vaš Bog.
+55 I ne jeste Jego poznali, a Ja Jego znaju. I jestli rěčem, da (~že) Jego ne znaju, budu podobny vam, lžec (~kłamca[pl]). Ale Jego znaju i Jego slovo shranjaju.
+56 Abraham, vaš otec, veselil se, da (~že) uvidi Moj denj; i uviděl i obradoval se.
+57 Togda Židi (~Jevreji) rěkli k Njemu: Ješče ne imaš petdeset lět (~godov), i Abrahama jesi viděl?
+58 Rěkl jim Jesus: Istinno, istinno govorju vam: Prěd tym, kako Abraham stal se, Ja JESM.
+59 Togda vzeli kamenje, daby kydali (~metali[bg],bacali[srbcr], rzucali[pl]) na Njego. Ale Jesus skryl se i vyšel (~izšel) iz svetilišča.
 
 ## Razděl 9
 
-1 I mimo iduči, uzrěl člověka slěpogo od rodženja.
-2 I pytali Jego učeniki Jego: Učitelju! Kto sgrěšil, toj ili roditelji Jego, da slěpym se narodil?
-3 Odgovoril Jesus: Ne toj sgrěšil, ne roditelji jego; No stalo se tak, daby se okazali děla Božje na njem.
-4 Mně trěba činiti děla ovogo, ktory Mene poslal, poka denj jest; prihodi noč, kogda ne jedin ne bude mogti ničto dělati.
-5 Poka Jesm na světu, Jesm světlom světa.
-6 To rěkši pljuval na zemju, a učinil blato iz toj sliny i pomazal ovym blatom oči slěpogo,
-7 I rěkl jemu: Idi, umyj se v jezeru Siloe - čto se prěvodi: poslany. Pošel togdy i umyl se, i prišel videči.
-8 A tak susědi i kto jego prěd tym viděl kako slěpy, govorili: Či to ne jest toj, kto sědal i izprašal?
-9 Jedni govorili: On to jest; a drugi, da jest jemu podobny. Ale on govoril jim, da on njim jest.
-10 Togda jemu rěkli: Kako otvorili se oči tvoje?
-11 A on odgovoril i rěkl: Člověk, kogo zovut Jesusom, učinil blato i pomazal oči moje, a rěkl mně: Idi do jezera Siloe, a umyj se; a tak jesm pošel i umyl se, i naglo vidžu.
-12 Togdy jemu rěkli: Kde On jest? Rěkl: Ne znam.
-13 Togdy privedli ovogo, ktory prěd tym byl slěpy, do farisejev.
-14 A byla subota, kogda Jesus učinil blato i otvoril oči jego.
-15 Togdy jego snova pytali fariseji, kako uviděl. A on jim rěkl: Vložil mně blato na oči, i jesm umyl se i vidžu.
-16 Togda něktori iz farisejev rěkli: Člověk toj ne jest od Boga, ibo ne strěže suboty. Drugi že govorili: Kako može grěšny člověk take čudesa tvoriti? I bylo razděljenje medžu njimi.
-17 Rěkli togdy slěpomu povtorno: Ty čto govoriš o Njem, da otvoril oči tvoje? A on rěkl: Prorok jest.
-18 A ne věrili Židi jemu, da byl slěpym i da uviděl, až kazali do sebe roditeljev ovogo, ktory uviděl.
-19 I pytali jih: Jest on li syn vaš, o ktorom vy govorite, da se slěpo narodil? Kako že vidi nyně?
-20 Odgovorili jim roditelji jego i rěkli: znamo, da to jest syn naš, i da se slěpo narodil;
-21 Ale kako nyně vidi, ne znamo, ili kto otvoril oči jego, my ne znamo; imaje lěta, pytajte jego, on sam o sobě pově.
-22 Tako govorili roditelji jego, da se bojali Židov; ibo Židi rěšili, aby ktokoli by Jego uznal za Hristosa, byl iz svetilišča izključeny.
-23 Zato rěkli roditelji jego: Imaje lěta, pytajte jego.
-24 Togda kazali do sebe povtorno člověka ovogo, ktory byl slěpy, i rěkli jemu: Daj slavu Bogu; my znamo, da Člověk roj jest grěšny.
-25 A on odgovoril: Jestli grěšny jest, ne znam; toliko znam, da byvši slěpym, nyně vidžu.
-26 I rěkli jemu snova: Čto ti učinil? Kako otvoril oči tvoje?
-27 Odgovoril jim: Uže vam skazal, a jeste ne slyšali; Čemu že snova slyšati hčete? Vy hčete li byti učenikami Jego?
-28 Togda jemu prokleli i rěkli: Ty budi učenikom Jego; ale my jesmo učenikami Mojzesa.
-29 My znamo, da Bog do Mojzesa govoril; ale Togo, odkud by byl, ne znamo.
-30 Odgovoril člověk jim: To jest zapravdu rěč divna, da vy ne znate, odkud jest, a otvoril oči moje.
-31 A znamo, da Bog grěšnikov ne slušaje, ale jestli někto čti Boga i volju Jego čini, togo slušaje.
-32 Od věka ne slyšano bylo, aby někto otvoril oči slěpo rodženomu.
-33 Jestli by Toj ne byl od Boga, ne by mogl ničto učiniti.
-34 Odgovorili jemu: Ty jesi urodil v grěhah, a ty nas učiš? I izgnali jego von.
-35 A uslyšavši Jesus, da jego izgnali von, strětl go, rěkl jemu: Věriš li v Syna Božjego?
-36 On odgovoril: A ktory jest, Gospodine, aby ja věril v Njego?
-37 I rěkl jemu Jesus: Jesi viděl Jego, i ktory govori s toboju, jest Jim.
-38 A on odgovoril: Věru, Gospodine! I poklonil se Jemu.
-39 I rěkl jemu Jesus: Na sud Ja prišel na tij svět, aby ti, ktori ne videt, viděli, a ti, ktori videt, byli slěpymi.
-40 I uslyšali to něktori iz farisejev, ktori byli s Njim, i rěkli Jemu: Či i my slěpi jesmo?
-41 Kazal jim Jesus: Jestli byste byli slěpymi, byste ne iměli grěha, no nyně govorite, da vidimo. Ibo grěh vaš ostava na vas.
+1 I iduči mimo (~pokraj[bg]), Jesus uviděl člověka slěpogo od rodženja.
+2 I pytali (~sprosili[ru]) Jego Jego učeniki: Rabbi (~Učitelju), kto (~koj) sgrěšil, toj ili (~abo) jego roditelji, da (~že) se narodil slěpy?
+3 Jesus odgovoril (~odpověděl): Ni toj ne sgrěšil, ni jego roditelji, ale daby se na njem objavili děla Božje.
+4 Mně trěba dělati děla Togo, ktory (~koj) Mene poslal, poka (~dok[jug],dokato[bg]) jest denj. Prihodi noč, kogda nikto ne može dělati.
+5 Dokolě jesm na světu, jesm světlo světa.
+6 Kogda to rěkl, pljunul na zemju i učinil blato (~glinu) iz sliny, i namazal blato (~glinu) na jego oči
+7 i rěkl jemu: Idi, umyj se v jezeru Siloe (to jest, prěvodženo: Poslany). Togda odšel i umyl se, i prišel videči.
+8 Togda susědi i ti, ktori (~koji) jego prvo viděli, da (~že) prosil milostynju, govorili: Či (~li) to ne jest toj, ktory (~koj) sěděl i prosil milostynju?
+9 Jedni govorili: To jest on. A drugi: Ne, ale jest jemu podoben. A on govoril: To jesm ja.
+10 Togda jemu govorili: Kako se tobě otvorili oči?
+11 On odgovoril (~odpověděl): Toj člověk, ktory (~koj) se nazyvaje Jesus, učinil blato (~glinu) i namazal moje oči i rěkl mi: Idi k jezeru Siloe i umyj se. I jesm odšel i umyl se, i vidžu.
+12 I rěkli jemu: Kde jest On? Rěkl: Ne znaju.
+13 Privedli k farisejam togo, ktory (~koj) byl slěpy.
+14 A byla subota, kogda Jesus učinil blato (~glinu) i otvoril jego oči.
+15 Togda jego snova pytali (~sprosili[ru]) fariseji, kako uviděl. A on jim rěkl: Položil mi blato (~glinu) na oči, i umyl jesm se, i vidžu.
+16 Togda něktori iz farisejev govorili: Toj člověk ne jest od Boga, ibo (~zatože) ne drži suboty. A drugi govorili: Kako može grěšny člověk tvoriti take znamenja? I byl medžu njimi razdor.
+17 Togda snova rěkli slěpomu: Čto ty govoriš o Njem, ktory (~koj) otvoril tvoje oči? A on rěkl: On jest prorok.
+18 Togda Židi (~Jevreji) ne věrili o njem, da (~že) byl slěpy i da (~že) uviděl, dokolě ne pozvali roditeljev togo, ktory (~koj) uviděl.
+19 I pytali (~sprosili[ru]) jih, govoreči: Či (~li) to jest vaš syn, o ktorom (~kojem) vy govorite, da (~že) se narodil slěpy? Kako že tutčas (~nyně) vidi?
+20 Jego roditelji jim odgovorili (~odpověděli) i rěkli: Znajemo, da (~že) to jest naš syn i da (~že) se narodil slěpy.
+21 Ale kako tutčas (~nyně) vidi, ne znajemo, ili (~abo) kto (~koj) jemu otvoril oči, my ne znajemo. Pytajte (~sprosite[ru]) jego; ima dostatočno lět (~godov), nehaj sam o sobě govori.
+22 To rěkli jego roditelji, ibo (~zatože) se bojali Židov (~Jevrejev). Ibo (~zatože) Židi (~Jevreji) uže (~veče) se dogovorili, da (~že) jestli kto (~koj) bude Jego priznavati za Hristosa, bude izključeny iz synagogy.
+23 Zato rěkli jego roditelji: Ima dostatočno lět (~godov), jego pytajte (~sprosite[ru]).
+24 Togda snova pozvali člověka, ktory (~koj) byl slěpy, i rěkli jemu: Daj slavu Bogu. My znajemo, da (~že) toj člověk jest grěšnik.
+25 Togda on jim rěkl: Či (~li) jest grěšnik, ne znaju. Jedno znaju: da (~že) jesm byl slěpy, a tutčas (~nyně) vidžu.
+26 Togda jemu rěkli: Čto tobě učinil? Kako tobě otvoril oči?
+27 Odgovoril (~odpověděl) jim: Uže (~veče) jesm vam rěkl, i jeste slyšali. Čemu hčete (~iskate[bg]) snova slyšati? Či (~li) i vy hčete (~iskate[bg]) stati Jego učenikami?
+28 Togda jego prokleli i rěkli: Ty budi Jego učenik, a my jesmo učeniki Mojzesa.
+29 My znajemo, da (~že) Bog govoril k Mojzesu, a o Njem ne znajemo, odkud jest.
+30 Toj člověk odgovoril (~odpověděl) i rěkl jim: To jest istinno divno, da (~že) vy ne znajete, odkud jest, a On otvoril moje oči.
+31 A znajemo, da (~že) Bog grěšnikov ne slyši. Ale jestli kto (~koj) čti Boga i tvori Jego volju, togo uslyši.
+32 Od věka ne bylo slyšano, da (~že) by někto otvoril oči člověku, ktory (~koj) se narodil slěpy.
+33 Jestliby On ne byl od Boga, ne mogl by ničego učiniti.
+34 Odgovorili (~odpověděli) i rěkli jemu: Ty jesi cěly rodženy v grěhah, i ty nas učiš? I izkydnuli (~izmetnuli[bg],izbacili[srbcr], wyrzucili[pl]) jego von.
+35 Jesus uslyšal, da (~že) jego izkydnuli (~izmetnuli[bg],izbacili[srbcr], wyrzucili[pl]) von, i kogda jego našel, rěkl jemu: Či (~li) ty věriš v Syna Božjego?
+36 On odgovoril (~odpověděl) i rěkl: Kto (~koj) jest, Gospodine, dabyh v Njego věril?
+37 I rěkl jemu Jesus: I viděl jesi Jego, i Toj, ktory (~koj) govori s toboju, jest On.
+38 A on rěkl: Věrju, Gospodine. I upadl i poklonil se Jemu.
+39 I rěkl Jesus: Na sud Ja jesm prišel na toj svět, daby ti, ktori (~koji) ne viděli, uviděli, a videči stali se slěpi.
+40 I uslyšali to něktori iz farisejev, ktori (~koji) byli s Njim, i rěkli Jemu: Či (~li) i my jesmo slěpi?
+41 Rěkl jim Jesus: Jestliby jeste byli slěpi, ne iměli byste grěha. A tutčas (~nyně) govorite: Vidimo. Vaš grěh ostavaje.
 
 ## Razděl 10
 
-1 Istinno, istinno govorju vam: Kto ne vhodi dverami do ovčarnji, a vhodi inače, jest zlodějem i razbojnikom;
-2 Ale kto vhodi dverami, pastyrem jest ovc.
-3 Tomu vratnik odkryva, i ovce slyšet jego glasa, a on svoje vlastne ovce po imenam zove i izvodi je.
-4 A kogda izpusti svoje ovce, ide prěd njimi, a ovce idut za njim, ibo znajut jego glas.
-5 Ale za čudžim ne idut, no utěkajut od njego, bo ne znajut glasa čudžih.
-6 Tu parabolu Jesus jim pověděl, a oni ne razuměli togo, čto jim govoril.
-7 Rěkl jim togdy Jesus: Istinno, istinno govorju vam, da Ja Jesm dverami ovc.
-8 Vsi, ktori prišli prěd mnoju, zlodějami sut i razbojnici, ale jih ne slyšali ovce.
-9 Ja Jesm dverami; jestli kto črěz Mene pojde, izbavjeny bude, vojde i vyjde, a pastvišče najde.
-10 Zloděj ne prihodi, jedino daby kradl, a ubil i niščil; Jesm prišel, daby život iměli, i bujnost iměli.
-11 Ja Jesm dobry pastyr; dobry pastyr dušu svoju davaje za ovce.
-12 A najemnik i toj, ktory ne jest pastyrem, ktorogo ne sut ovce vlastne, vidi volka prihodečego, ostavi ovce i utěkaje, a volk krade i razsypaje ovce.
-13 A najemnik utěkaje, ibo jest najemnikom i ne ima staranja o ovcah.
-14 Ja Jesm dobry pastyr i znam Moje, a Moje Mene tož znajut.
-15 Kako Mene zna Otec i Ja znam Otca, i dušu moju oddaju za ovce.
-16 I imam druge ovce, ktore ne sut iz ovčarnji, i tož trěba Mně jih privesti; i glasu Mojemu poslušati budut, a bude jedna ovčarnja i jedin pastyr.
-17 Za to Mene ljubi Otec, da ja oddaju dušu Moju, dabyh je nazad vzel.
-18 Nijedin jej ne bere od Mene, ale ja oddaju ju sam od Sebe; imam moč oddati ju i imam moč nazad vzeti ju. To razkazanje Jesm vzel od Otca Mojego.
-19 Togdy se stalo snova razděljenje medžu Židami poradi tyh sloves.
-20 I govorilo mnogo iz njih: Črt ima i šalěje; čemu Jego slušajete?
-21 Drugi govorili: Te slova ne sut črta; či može črt slěpyh oči otvarjati?
-22 A bylo v Jerusalemu osvečanje svetilišča, a zima byla.
-23 I hodil Jesus v svetilišču, v salě Salomona.
-24 Togda Jego obstupili Židi i rěkli Jemu: Na čto čekaš? Jestli Ty jesi Hristosom, skaži nam javno.
-25 Odgovoril jim Jesus: Jesm pověděl vam, a ne věrite; děla, ktore Ja činju v imenu Otca Mojego, o Mně svědčet.
-26 Ale vy ne věrite; ibo ne jeste iz ovc Mojih, kako Jesm vam pověděl.
-27 Ovce moje glasu Mojego slušajut, a Ja je znam i idut za Mnoju;
-28 A Ja život věčny dam jim i ne pogynut na věky, nijedin jih vozme iz ruky Mojej.
-29 Otec Moj, ktory Mně je dal, jest boljšim nad vsim, a nijedin ne može jih vzeti iz ruky Otca Mojego.
-30 Ja i Otec jedno Jesmo.
-31 Vzeli Židi snova kamenje, daby Jego kamenovali.
-32 Odgovoril jim Jesus: Mnogo dobryh děl Jesm ukazal vam od Otca Mojego, za ktoro iz tyh děl kamenujete ?Mene?
-33 Odgovorili Jemu Židi: Ne za dobro dělo kamenujemo Tebe, ale za bogohulstvo, to jest, da Ty, byvši člověkom, činiš se samym Bogom.
-34 Odgovoril jim Jesus: Či ne jest napisano v zakonu vašem: Ja Jesm rěkl: Bogi jeste?
-35 Jestli on tyh nazval bogami, do ktoryh prišlo slovo Božje, a ne možno odstaviti Pisma;
-36 To kak do Mene, kogo Otec osvetil i poslal na svět, vy govorite: Bogohuliš, da Jesm rěkl: Jesm Syn Božji?
-37 Jestli ne činju děl Otca Mojego, ne věrite Mně.
-38 A jestli činju, hot byste Mně ne věrili, věrite dělom, daby poznali i věrili, da Otec jest vo Mně, a Ja v Njem.
-39 Togdy snova iskali, kako by Jego pojmati; ale ušel iz ruk jih.
-40 I odšel snova za Jordan na ono město, kde najprvo Joan krestil, i tam žil.
-41 A mnogo jih prihodilo do Njego i govorili: Joan ni jednogo čuda ne učinil.
-42 Vse, čto Joan o Njem pověděl, pravdivo bylo. I mnogo jih uvěrilo v Njego.
+1 Istinno, istinno govorju vam: Kto (~koj) ne vhodi črěz (~prěz) dveri (~vrata) v ovčarnju, ale vlězaje inde (~drugym putem), toj jest zloděj (~vor[ru]) i razbojnik.
+2 Ale kto (~koj) vhodi črěz (~prěz) dveri (~vrata), jest pastyr ovec.
+3 Tomu vratnik otvarjaje, i ovce slyšet jego glas, i on zove svoje ovce po imenu i izvodi je.
+4 I kogda izvede svoje ovce, ide prěd njimi, i ovce idut za njim, ibo (~zatože) znajut jego glas.
+5 A za čudžim (~tudžim) ne idut, ale utěkajut od njego, ibo (~zatože) ne znajut glasa čudžih (~tudžih).
+6 Tu parabolu jim rěkl Jesus, ale oni ne razuměli, čto jim govoril.
+7 Togda jim Jesus snova rěkl: Istinno, istinno govorju vam, da (~že) Ja jesm dveri (~vrata) ovec.
+8 Vsi, koliko jih prišlo, sut zloději (~vory[ru]) i razbojniki, ale ovce jih ne slušali.
+9 Ja jesm dveri (~vrata). Jestli kto (~koj) vojde črěz (~prěz) Mene, bude spaseny, i vojde i izojde, i najde pastvu.
+10 Zloděj (~vor[ru]) ne prihodi, jedino (~toliko) daby kradl i ubival i niščil. Ja jesm prišel, daby iměli život (~žitje) i iměli jego obilno (~mnogo).
+11 Ja jesm dobry pastyr. Dobry pastyr davaje svoj život (~svoju dušu) za svoje ovce.
+12 A najemnik i toj, kto (~koj) ne jest pastyr, ktoromu (~kojemu) ovce ne naležet, vidi volka prihodečego i ostavjaje ovce i utěkaje, i volk hvataje i razganjaje ovce.
+13 A najemnik utěkaje, ibo (~zatože) jest najemnik i ne staraje se o ovce.
+14 Ja jesm dobry pastyr i znaju Moje, i Moje znajut Mene,
+15 kako Mene zna Otec, i Ja znaju Otca. I svoj život (~svoju dušu) davaju za Moje ovce.
+16 I imam druge ovce, ktore (~koje) ne sut iz toj ovčarnje, i te Mi trěba privesti, i budut slušati Moj glas, i bude jedna ovčarnja i jedin pastyr.
+17 Zato Mene ljubi Otec, ibo (~zatože) Ja davaju svoj život (~svoju dušu), dabyh jego snova vzel.
+18 Nikto jego ne bere od Mene, ale Ja jego davaju sam od Sebe. Imam vlast jego dati i imam vlast jego snova vzeti. Tu zapověd jesm prijel od Mojego Otca.
+19 Snova nastal razdor medžu Židami (~Jevrejami) iz povoda tyh slov.
+20 A mnogi iz njih govorili: Ima demona (~črta) i odšel od smyslov. Čemu Jego slušajete?
+21 Drugi govorili: Te slova ne sut od togo, kto (~koj) ima demona (~črta). Či (~li) može demon (~črt) otvoriti oči slěpym?
+22 I bylo v Jerusalemu Sveto Posvečenja svetilišča, i byla zima.
+23 I Jesus hodil v svetilišču, v galeriji Salomona.
+24 Togda Jego okružili Židi (~Jevreji) i govorili Jemu: Dokolě budeš držati našu dušu v čekanju? Jestli Ty jesi Hristos, govori nam javno.
+25 Jesus jim odgovoril (~odpověděl): Govorju vam, a ne věrite. Děla, ktore (~koje) Ja tvorju v imenu Mojego Otca, ti svědčet o Mně.
+26 Ale vy ne věrite, ibo (~zatože) ne jeste iz Mojih ovec.
+27 Moje ovce slušajut Moj glas, i Ja je znaju, i idut za Mnoju.
+28 I Ja jim davaju život (~žitje) věčny, i ne pogynut na věky, i nikto jih ne izrve iz Mojej ruky.
+29 To, čto Mi dal Moj Otec, jest večše od vsego, i nikto ne može izrvati iz ruky Mojego Otca.
+30 Ja i Otec jesmo jedno.
+31 Togda Židi (~Jevreji) snova vzeli kamenje, daby Jego kamenovali (~ubili kamenjem).
+32 Jesus jim odgovoril (~odpověděl): Mnogo dobryh děl jesm vam pokazal od Mojego Otca. Za ktoro (~koje) iz tyh děl Mene kamenujete (~hčete ubiti kamenjem)?
+33 Židi (~Jevreji) Jemu odgovorili (~odpověděli): Ne kamenujemo (~ne hčemo ubiti kamenjem) Tebe za dobro dělo, ale za bogohulstvo, i zatože (~ibo) Ty, buduči člověk, činiš Sebe Bogom.
+34 Jesus jim odgovoril (~odpověděl): Či (~li) ne jest napisano v vašem zakonu (~prawie[pl]): Ja jesm rěkl: Bogi jeste?
+35 Jestli nazval bogami tyh, k ktorym (~kojim) prišlo slovo Božje, i Pismo ne može byti narušeno,
+36 to o Mně, ktorogo (~kojego) Otec posvetil i poslal na svět, vy govorite: Bogohuliš, zatože (~ibo) jesm rěkl: Jesm Syn Božji?
+37 Jestli ne tvorju děl Mojego Otca, ne věrite Mi.
+38 Ale jestli tvorju, i jestli Mi ne hčete (~iskate[bg]) věriti, věrite dělam, dabyste poznali i věrili, da (~že) Otec jest vo Mně i Ja v Otcu.
+39 Togda snova iskali Jego shvatiti, ale On vyšel (~izšel) iz jih ruk.
+40 I snova odšel za Jordan, na to město, kde Joan najprvo krestil, i ostal tam.
+41 I mnogi prišli k Njemu i govorili: Joan ne učinil nijednogo znamenja.
+42 Ale vse, čto Joan o Njem rěkl, bylo istinno. I mnogi uvěrili v Njego.
 
 ## Razděl 11
 
-1 A byl někaky boljny Lazar iz Betanije, iz grada Marije i Marty, sestry jego.
-2 (A to byla Marija, ktora pomazala Gospoda mastju i utirala nogy Jego vlasami svojimi. Jej brat Lazar bolěje. (~ hvorěl) )
-3 Poslali togdy sestry do Njego, govoreči: Gospodine! Vot toj, kogo ljubiš, bolěje.
-4 A uslyšavši to Jesus, rěkl: Ta bolěznj ne jest na smrt, ale za slavu Božju, aby byl obožany Syn Božji črěz nju.
-5 A Jesus ljubil Martu i sestru jej, i Lazara.
-6 A kogdy uslyšal, da bolěje, togdy ostal črěz dva dni na tomže městu.
-7 Ale potom rěkl učenikom Wvojim: Idemo do židovskoj zemje.
-8 Rěkli Jemu učeniki: Učitelju! Tutčas iščut Tebe Židi, kako by Tebe kamenovali, a tudy ideš?
-9 Odgovoril: Či ne dvanadset jest časin dnja? Jestli kto hodi vo dnju, ne spotyče se; ibo vidi světlo světa togo.
-10 A jestli kto hodi v noči, spotyče se; ibo v noči světla něma.
-11 To pověděvši, potom rěkl jim: Lazar, prijatelj naš, spi; ale idu, abyh jego iz sna sbudil.
-12 Togdy rěkli učeniki Jego: Gospodine! Jestli že spi, bude zdrav.
-13 Ale Jesus govoril o smrti jego; oni myslili, da o normalnom snu govoril.
-14 Togdy jim rěkl Jesus javno: Lazar umrl.
-15 I raduju se za vas (byste věrili), da Jesm tam ne byl; ale pojdemo do njego.
-16 Rěkl že Tomas, ktory byl znany kako Didymos, drugym učenikam: Pojdemo, dabyhmo s Njim umrli.
-17 I prišel togda Jesus, našel jego už kak ležal četyri dni v grobu.
-18 A byla Betanija blizko Jerusalemu, tak na petnadset stadijev.
-19 A prišlo mnogo Židov do Marty i Marije, daby jih utěšali iz povoda jih brata.
-20 Marta, slyšavša, da Jesus ide, běgala do Njego; No Marija sěděla v domu.
-21 I rěkla Marta Jesusu: Gospodine! Jestli bys tut byl, ne umrl by brat moj.
-22 Ale i nyně znam, da o čtokoli bys prosil Boga, da Tobě Bog.
-23 Rěkl jej Jesus: Vstane brat tvoj.
-24 Odgovorila Jemu Marta: znam, da vstane v vozkrešenju v poslědnom dnju.
-25 I rěkl jej Jesus: Ja Jesm vozkrešenje i život; kto věri v Mene, jestli tož umre, žiti bude.
-26 A každy, kto žive i věri v Mene, ne umre na věky. Věriš li v to?
-27 Rěkl Jemu: Da Gospodine! Ja uvěrila, da ty jesi Hristos, Syn Božji, ktory iměl prijdti na svět.
-28 A to rěkša, pošla i tajno kazala do sebe Mariju, svoju sestru, govoreči: Tut jest Učitelj, i kaže tebe do Sebe.
-29 Ona uslyšala, skoro vstala i pošla do Njego.
-30 (A Jesus ješče ne prišel do grada, ale byl na tomže městu, kde Marta do Njego prišla.)
-31 Židi že, ktori s njeju byli v domu i těšili ju, viděvši Mariju, da skoro vstala i izšla, šli za njeju i govorili: Ide k grobu, aby tam plakala.
-32 Ale Marija, kogda tam prišla, kde byl Jesus, viděvši Jego, upadla k nogam Jego i rěkla: Gospodine! Kak bys tu byl, ne umrl by moj brat.
-33 Jesus, kogda ju viděl plačuču i plačučih Židov, ktori s njeju prišli, smekčal se v duhu i razčulil se,
-34 i rěkl: Kde jeste jego položili? Rěkli Jemu: Gospodine! Pojdi i ogledaj.
-35 I zaplakal Jesus.
-36 Židi rěkli: Ogledajte! Kak jego ljubil!
-37 A něktori iz njih govorili: Či ne mogl On, ktory otvoril oči slěpogo, učiniti, aby toj ne umrl?
-38 Ale Jesus razčulil se v Sobě, prišel k grobu; a byla jama, a kamen byl položeny na njej.
-39 I rěkl Jesus: Oddalite toj kamen! Rěkla Jemu Marta, sestra onogo mrtvogo: Gospodine! Už smrdi; ibo uže jest četyri dni v grobu.
-40 Pověděl jej Jesus: Či Jesm Tobě ne rěkl, da jestli uvěriš, ugledaš slavu Božju?
-41 Odjeli že kamen, kde byl mrtvy položeny. A Jesus voznesl oči Svoje v goru, rěkl: Otče! Dekuju Tobě, da jesi Mene izslušal.
-42 A Ja Jesm znal, da Mene vsegda izslušaš; ale Jesm to rěkl radi naroda, ktory okolo stoji, aby věrili, da Ty jesi Mene poslal.
-43 I to rěkl, kazal do Sebe glasom velikym: Lazare! Izojdi vně!
-44 I izšel toj, ktory umrl, imal svezane ruky i nogy tkaninoju, a lice jego bylo tkaninoju ovinuto. Rěkl jim Jesus: Razvezite jego, i nehaj ide.
-45 Mnogo iz Židov, ktori prišli do Marije i viděli to, čto Jesus učinil, uvěrili v Njego.
-46 Něktori takože pošli do farisejev i pověděli jim, čto Jesus učinil.
-47 Togda se sobrali starši svečenniki i fariseji v radu i govorili: Čto učinimo? Ibo Toj Člověk mnogo čudes čini.
-48 A jestli Jego tako ostavimo, vsi věret v Njego, i prijdut Rimjani i vozmut nam to město naše i ljud.
-49 A jedin iz njih, Kajfas, byvši vysokym svečennikom ovogo goda, rěkl jim: Vy ničto ne znate,
-50 I ne myslite, da jest nam koristno, daby jedin člověk umrl za ljud, než daby ves narod pogynul.
-51 A togo ne govoril sam od sebe, ale byvši vysokym svečennikom ovogo goda, prorokoval, da Jesus iměl umrti za toj narod,
-52 a ne toliko za toj narod, ale daby takože razsypanyh Synov Božjih v jedno sobral.
-53 Od ovogo dnja planovali, daby Jego ubili.
-54 A Jesus ne hodil javno medžu Židami, ale odtud odšel do kraja, ktory jest blizko pustynje, do města, ktoro zovut Effrem, i tam žil so Svojimi učenikami.
-55 A byla blizka židovska Pasha, a mnogo jih šlo do Jerusalema iz ovogo kraja prěd Pashoju, daby se očistili.
-56 I iskali Jesusa i govorili jedin k drugym, stoječi v svetilišču: Čto vy myslite, da ne prišel na prazdnik?
-57 A starši svečenniki i fariseji izdali razkazanje: Jestli by se někto osvědomil se, kde On jest, nehaj oglasi, daby Jego pojmali.
+1 A byl jedin boljny (~hvory), Lazar iz Betanije, iz sela (~vsi[zap]) Marije i jej sestry Marty.
+2 (A Marija byla ta, ktora (~koja) pomazala Gospoda mastju (~zapahnym olejem) i obtrla Jego nogy svojimi vlasami (~kosoju[bg,srbcr]); jej brat Lazar byl boljny (~hvory).)
+3 Togda jego sestry poslali k Njemu, govoreči: Gospodine, gledaj, toj, kogo (~kojego) ljubiš, jest boljny (~hvory).
+4 A Jesus, kogda to uslyšal, rěkl jim: Ta bolěznj (~hvoroba) ne jest na smrt, ale za slavu Božju, daby črěz (~prěz) nju byl proslavjeny Syn Božji.
+5 A Jesus ljubil Martu i jej sestru Mariju i Lazara.
+6 Togda, kogda uslyšal, da (~že) jest boljny (~hvory), ostal ješče dva dni na tom městu.
+7 Potom (~poslě) rěkl Svojim učenikam: Pojdemo snova do Judeje.
+8 Rěkli Jemu učeniki: Rabbi (~Učitelju), tutčas (~nyně) Židi (~Jevreji) iskali Tebe kamenovati (~ubiti kamenjem), i snova tamo (~tudy) ideš?
+9 Jesus odgovoril (~odpověděl): Či (~li) ne jest dvanadset časin dnja? Jestli kto (~koj) hodi vo dnju, ne spotkne se, ibo (~zatože) vidi světlo togo světa.
+10 Ale jestli hodi v noči, spotkne se, ibo (~zatože) v njem ne jest světla.
+11 To rěkl, i potom (~poslě) jim rěkl: Lazar, naš prijatelj, spi, ale idu, dabyh jego probudil od sna.
+12 Togda rěkli Jego učeniki: Gospodine, jestli spi, bude zdrav.
+13 A Jesus govoril o jego smrti, a oni myslili, da (~že) govoril o obyčnom snu.
+14 Togda jim Jesus rěkl javno: Lazar umrl.
+15 I raduju se iz povoda vas, dabyste věrili, da (~že) tam ne byl jesm. Ale pojdemo k njemu.
+16 Togda Tomas, ktory (~koj) se nazyvaje Didymos (~Bliznec), rěkl drugym učenikam: Pojdemo i my, dabyhmo umrli s Njim.
+17 Togda Jesus prišel i našel jego uže (~veče) četyri dni ležečego v grobu.
+18 (A Betanija byla blizko Jerusalema, okolo petnadset stadijev (~grečskyh měr dolžiny).)
+19 A mnogi iz Židov (~Jevrejev) prišli k Martě i Mariji, daby jih utěšili iz povoda jih brata.
+20 Togda Marta, kogda uslyšala, da (~že) ide Jesus, vyšla (~izšla) Jemu naprotiv; a Marija sěděla doma.
+21 Togda Marta rěkla k Jesusu: Gospodine, jestliby Ty jesi byl tut, moj brat by ne umrl.
+22 Ale i tutčas (~nyně) znaju, da (~že) čto-nebud poprosiš od Boga, Bog Tobě da.
+23 Rěkl jej Jesus: Tvoj brat vstane.
+24 Rěkla Jemu Marta: Znaju, da (~že) vstane v vozkrešenju v poslědnji denj.
+25 Rěkl jej Jesus: Ja jesm vozkrešenje i život (~žitje). Kto (~koj) věri v Mene, i jestli umre, bude žiti.
+26 I vsaky, kto (~koj) žive i věri v Mene, ne umre na věky. Věriš li v to?
+27 Rěkla Jemu: Da, Gospodine, ja jesm uvěrila, da (~že) Ty jesi Hristos, Syn Boga živogo, ktory (~koj) jesi prišel na toj svět.
+28 I kogda to rěkla, odšla i tiho pozvala svoju sestru Mariju, govoreči: Učitelj jest tut i zove tebe.
+29 Ona, kogda uslyšala, bystro (~brzo) vstala i šla k Njemu.
+30 Ibo (~zatože) Jesus ješče ne prišel v selo (~ves[zap]), ale byl ješče na tom městu, kde Marta vyšla (~izšla) Jemu naprotiv.
+31 Togda Židi (~Jevreji), ktori (~koji) byli s njeju v domu i utěšali ju, kogda uviděli, da (~že) Marija bystro (~brzo) vstala i vyšla (~izšla), pošli za njeju, govoreči: Ide k grobu, daby tam plakala.
+32 Togda Marija, kogda prišla tamo, kde byl Jesus, i Jego uviděla, upadla pri Jego nogah i rěkla Jemu: Gospodine, jestliby Ty jesi byl tut, moj brat by ne umrl.
+33 Togda Jesus, kogda uviděl ju plačuču i Židov (~Jevrejev), ktori (~koji) prišli s njeju, plačučih, vozdohnul v duhu i smutil se
+34 i rěkl: Kde jeste jego položili? Rěkli Jemu: Gospodine, prijdi i pogledaj.
+35 I Jesus zaplakal.
+36 Togda Židi (~Jevreji) rěkli: Gledajte, kako jego ljubil.
+37 A něktori iz njih rěkli: Či (~li) ne mogl Toj, ktory (~koj) otvoril oči slěpogo od rodženja, učiniti, daby i toj ne umrl?
+38 Togda Jesus, snova vozdyhajuči v Sobě, prišel k grobu. A to byla jama (~pečera[ru]), i kamenj ležal na njej.
+39 Jesus rěkl: Odvalite (~Odsunite) kamenj. Rěkla Jemu Marta, sestra togo, ktory (~koj) umrl: Gospodine, uže (~veče) smrdi, ibo (~zatože) jest uže (~veče) četyri dni mrtvy.
+40 Rěkl jej Jesus: Či (~li) jesm tobě ne rěkl, da (~že) jestli uvěriš, uvidiš slavu Božju?
+41 Togda odvalili (~odsunuli) kamenj. A Jesus voznesl oči k nebu i rěkl: Otče, blagodarju Tobě, da (~že) jesi Mene uslyšal.
+42 A Ja jesm znal, da (~že) Mene vsegda (~vždy[zap]) slyšiš, ale rěkl jesm to iz povoda naroda, ktory (~koj) okolo stoji, daby věrili, da (~že) Ty Mene jesi poslal.
+43 I kogda to rěkl, kriknul silnym glasom: Lazare, izojdi von!
+44 I momentalno izšel toj, ktory (~koj) byl umrl, svezany na nogah i rukah platnom, i jego lice bylo obvezano ručnikom. Rěkl jim Jesus: Razvežite jego i pustite jego idti.
+45 Togda mnogi iz Židov (~Jevrejev), ktori (~koji) prišli k Mariji i Martě i viděli, čto učinil Jesus, uvěrili v Njego.
+46 A něktori iz njih odšli k farisejam i pověděli (~govorili) jim, čto učinil Jesus.
+47 Togda najvysši kaplani i fariseji sobrali radu i govorili: Čto činimo? Ibo (~zatože) toj člověk tvori mnogo znamenij.
+48 Jestli Jego tako ostavimo, vsi uvěret v Njego, i prijdut Rimjani i vozmut naše město i narod.
+49 A jedin iz njih, imenem Kajfas, ktory (~koj) byl najvysši kaplan togo lěta (~goda), rěkl jim: Vy ničego ne znajete
+50 i ne myslite, da (~že) jest lěpje (~lučše[ru]) za vas, daby jedin člověk umrl za narod i ne pogynul cěly narod.
+51 A to ne rěkl sam od sebe, ale, buduči najvysši kaplan togo lěta (~goda), prorokoval, da (~že) Jesus iměl umrti za narod,
+52 i ne jedino (~toliko) za narod, ale daby i razsějanyh synov Božjih sobral v jedno.
+53 Togda od togo dnja dogovarjali se, kako by Jego ubili.
+54 Togda Jesus uže (~veče) ne hodil javno medžu Židami (~Jevrejami), ale odšel odtud v kraj blizko pustynje, v grad (~město[cs,sk]), ktory (~koj) se nazyvaje Effrem, i tam prěbyval so Svojimi učenikami.
+55 A blizko byla Pasha Židov (~Jevrejev), i mnogi iz toj krajiny vstupili do Jerusalema prěd Pashoju, daby se očistili.
+56 Togda iskali Jesusa i govorili jedin k drugomu, stoječi v svetilišču: Čto myslite, či (~li) ne prijde na denj sveta?
+57 A najvysši kaplani i fariseji dali prikaz, da (~že) jestli kto (~koj) uznaje, kde On jest, nehaj to objavi, daby Jego shvatili.
 
 ## Razděl 12
 
-1 I togdy šest dnjev prěd Pashoju prišel Jesus do Betanije, kde byl Lazar, ktory umrl i ktorogo On vozkresil iz mrtvyh.
-2 Tam mu pripravili večeru, a Marta služila, a Lazar byl jedin iz tyh, ktori s njimi za stolom sěděli.
-3 A Marija, vzela funt oleja dvorjanskogo velmi dragocěnnogo, pomazala nogy Jesusu i utrla je svojimi vlasami, i napolnil se dom zapahom togo oleja.
-4 I rěkl jedin iz Jego učenikov, Judas iskariotsky, ktory Jego iměl izdati:
-5 Čemu jesi togo oleja ne prodala za trista grošev i ne dala ubogym?
-6 A to rěkl ne, da jemu bylo žalj ubogyh, ale ibo byl zlodějem i iměl měšek. Čto v njego vkladali, to on nosil.
-7 I rěkl Jesus: Ostavi ju; na denj pogreba Mojego ona to shovala.
-8 Ibo ubogyh vsegda so soboju imate, ale Mene ne vsegda iměti budete.
-9 Osvědomil se veliky narod židovsky, da On tam jest, i prišli ne toliko radi Jesusa, ale takože daby Lazara viděli, ktorogo vozkresil iz mrtvyh.
-10 I pomyslili svečenniki, daby i Lazara ubili.
-11 Ibo mnogo Židov za Njego odstupili i věrili v Jesusa.
-12 Na drugy denj veliky narod, ktory prišel na prazdnik, slyšavši, da Jesus ide do Jerusalema,
-13 vzeli větky palmov i pošli do Njego i govorili glasno: Hosanna! Blagoslovjeny, ktory ide v imenu Gospodnjem, Kralj Izraelsky!
-14 A našel Jesus osla, usědl na njego, kako jest napisano:
-15 Ne boji se, dočero Syjonjska! Vot kralj tvoj ide, sědeči na oslu.
-16 Togo ne razuměli Jego učeniki od prva, no kogda byl Jesus proslavjeny, togda spomněli, da to bylo o Njem napisano, i da to Jemu učinili.
-17 Svědčil narod, ktory s Njim byl, da On Lazara kazal do Sebe iz groba i sbudil Jego iz mrtvyh.
-18 Zato sustrětl se s Njim narod, ibo slyšal, da On to čudo učinil.
-19 Togda govorili fariseji medžu soboju: Vidite, da ničego ne uspějete; ugledajte, cěly svět za Njim ide.
-20 A byli něktori Grki iz tyh, ktori prišli do Jerusalema, aby pokloniti se v prazdnik.
-21 Ti prišli do Filipa, ktory byl iz Betsaidy Galilejskoj, i prosili jego: Gospodine, hčemo Jesusa uviděti.
-22 Prišel Filip i pověděl to Andreju, a Andrej i Filip to pověděli Jesusu.
-23 A Jesus odgovoril jim: Prišla časina, byh byl obožany Syn Člověčsky.
-24 Istinno, istinno govorju vam: Jestli by zrno pšenice padlo do zemje, ne umrlo, ono toliko samo ostane; no jestli by umrlo, veliky plod prinosi.
-25 Kto ljubi dušu svoju, izgubi ju, a kto nenavidi duše svojej na ovom světu, do věčnogo života ohrani ju.
-26 Jestli někto Mně služi, nehaj za Mnoju ide, a kde Jesm Ja, tam i sluga Moja bude; a jestli někto Mně služiti bude, proslavi jego Otec Moj.
-27 Tutčas že duša moja trevožna jest; i čto že budu rěkti? Otče! izbavi Mene od toj časiny; Ale zato Jesm prišel na tu časinu.
-28 Otče! proslavi ime Tvoje. Prišel glas iz neba: Jesm proslavil i ješče proslavju.
-29 A narod toj, ktory stal i slyšal, govoril: gremělo; a drugi govorili: Angel do Njego govoril.
-30 Odgovoril Jesus i rěkl: Ne za Mene toj glas prišel, no za vas.
-31 Nyně jest sud světa, nyně knez světa togo izkydani bude.
-32 A Ja, kogda budu vozvyšeny od zemje, pritegnu vse k Sobě.
-33 (A to govoril i ukazal, kakoju smrtju iměl umrti.)
-34 Odgovoril Jemu narod: Jesmo slyšali iz zakona, da Hristos trvaje na věky; a kako že ty govoriš, da trěba vozvysiti Syna Člověčskogo? Kym jest Syn Člověčsky?
-35 Togdy jim rěkl Jesus: Jestli do malogo vrěmene jest s vami světlo; hodite, poka světlo imate, da vas tma ne obsegnula; ibo kto v tmě hodi, ne zna, kudy ide.
-36 Poka světlo imate, věrite v světlo, da budete synami světla. To pověděl Jesus i pošel shraniti se od njih.
-37 A kogdy toliko čudesov učinil prěd njimi, ne uvěrili v Njego,
-38 Daby se izpolnilo slovo Izaja proroka, ktory pověděl: Gospodine! I kto uvěril propovědi našej? A rame Gospodina komu jest objavjeno?
-39 Zato ne mogli uvěriti, da ješče pověděl Izaja:
-40 Sdělal oči jih slěpymi, i potvrdil srdce jih, daby očami ne viděli i srdcem ne razuměli, i ne obratili se, daby jih uzdravil.
-41 To pověděl Izaja, kogda viděl slavu Jego, i govoril o Njem.
-42 I jednako iz knezev mnogo jih v Njego uvěrilo; ale radi farisejev ne vyznavali, daby iz svetilišča ne byli izključeni.
-43 Ibo ljubili slavu ljudsku veče, než slavy Božjej.
-44 I Jesus govoril: Kto věri v Mene, ne v Mene věri, ale v Ovogo, ktory Mene poslal.
-45 I kto Mene vidi, vidi Ovogo, kto Mene poslal.
-46 Ja kako světlo, Jesm prišel na svět, daby nikto, kto věri v Mene, ne ostal v tmah.
-47 A jestli by kto slyšal slovesa Moje, a ne uvěril by, Ja jego ne sudžu; ibo ne Jesm prišel, dabyh sudil svět, ale dabyh izbavil svět.
-48 Kto Mene grdi, a ne prijma sloves Mojih, ima togo, ktory by jego sudil; slovesa, ktore Jesm govoril, jego osudet v poslědnjem dnju.
-49 Ibo Ja od Sebe samogo ne govoril, ale Toj, ktory Mene poslal, Otec, On mi razkaz dal, čtobyh Ja imal govoriti i oglasiti;
-50 I znam, da razkaz Jego jest věčny život; A to, čto Ja vam govorju, tako govorju, kako Mně govoril Otec.
+1 Togda Jesus šest dnjev prěd Pashoju prišel do Betanije, kde byl Lazar, ktory (~koj) byl umrl i ktorogo (~kojego) Jesus vozkresil.
+2 I prigotovili Jemu tam večerju, i Marta služila, a Lazar byl jedin iz tyh, ktori (~koji) s Njim sěděli u stola.
+3 Togda Marija vzela funt dragocěnnoj masti (~zapahnogo oleja) iz čistogo narda (~aromatičnoj rastliny), pomazala nogy Jesusa i obtrla Jego nogy svojimi vlasami (~kosoju[bg,srbcr]). I dom se napolnil zapahom masti (~oleja).
+4 Togda rěkl jedin iz Jego učenikov, Judas Iskariotsky, ktory (~koj) iměl Jego prědati:
+5 Čemu ta mast (~toj olej) ne byla prodana za trista denarijev (~srěbrnyh monet) i dana ubogym?
+6 A to rěkl ne zatože (~ibo) se staral o ubogyh, ale zatože (~ibo) byl zloděj (~vor[ru]), i iměl měšek (~torbu) i nosil to, čto v njego bylo vloženo.
+7 Togda Jesus rěkl: Ostavite ju, daby to shranila na denj Mojego pogreba.
+8 Ibo (~zatože) ubogyh vsegda (~vždy[zap]) imate so soboju, a Mene ne vsegda (~vždy[zap]) imate.
+9 Togda velika tolpa (~množstvo ljudij) Židov (~Jevrejev) uznala, da (~že) On jest tam. I prišli ne jedino (~toliko) iz povoda Jesusa, ale daby viděli Lazara, ktorogo (~kojego) vozkresil iz mrtvyh.
+10 A najvysši kaplani dogovorili se, daby ubili i Lazara,
+11 ibo (~zatože) mnogi Židi (~Jevreji) iz povoda njego odhodili i věrili v Jesusa.
+12 A na drugy denj velika tolpa (~množstvo ljudij), ktora (~koja) prišla na denj sveta, kogda uslyšali, da (~že) Jesus ide do Jerusalema,
+13 vzeli větky (~grany[srbcr]) od palm i vyšli (~izšli) Jemu naprotiv i kričali: Hosanna! Blagosloven, ktory (~koj) ide v ime Gospodina, kralj Izraela!
+14 I Jesus našel mladogo osla (~magarca[srbcr]) i usědl na njego, kako jest napisano:
+15 Ne boji se, dočero Siona! Gledaj, tvoj kralj ide, sědeči na žrěbeti (~mladom oslu) oslice.
+16 To Jego učeniki najprvo ne razuměli. Ale kogda Jesus byl proslavjeny, togda spomněli sobě, da (~že) to bylo o Njem napisano i da (~že) to Jemu učinili.
+17 Togda tolpa (~množstvo ljudij), ktora (~koja) byla s Njim, kogda pozval Lazara iz groba i vozkresil jego iz mrtvyh, svědčila o tom.
+18 Zato Jemu i vyšla (~izšla) naprotiv tolpa (~množstvo ljudij), ibo (~zatože) uslyšali, da (~že) učinil to znamenje.
+19 Togda fariseji rěkli medžu soboju: Vidite, da (~že) ničego ne dosegajemo? Gledajte, ves (~cěly) svět pošel za Njim.
+20 A byli něktori pogani iz tyh, ktori (~koji) vstupili do Jerusalema, daby se poklonili v denj sveta.
+21 Ti prišli k Filipu, ktory (~koj) byl iz Betsaidy Galilejskoj, i prosili jego, govoreči: Gospodine, hčemo (~iskamo[bg]) viděti Jesusa.
+22 Filip prišel i rěkl Andreju, i potom (~poslě) Andrej i Filip rěkli Jesusu.
+23 A Jesus jim odgovoril (~odpověděl), govoreči: Prišla časina, daby byl proslavjeny Syn Člověčsky.
+24 Istinno, istinno govorju vam: Jestli zrno pšenice, kogda pade v zemju, ne umre, ostavaje samo. Ale jestli umre, prinese mnogo ploda.
+25 Kto (~koj) ljubi svoj život (~svoju dušu), izgubi jego, a kto (~koj) nenavidi (~mrzi[jug]) svoj život (~svoju dušu) na tom světu, ohrani jego v život (~žitje) věčny.
+26 Jestli Mi kto (~koj) služi, nehaj ide za Mnoju, i kde Ja jesm, tam bude i Moj sluga. Jestli Mi kto (~koj) bude služiti, Moj Otec da jemu čest.
+27 Tutčas (~nyně) Moja duša jest smučena. I čto imam rěkti? Otče, spasi Mene od toj časiny. Ale zato jesm prišel v tu časinu.
+28 Otče, proslavi Tvoje ime. Togda prišel glas s neba: I proslavil jesm i snova proslavju.
+29 Togda tolpa (~množstvo ljudij), ktora (~koja) stojala i slyšala, govorila, da (~že) to byl grom. Drugi govorili: Angel Jemu govoril.
+30 Jesus odgovoril (~odpověděl) i rěkl: Toj glas ne prišel iz povoda Mene, ale iz povoda vas.
+31 Tutčas (~nyně) jest sud togo světa; tutčas (~nyně) knez togo světa bude izkydnuty (~izmetnat[bg],izbačen[srbcr], wyrzucony[pl]) von.
+32 I Ja, kogda budu vozneseny od zemje, vse pritegnu (~privuču[jug]) k Sobě.
+33 (A to govoril, označajuči, kakoju smrtju iměl umrti.)
+34 Tolpa (~množstvo ljudij) Jemu odgovorila (~odpověděla): My jesmo slyšali iz zakona (~prawa[pl]), da (~že) Hristos ostavaje na věky. I kako Ty govoriš: Trěba, daby byl vozneseny Syn Člověčsky? Kto (~koj) jest toj Syn Člověčsky?
+35 Togda jim rěkl Jesus: Ješče malo vrěmena světlo jest medžu vami. Hodite, poka (~dok[jug],dokato[bg]) imate světlo, daby vas ne zahvatil mrak. I kto (~koj) hodi v mraku, ne znaje, kamo ide.
+36 Poka (~dok[jug],dokato[bg]) imate světlo, věrite v světlo, dabyste byli syni světla. To rěkl Jesus, i odšel, i skryl se od njih.
+37 A kogda učinil prěd njimi toliko znamenij, ne věrili v Njego,
+38 daby se izpolnilo slovo proroka Izaje, ktoro (~koje) rěkl: Gospodine, kto (~koj) uvěril našej věsti? I komu jest objavjena ruka Gospodnja?
+39 Zato ne mogli věriti, ibo (~zatože) Izaja snova rěkl:
+40 Oslěpil jih oči i učinil tvrdym jih srdce, daby očami ne viděli i srdcem ne razuměli, i ne obratili se, i dabyh jih ne uzdravil.
+41 To rěkl Izaja, kogda viděl Jego slavu i govoril o Njem.
+42 Ale i iz načelnikov mnogi uvěrili v Njego, ale iz povoda farisejev to ne priznavali, daby ne byli izkydnuti (~izmetnati[bg],izbačeni[srbcr], wyrzuceni[pl]) iz synagogy.
+43 Ibo (~zatože) ljubili slavu ljudsku veče než (~nego[jug],otkolkoto[bg]) slavu Božju.
+44 A Jesus kriknul i rěkl: Kto (~koj) věri v Mene, ne věri v Mene, ale v Togo, ktory (~koj) Mene poslal.
+45 I kto (~koj) vidi Mene, vidi Togo, ktory (~koj) Mene poslal.
+46 Ja, světlo, jesm prišel na svět, daby vsaky, kto (~koj) věri v Mene, ne ostal v mraku.
+47 I jestli kto (~koj) uslyši Moje slova i ne shrani jih, Ja jego ne sudžu, ibo (~zatože) ne jesm prišel, daby sudil svět, ale daby svět byl spaseny.
+48 Kto (~koj) Mene prězira i ne prijmaje Mojih slov, ima togo, kto (~koj) jego sudi: slovo, ktoro (~koje) jesm govoril, to jego osudi v poslědnji denj.
+49 Ibo (~zatože) Ja ne govoril jesm sam od Sebe, ale Otec, ktory (~koj) Mene poslal, sam Mi dal zapověd, čto imam rěkti i čto imam govoriti.
+50 I znaju, da (~že) Jego zapověd jest život (~žitje) věčny. Togda to, čto Ja govorju, govorju tako, kako Mi rěkl Otec.
 
 ## Razděl 13
 
-1 A prěd svetom dnjem Pashy, znal Jesus, da prišla Jego časina, daby prěšel iz togo světa k Otcu. Ljubivši Svojih, ktori byli na světu, ljubil jih do konca.
-2 I kogda byla večera, a črt uže vložil ruku v srdce Judasa, syna Simona Iskariotskogo, daby Jego izdal;
-3 Znal Jesus, da vse Otec podal v Jego ruky, i da od Boga izšel i k Bogu ide,
-4 Vstal od večery i složil oděvanje, vzel platno, ovinul se.
-5 Potom nalil vody do misky, i načel nogy umyvati učenikam i utirati platnom, ktorym byl ovinuty.
-6 Togda prišel do Simona Petra; a on Jemu rěkl: Gospodi! Či Ty mně nogy umyvaješ?
-7 Odgovoril Jesus i rěkl jemu: Čto Ja činju, ty ne znaješ tutčas, ale se potom osvědomiš.
-8 Rěkl mu Petr: Ne budeš Ty nog mojih umyvati na věky. Odgovoril jemu Jesus: Jestli tebe ne umyju, ne budeš iměti děl so Mnoju.
-9 Togda Jemu rěkl Simon Petr: Gospodi! Ne jedino nogy moje, ale i ruky, i glavu.
-10 Rěkl jemu Jesus: Kto jest umyty, ne trěbuje, jedino daby nogy umyl, ibo čisty jest ves; i vy jeste čisti, ale ne vsi;
-11 Ibo znal, ktory Jego izdati iměl; do togo rěkl: Ne vsi jeste čisti.
-12 Kogda že umyl nogy jih i vzel oděvanje Svoje, sěděl snova pri stolu, rěkl jim: Znajete li, čto Jesm vam učinil?
-13 Vy Mene nazyvajete Učiteljem i Gospodinom, a dobro govorite; ibo Jim Jesm.
-14 Jestli Jesm umyl nogy vaše, ako Gospod i Učitelj, jeste povinni jedni drugym nogy umyvati.
-15 Ibo Jesm dal vam priklad, dabyste kak Ja vam učinil, činili.
-16 Istinno, istinno govorju vam: Ne jest sluga boljša od gospodina svojego, ne poslanec jest boljši od ovogo, kto jego poslal.
-17 Jestli to znate, blagoslavjani jeste, jestli to učinite.
-18 Ne o vsih vas govorju, Ja znam, ktoryh Jesm izbral; ale aby se izpolnilo Pismo: Kto je so Mnoju hlěb, voznese protiv Mně grst svoju.
-19 Tutčas vam govorim, prěd tym, než to se stane, abyste uvěrili, kogda se to stane, da Ja JESM.
-20 Istinno, istinno govorju vam: Kto prijma Togo, kogo Ja pošlju, Mene prijma; a kto Mene prijma, ovogo prijma, ktory Mene poslal.
-21 To rěkl Jesus, smutil se v duhu, i objavil i rěkl: Istinno, istinno govorju vam, da jedin iz vas izda Mene.
-22 Togda učeniki gleděli po sobě, sumněvali se, o ktorom by On govoril.
-23 A byl jedin iz učenikov Jego, ktory se položil na lono Jesusa i ktorogo ljubil Jesus.
-24 Togdy na togo kyvnul Simon Petr, aby se spytal, ktory by to byl, o ktorom govoril.
-25 A on opiral se o Jesusa, rěkl Jemu: Gospodine! Kto že to jest?
-26 Odgovoril Jesus: Toj jest, komu Ja močeny hlěb, podam. A močeny hlěb, dal Judasu, synu Simona, iskariotskomu.
-27 A momentalno po ovom kusu hlěba vstupil v njego běs. Togda jemu rěkl Jesus: Čto činiš, čini skoro.
-28 A togo nikto ne razuměl iz vsih, načto jemu to rěkl.
-29 Ibo něktori myslili, ibo Judas iměl měšek, da jemu rěkl Jesus: Kupi, čego nam trěba na sveto, ili aby dati ubogym.
-30 Kogda on sjel toj kus hlěba, momentalno izšel; a noč byla.
-31 A kogdy on izšel, rěkl Jesus: Nyně jest proslavjeny Syn člověčsky, i Bog jest proslavjeny v Njem.
-32 A jestli Bog proslavjeny jest v Njem, tože Jego Bog proslavi sam v Sobě, i skoro proslavi Jego.
-33 Syni! Ješče malo Jesm s vami; budete Mene iskati, ale jest tako, kak Jesm rěkl Židam: Kudy Ja idu, vy prijdti ne možete; tako i vam nyně govorim.
-34 Zapověd novu dam vam, dabyste jedin drugogo ljubili; kako Ja vas ljubil, tak byste jedin drugogo ljubili.
-35 Po tom poznajut vsi, da jeste učenikami Mojimi, jestli ljubov iměti budete vzajemno.
-36 Rěkl Jemu Simon Petr: Gospodine! Kudy ideš? Odgovoril jemu Jesus: Kudy Ja idu, ty nyně za Mnoju idti ne možeš, ale potom pojdeš za Mnoju.
-37 Togdy Jemu rěkl Petr: Gospodine! Čemu že nyně za Toboju idti ne mogu? Dušu moju za Tebe položu.
-38 Odgovoril jemu Jesus: Dušu tvoju za Mene položiš? Istinno, istinno govorju tobě: Ne spěva kokot, poka ty se Mene ne trikratno odrěčeš.
+1 Prěd dnjem sveta Pashy, Jesus, znajuči, da (~že) prišla Jego časina, daby prěšel iz togo světa k Otcu, i kogda ljubil Svojih, ktori (~koji) byli na světu, ljubil jih do konca.
+2 I kogda byla večerja, i djabol uže (~veče) vložil v srdce Judasa, syna Simona Iskariotskogo, daby Jego prědal,
+3 Jesus, znajuči, da (~že) Mu Otec dal vse v ruky i da (~že) od Boga izšel i k Bogu ide,
+4 vstal od večerje i složil Svoju odědžu (~obleklo[bg]), i kogda vzel platno (~ručnik), obvezal se.
+5 Potom (~poslě) nalil vodu v misku i počel (~načel) umyvati nogy učenikam i obtirati jih platnom (~ručnikom), ktorym (~kojim) byl obvezany.
+6 Togda prišel k Simonu Petru. I rěkl Jemu Petr: Gospodine, Ty mi umyvaješ nogy?
+7 Jesus odgovoril (~odpověděl) i rěkl jemu: Čto Ja činju, ty tutčas (~nyně) ne znaješ, ale potom (~poslě) uznaješ.
+8 Rěkl Jemu Petr: Ne budeš mi umyvati nog na věky. Jesus jemu odgovoril (~odpověděl): Jestli tebe ne umyju, ne budeš iměti udělu so Mnoju.
+9 Rěkl Jemu Simon Petr: Gospodine, ne jedino (~toliko) moje nogy, ale i ruky i glavu.
+10 Rěkl jemu Jesus: Kto (~koj) jest umyty, ne trěbuje ničego, jedino (~toliko) umyti nogy, ale jest cěly čisty. I vy jeste čisti, ale ne vsi.
+11 Ibo (~zatože) znal, kto (~koj) Jego prěda; zato rěkl: Ne vsi jeste čisti.
+12 Togda, kogda umyl jih nogy i vzel Svoju odědžu (~obleklo[bg]), i snova sědnul u stola, rěkl jim: Či (~li) znajete, čto jesm vam učinil?
+13 Vy Mene nazyvajete Učitelju i Gospodine, i dobro govorite, ibo (~zatože) jesm.
+14 Togda, jestli Ja, Gospod i Učitelj, jesm umyl vaše nogy, i vy jeste povinni (~dolžni) umyvati nogy jedin drugomu.
+15 Ibo (~zatože) jesm vam dal priklad (~primer[ru,bg,srbcr]), daby i vy činili tako, kako Ja jesm vam učinil.
+16 Istinno, istinno govorju vam: Rab (~sluga) ne jest večši od svojego gospodina, ni apostol ne jest večši od togo, kto (~koj) jego poslal.
+17 Jestli to znajete, blaženi budete, jestli to budete činiti.
+18 Ne govorju o vsih vas; Ja znaju, ktoryh (~kojih) jesm izbral. Ale daby se izpolnilo Pismo: Kto (~koj) je so Mnoju hlěb, voznese protiv Mene svoju petu.
+19 Od tutčas (~nyně) vam govorju, prěd tym, kako se stane, dabyste, kogda se stane, uvěrili, da (~že) Ja JESM.
+20 Istinno, istinno govorju vam: Kto (~koj) prijmaje togo, kogo (~kojego) Ja pošlju, Mene prijmaje; a kto (~koj) Mene prijmaje, prijmaje Togo, ktory (~koj) Mene poslal.
+21 Kogda Jesus to rěkl, smutil se v duhu i svědčil i rěkl: Istinno, istinno govorju vam, da (~že) jedin iz vas Mene prěda.
+22 Togda učeniki gledali jedin na drugogo, ne znajuči, o kom (~kojem) govori.
+23 A jedin iz Jego učenikov, ktorogo (~kojego) Jesus ljubil, sěděl u stola blizko pri prsah (~grudi) Jesusa.
+24 Togda jemu Simon Petr kyvnul (~dal znak) i rěkl jemu: Kto (~koj) jest, o kom (~kojem) govori?
+25 Togda on, kogda se naklonil na prsi (~grud) Jesusa, rěkl Jemu: Gospodine, kto (~koj) jest?
+26 Jesus odgovoril (~odpověděl): To jest toj, komu Ja podam namočeny hlěb. I kogda namočil hlěb, dal jego Judasu, synu Simona Iskariotskogo.
+27 I poslě togo kusa hlěba vstupil v njego Satan (~djabol). I rěkl jemu Jesus: Čto činiš, čini bystro (~brzo).
+28 A nikto iz tyh, ktori (~koji) sěděli u stola, ne znal, čemu jemu to rěkl.
+29 Ibo (~zatože) něktori myslili, ibo (~zatože) Judas iměl měšek (~torbu), da (~že) jemu Jesus rěkl: Kupi to, čego nam trěba na denj sveta, ili (~abo) daby něčto dal ubogym.
+30 Togda, kogda on prijel toj kus hlěba, momentalno vyšel (~izšel). A byla noč.
+31 Togda, kogda vyšel (~izšel), rěkl Jesus: Tutčas (~nyně) jest proslavjeny Syn Člověčsky, i Bog jest proslavjeny v Njem.
+32 Jestli Bog jest proslavjeny v Njem, i Bog Jego proslavi v Sobě, i momentalno Jego proslavi.
+33 Děti, ješče malo vrěmena jesm s vami. Budete Mene iskati (~probovati najdti), i kako jesm rěkl Židam (~Jevrejam): Kamo Ja idu, vy ne možete prijdti, tako i vam tutčas (~nyně) govorju.
+34 Novu zapověd vam davaju: dabyste ljubili jedin drugogo; kako Ja vas ljubil, daby i vy ljubili jedin drugogo.
+35 Po tom vsi poznajut, da (~že) jeste Moji učeniki, jestli budete iměti ljubov (~miłość[pl]) jedin k drugomu.
+36 Rěkl Jemu Simon Petr: Gospodine, kamo ideš? Jesus odgovoril (~odpověděl): Kamo Ja idu, ty tutčas (~nyně) ne možeš idti za Mnoju, ale pojdeš za Mnoju potom (~poslě).
+37 Rěkl Jemu Petr: Čemu ne mogu idti za Toboju tutčas (~nyně)? Svoj život (~svoju dušu) za Tebe dam.
+38 Jesus jemu odgovoril (~odpověděl): Svoj život (~svoju dušu) za Mene daš? Istinno, istinno govorju tobě: Kokot (~kur, petel[bg],kogut[pl],pěvenj[uk]) ne spěva, dopoka (~dok[jug],dokato[bg]) se Mene tri razy ne odrěčeš.
 
 ## Razděl 14
 
-1 Nehaj ne straši se srdce vaše; věrite v Boga i v Mene věrite.
-2 V domu Otca Mojego mnogo jest města; a jestli ne, byh vam pověděl.
-3 Idu vam gotoviti město; a kogda odidu i prigotovju vam město, prijdu snova i vozmu vas do Sebe, byste byli tam kde Ja.
-4 A dokud Ja idu, znate, i stežku znate.
-5 Rěkl Jemu Tomas: Gospodi! ne znamo, dokud ideš, a kako možemo stežku znati?
-6 Rěkl jemu Jesus: Jam Jesm ta stežka, i pravda, i život; nikto ne prihodi k Otcu bez Mene.
-7 Dabyste Mene znali, i Otca byste tož Mojego znali; i už Jego v tutom momentu znate i jeste viděli Jego.
-8 Rěkl Jemu Filip: Gospodi! pokaži nam Otca. To dostatočno nam.
-9 Rěkl jemu Jesus: Črěz tak dolgo vrěme Jesm iz vami, a ne poznali Mene? Filipe! kto Mene vidi, vidi i Otca Mojego; kako ty govoriš: Pokaži nam Otca?
-10 Ne věriš, da Jesm Ja v Otcu, a Otec vo Mně? Slova, ktore Ja vam govorju, ne od samogo Sebe govorju, a Otec, ktory vo Mně žive, čini ti děla.
-11 Věrite Mně, da Jesm Ja v Otcu, a Otec vo Mně; prinajmenje črěz same děla věrite Mně.
-12 Istinno, istinno govorju vam: Kto věri v Mene i děla ktore Ja činju, tož je činiti bude, i daže boljše než te činiti bude; ibo Ja pojdu k Otcu Mojemu.
-13 A o čtokoli prositi budete v imenu Mojem, to učinju, aby byl obožany Otec v Synu.
-14 Jestli o čem budete prositi v imenu Mojem, Ja učinju.
-15 Jestli Mene ljubite, zapovědi Moje shranite.
-16 A Ja budu prositi Otca, aby inogo dal vam, ktory by vas utěšil i by s vami prěbyval na věky,
-17 Duha Pravdy, ktorogo svět ne može prijeti; ibo Jego ne vidi,i Jego ne zna; ale vy Jego znajete, ibo u vas prěbyva i vo vas bude.
-18 Ne ostavju vas sirotami, prijdu do vas.
-19 Ješče malo, a svět Mene uže ne uzri; ale vy Mene uzrite; ibo Ja živu, i vy budete žiti.
-20 V tom dnju vy poznajete, da Ja Hesm v Otcu Mojem, a vy vo Mně, i Ja v vas.
-21 Kto ima zapovědi Moje i zadrži je, toj jest, kto Mene ljubi; a kto Mene ljubi, Moj Otec bude jego ljubiti; i Ja jego ljubiti budu, i objavju jemu samogo Sebe.
-22 Rěkl Jemu Judas, ne iskariotsky: Gospodine! Čto jest, da Sebe nam objaviti imaš, a ne světu?
-23 Odgovoril Jesus i rěkl jemu: Jestli někto Mene ljubi, slovo Moje zadržati bude; i Otec Moj bude jego ljubiti, i do njego prijdemo i budemo u njego žiti.
-24 Kto Mene ne ljubi, sloves Mojih ne zadržati bude; a slovo, ktori slyšite, ne jest Moje, ale ovogo, ktory Mene poslal. Otca.
-25 To vam Jesm rěkl, u vas prěbyvajuči.
-26 Ale utěšitelj, Duh Svety, ktorogo pošlje Otec v imenu Mojem, vas nauči vsego, i pripomni vam vse, čto Jesm vam rěkl.
-27 Pokoj ostavju vam, pokoj Moj davaju vam; ne kako davaje svět, Ja vam davaju; nehaj se ne nepokoji srdce vaše, i ne boji se.
-28 Jeste slyšali, da Jesm vam rěkl: Odhodžu, i snova prijdu do vas. Kak byste Mene ljubili, vsi byste se radovali, da jesm rěkl: Idu do Otca; ibo Otec Moj jest večši než Ja.
-29 I nyně Jesm vam rěkl, prěd tym, než to se stane, dabyste uvěrili, kogda se to stane.
-30 Uže dalje s vami mnogo govoriti ne budu; ibo ide knez togo světa, a vo Mně ničego ne ima;
-31 No aby poznal svět, da ljubim Otca, i kako Mně kazal Otec, tako činju. Vstanite, idemo od togo města.
+1 Nehaj se ne trevoži vaše srdce. Věrite v Boga, i v Mene věrite.
+2 V domu Mojego Otca jest mnogo žilišč. Jestli by ne bylo, rěkl byh vam, ibo (~zatože) idu prigotoviti vam město.
+3 I jestli odidu i prigotovju vam město, snova prihodžu i vozmu vas k Sobě, daby i vy byli tam, kde Ja jesm.
+4 I kamo (~kudy) Ja idu, znajete, i put (~stežku) znajete.
+5 Rěkl Jemu Tomas: Gospodine, ne znajemo, kamo ideš; i kako možemo znati put (~stežku)?
+6 Rěkl jemu Jesus: Ja jesm put (~stežka), i pravda (~istina), i život (~žitje). Nikto ne prihodi k Otcu, jedino (~toliko) črěz (~prěz) Mene.
+7 Jestliby jeste Mene poznali, istinno byste poznali i Mojego Otca. I od tutčas (~nyně) Jego poznajete i jeste Jego viděli.
+8 Rěkl Jemu Filip: Gospodine, pokaži nam Otca, i to nam dostavaje.
+9 Rěkl jemu Jesus: Toliko (~tak mnogo) vrěmena jesm s vami, i ne poznali jeste Mene? Filipe, kto (~koj) vidi Mene, vidi i Otca. Kako ty govoriš: Pokaži nam Otca?
+10 Ne věrite, da (~že) Ja jesm v Otcu i Otec jest vo Mně? Slova, ktore (~koje) Ja vam govorju, ne govorju sam od Sebe, ale Otec, ktory (~koj) ostavaje vo Mně, sam tvori děla.
+11 Ne věrite, da (~že) Ja jesm v Otcu i Otec jest vo Mně? Inače věrite iz povoda samyh děl.
+12 Istinno, istinno govorju vam: Kto (~koj) věri v Mene, i on bude tvoriti děla, ktore (~koje) Ja tvorju, i večše od tyh bude tvoriti, ibo (~zatože) Ja idu k Otcu.
+13 I čto-nebud poprosite Otca v Mojem imenu, to učinju, daby Otec byl proslavjeny v Synu.
+14 Jestli Mene o něčto poprosite v Mojem imenu, to učinju.
+15 Jestli Mene ljubite, shranjajte Moje zapovědi.
+16 I Ja poprošu Otca, i On vam da drugogo Utěšitelja (~Zastupnika), daby ostaval s vami na věky,
+17 Duha pravdy (~istiny), ktorogo (~kojego) svět ne može prijeti, ibo (~zatože) Jego ne vidi i Jego ne znaje. A vy Jego poznajete, ibo (~zatože) bude prěbyvati u vas i bude vo vas.
+18 Ne ostavju vas sirotami; prijdu k vam.
+19 Ješče malo, i svět Mene uže (~veče) ne vidi. A vy Mene vidite, ibo (~zatože) Ja živu, i vy budete žiti.
+20 V toj denj vy poznajete, da (~že) Ja jesm v Mojem Otcu, i vy vo Mně, i Ja v vas.
+21 Kto (~koj) ima Moje zapovědi i shranjaje je, to jest toj, kto (~koj) Mene ljubi. A kto (~koj) Mene ljubi, toj bude ljubjeny od Mojego Otca, i Ja jego budu ljubiti i objavju jemu samogo Sebe.
+22 Rěkl Jemu Judas, ne toj Iskariotsky: Gospodine, čto se stalo, da (~že) imaš objaviti samogo Sebe nam, a ne světu?
+23 Jesus odgovoril (~odpověděl) i rěkl jemu: Jestli Mene kto (~koj) ljubi, bude shranjati Moje slovo, i Moj Otec bude jego ljubiti, i k njemu prijdemo i učinimo u njego žilišče (~kvartir).
+24 Kto (~koj) Mene ne ljubi, ne shranjaje Mojih slov. I slovo, ktoro (~koje) jeste slyšali, ne jest Moje, ale Otca, ktory (~koj) Mene poslal.
+25 To jesm vam govoril, prěbyvajuči u vas.
+26 A Utěšitelj, Duh Svety, ktorogo (~kojego) Otec pošlje v Mojem imenu, On vas nauči vsemu i pripomni vam vse, čto jesm vam rěkl.
+27 Mir vam ostavjaju, Moj mir vam davaju. Ne kako svět davaje, Ja vam davaju. Nehaj se ne trevoži vaše srdce i ne boji se.
+28 Jeste slyšali, da (~že) jesm vam rěkl: Odhodžu i prihodžu k vam. Jestliby jeste Mene ljubili, istinno byste se radovali, da (~že) idu k Otcu, ibo (~zatože) Otec jest večši od Mene.
+29 I tutčas (~nyně) jesm vam rěkl, prěd tym, kako se stane, dabyste, kogda se stane, uvěrili.
+30 Uže (~veče) ne budu mnogo govoriti s vami, ibo (~zatože) prihodi knez togo světa, i vo Mně ne ima ničego.
+31 Ale daby svět poznal, da (~že) ljubju Otca i da (~že) tako činju, kako Mi Otec dal zapověd. Vstanite, pojdemo odtud.
 
 ## Razděl 15
 
-1 Ja Jesm vino istinno, a Moj Otec jest vinogradnikom.
-2 Každy rastok, ktory ne prinosi u Mene ploda, On odsěka, a každy, ktory prinosi plod, očisti jego, daby boljše ploda prinosil.
-3 Vy jeste čistymi za slovesa, ktore Jesm vam govoril.
-4 Jeste žili u Mene, a Ja u vas; kak rastok ne može prinositi ploda sam od Sebe, jestli ne bude trvati vo vinnoj lozě, tako vy tož ne, jestli vo Mně žiti ne budete.
-5 Ja Jesm vinna loza, a vy jeste rastkami; kto žiti bude vo Mně, a Ja v njem, toj prinosi mnogo ploda; ibo bez Mene ničto učiniti ne možete.
-6 Jestli by kto ne žil vo Mně, on izkydany bude kako rastok, i izsohne; i sberut je i do ognja izkydnut, i spali se.
-7 Jestli vo Mně žiti budete i slovesa Moje u vas žiti budut, čtokoli byste hotěli, prosite, a stane se vam.
-8 V tom bude proslavjeny Otec Moj, kogda mnogo ploda prinesete, budete Mojimi učenikami.
-9 Kako Mene ljubil Otec, tako i Jesm ljubil vas; trvajte v Mojej milosti.
-10 Jestli prikazy Moje shranite, trvati budete v mojej milosti, kako i Jesm shranil prikazy Otca Mojego i trvam v Jego milosti.
-11 To vam Jesm pověděl, daby veselje Moje u vas trvalo, a veselje vaše bylo izpolnjeno.
-12 To jest prikaz Moj, dabyste se vzajemno ljubili, kako i Ja vas Jesm ljubil.
-13 Boljše milosti nad tym nikto ne imaje, jedino jestli by kto dušu svoju položil za prijateljev svojih.
-14 Vy jeste prijateljami Mojimi, jestli činiti budete, čegokoli Ja vam zapovědam.
-15 Už vas dalje ne budu nazyvati slugami; ibo sluga ne zna, čto čini Pan jego; a vas jesm nazval prijateljami, ibo vse, čegokoli Jesm slyšal od Otca Mojego, Jesm objavil vam.
-16 Ne vy jeste izbrali Mene, ale Jesm vas izbral; i Jesm ustanovil, dabyste pošli i prinosili plod, a plod vaš by trval, i o čem byste prosili Otca v imenu Mojem, daby vam dal.
-17 To vam prikazyvaju, dabyste se vzajemno ljubili.
-18 Jestli vas svět nenavidi, znajte, da Mene prvo neželi vas iměl v nenavisti.
-19 Jestli byste byli iz světa, svět ljubil by vas; a ne jeste iz světa, ale Ja vas izbral iz světa, zato vas svět nenavidi.
-20 Spomnite slovo, ktoro Ja vam pověděl: Ne jest sluga večši než gospodin svoj. Jestli Mene gnali, i vas gnati budut; jestli slovesa Moje shranili, i vaše shraniti budut.
-21 Ale vam to vse činiti budut radi imena Mojego, ibo ne znajut Ovogo, ktory Mene poslal.
-22 Dabyh ne prišel, a ne govoril jim, ne iměli by grěha; a nyně ne imajut izgovorka od grěha svojego.
-23 Kto Mene nenavidi, Otca Mojego nenavidi.
-24 Kak byh tyh dělov ne činil medžu njimi, ktoryh ne jedin drugy ne činil, grěha by ne iměli; no nyně viděli i nenaviděli Mene i Otca Mojego.
-25 Ale daby se izpolnilo slovo, ktoro jest v zakonu jih napisano: Da Mene nadarmo (~ bez povoda) iměli v nenavisti.
-26 A kogda prijde Utěšitelj, ktorogo Ja vam izšlju od Otca, Duh Pravdy, ktory od Otca prihodi, On o Mně svědčiti bude.
-27 Ale i vy svědčiti budete; ibo so Mnoju od početka jeste.
+1 Ja jesm istinna vinna loza (~winorośl[pl], réva[cs]), i Moj Otec jest zemjedělec (~farmer).
+2 Vsaku větku (~granu[srbcr]) vo Mně, ktora (~koja) ne prinosi ploda, odsěče, i vsaku, ktora (~koja) prinosi plod, očisti, daby prinosila veče ploda.
+3 Vy uže (~veče) jeste čisti iz povoda slova, ktoro (~koje) jesm vam govoril.
+4 Ostavajte vo Mně, i Ja vo vas. Kako větka (~granka[srbcr],klon[bg]) ne može prinositi ploda sama od sebe, jestli ne ostane na vinnoj lozě, tako ni vy, jestli ne ostanete vo Mně.
+5 Ja jesm vinna loza, vy jeste větky (~grany[srbcr]). Kto (~koj) ostavaje vo Mně, i Ja v njem, toj prinosi mnogo ploda, ibo (~zatože) bez Mene ne možete ničego činiti.
+6 Jestli kto (~koj) ne ostane vo Mně, bude izkydnuty (~izmetnat[bg],izbačen[srbcr], wyrzucony[pl]) von kako větka (~granka[srbcr],klon[bg]), i izsohne; i sberut jego i kydnut (~metnut[bg],bace[srbcr], wrzucą[pl]) v ogonj, i gori.
+7 Jestli ostanete vo Mně i Moje slova ostanut vo vas, budete prositi, čto-nebud hčete (~iskate[bg]), i stane se vam.
+8 V tom jest proslavjeny Moj Otec, dabyste prinosili mnogo ploda i stali se Moji učeniki.
+9 Kako Mene ljubil Otec, tako i Ja jesm ljubil vas. Ostavajte v Mojej ljubvi (~miłości[pl]).
+10 Jestli budete shranjati Moje zapovědi, ostanete v Mojej ljubvi (~miłości[pl]), kako i Ja jesm shranil zapovědi Mojego Otca i ostavaju v Jego ljubvi (~miłości[pl]).
+11 To jesm vam govoril, daby Moja radost byla v vas i vaša radost byla izpolnjena.
+12 To jest Moja zapověd, dabyste ljubili jedin drugogo, kako Ja jesm ljubil vas.
+13 Nikto ne ima večšej ljubve (~miłości[pl]) od toj, da (~že) kto (~koj) da svoj život (~svoju dušu) za svojih prijateljev.
+14 Vy jeste Moji prijatelji, jestli budete činiti to, čto Ja vam prikazyvaju.
+15 Uže (~veče) vas ne nazovu rabami (~slugami), ibo (~zatože) rab (~sluga) ne znaje, čto čini jego gospodin. Ale vas jesm nazval prijateljami, ibo (~zatože) vse, čto jesm slyšal od Mojego Otca, jesm vam objavil.
+16 Ne vy jeste Mene izbrali, ale Ja jesm vas izbral i postavil vas, dabyste šli i prinosili plod i daby vaš plod ostaval, daby vam Otec dal, čto-nebud poprosite v Mojem imenu.
+17 To vam prikazyvaju: dabyste ljubili jedin drugogo.
+18 Jestli vas svět nenavidi (~mrzi[jug]), znajte, da (~že) Mene prvo od vas nenaviděl (~mrzil[jug]).
+19 Jestliby jeste byli od světa, svět by ljubil svoje. Ale ibo (~zatože) ne jeste od světa, ale Ja jesm vas izbral od světa, zato vas svět nenavidi (~mrzi[jug]).
+20 Pametajte Moje slovo, ktoro (~koje) jesm vam rěkl: Rab (~sluga) ne jest večši od svojego gospodina. Jestli Mene prěslědovali, i vas budut prěslědovati; jestli shranili Moje slovo, i vaše budut shranjati.
+21 Ale vse to vam budut činiti iz povoda Mojego imena, ibo (~zatože) ne znajut Togo, ktory (~koj) Mene poslal.
+22 Jestliby ne byl jesm prišel i jim govoril, ne iměli by grěha; ale tutčas (~nyně) ne imajut izgovora za svoj grěh.
+23 Kto (~koj) Mene nenavidi (~mrzi[jug]), nenavidi (~mrzi[jug]) i Mojego Otca.
+24 Jestliby jesm ne tvoril medžu njimi děl, ktore (~koje) nikto drugy ne tvoril, ne iměli by grěha. Ale tutčas (~nyně) i viděli i nenaviděli (~mrzili[jug]) i Mene i Mojego Otca.
+25 Ale daby se izpolnilo slovo, ktoro (~koje) jest napisano v jih zakonu (~prawie[pl]): Nenaviděli (~mrzili[jug]) Mene bez pričiny.
+26 A kogda prijde Utěšitelj (~Zastupnik), ktorogo (~kojego) Ja vam pošlju od Otca, Duh pravdy (~istiny), ktory (~koj) izhodi od Otca, On bude svědčiti o Mně.
+27 I vy budete svědčiti, ibo (~zatože) jeste so Mnoju od početka (~načela).
 
 ## Razděl 16
 
-1 O tom Jesm vam rěkl, byste se ne goršili.
-2 Izključet vas iz svetilišča; ale prijde čas, da každy, ktory vas ubije, bude mysliti, da Bogu službu čini.
-3 A tako vam učinet, ibo ne poznali Otca i ne Mene.
-4 Ale vam Jesm rěkl, byste, kogda prijde ta časina, spomněli to, čto Jesm vam pověděl; a togo vam od početka ne Jesm govoril, ibo Jesm byl s vami.
-5 A tutčas idu k Tomu, ktory Mene poslal, a nijedin iz vas ne pyta Mene: Kudy ideš?
-6 Ale Jesm vam to rěkl, žalost napolnila srdce vaše.
-7 A Ja vam pravdu govorju: vam to koristno jest, byh Ja odšel; ibo jestli Ja ne odidu, Utěšitelj ne prijde k vam, a jestli odidu, pošlju Jego k vam.
-8 A On, kogdy prijde, izobliči svět o grěhu i o pravdě, i o sudu;
-9 O grěhu: ibo ne uvěrili v Mene;
-10 O pravdě: ibo k Otcu Nojemu idu, a uže Nene ne uzrite;
-11 0 sudu: Ibo knez togo světa uže jest osudžany.
-12 Imam vam ješče mnogo govoriti, ale tutčas snesti ne možete.
-13 A kogda prijde On, Duh Pravdy, nauči vas v každoj pravdě; ibo ne sam od Sebe govoriti bude, ale čtokoli uslyši, govoriti bude, i čto prijdti ima, oglasi vam.
-14 On Mene obožaje; ibo iz Mojego vozme, i govori vam.
-15 Vse, čto ima Otec, Moje jest; za Togo Jesm rěkl: Da iz Mojego vozme, a vam govori.
-16 Ješče malo, i ne uvidite Mene, i snova ješče malo časa, i uvidite Mene; ibo Ja idu do Otca.
-17 Govorili togdy něktori iz učenikov Jego medžu soboju: Čto to jest, čto nam govori: Ješče malo, i ne uvidite Mene, i snova ješče malo časa, i uvidite Mene, i da Ja idu do Otca?
-18 Togda govorili: Čto to jest, čto govori: Malo? Ne znamo, čto govori.
-19 Togdy Jesus poznal, da Jego pytati htěli, i rěkl jim: O tom se pytate medžu soboju, i Jesm rěkl: Ješče malo, i ne uvidite Mene, i snova ješče malo časa, i uvidite Mene.
-20 Istinno, istinno govorju vam: Či vy budete plakati i narěkati, a svět se bude veseliti; vy smutni budete, ale smutok vaš obrati se vam v veselje.
-21 Nevěsta, kogda rodi, smutok ima, ibo prišla jej časina; a kogda porodi děte, uže ne pameta bolja črěz radost, da se člověk na svět narodil.
-22 I vy nyně smutok imate; ale snova uzrim vas, a bude se radovati srdce vaše, a radosti vašej nikto ne odojme od vas.
-23 A dnja ovogo ne budete Mene o ničto pytati. Istinno, istinno govorju vam: O čegokoli byste prosili Otca v imenu Mojem, da vam.
-24 Poka jeste o ničto ne prosili v imenu Mojem; prosite že, a vozmete, aby radost vaša byla doskonala.
-25 To vam črěz paraboly Jesm govoril; ale ide časina, kogda uže dalje ne črěz paraboly govoriti vam budu, ale jasno o Otcu Mojem objavim vam.
-26 V ovy denj v imenu Mojem prositi budete; a ne govorju vam, da Ja budu Otca prositi o vas;
-27 Ibo sam Otec ljubi vas, ibo vy Mene jeste ljubili i uvěrili, da Jesm od Boga prišel.
-28 Izšel Jesm od Otca, a prišel Jesm na svět; i snova ostavjam svět, a idu k Otca.
-29 Rěkli Jemu učeniki Jego: Vot nyně jasno govoriš, a nijednoj paraboly ne govoriš;
-30 Nyně znamo, da vse znaš, a ne trěbuješ, aby Tebe někto pytal; črěz to věrimo, da jesi od Boga izšel.
-31 Odgovoril jim Jesus: Nyně věrite?
-32 Vot prijde časina, da každy bude razsějany, a Mene samogo ostavite; a ne Jesm sam, ibo Otec jest so Mnoju.
-33 To Jesm vam pověděl, dabyste vo Mně pokoj iměli. Na světu muku iměti budete; ale dověrite, Jesm pobědil svět.
+1 To jesm vam govoril, dabyste se ne spotknuli (~ne odpali).
+2 Izključet vas iz synagog. Ale prihodi časina, da (~že) vsaky, kto (~koj) vas ubije, bude mysliti, da (~že) služi Bogu.
+3 I to vam učinet, ibo (~zatože) ne poznali Otca, ni Mene.
+4 Ale to jesm vam govoril, dabyste, kogda prijde jih časina, spomněli sobě, da (~že) Ja jesm vam to rěkl. A to vam od početka (~načala) ne rěkl jesm, ibo (~zatože) jesm byl s vami.
+5 A tutčas (~nyně) idu k Tomu, ktory (~koj) Mene poslal, i nikto iz vas Mene ne pyta (~sprašyvaje[ru]): Kamo (~kudy) ideš?
+6 Ale ibo (~zatože) jesm vam to govoril, žalost (~smutok) napolnila vaše srdce.
+7 Ale Ja vam govorju pravdu (~istinu): Jest lěpje (~lučše[ru]) za vas, dabyh Ja odšel. Ibo (~zatože) jestli ne odidu, Utěšitelj ne prijde k vam; ale jestli odidu, pošlju Jego k vam.
+8 I kogda On prijde, dokaže světu, čto jest grěh, i spravědlivost, i sud:
+9 grěh, ibo (~zatože) ne uvěrili v Mene;
+10 spravědlivost, ibo (~zatože) idu k Otcu i uže (~veče) Mene ne uvidite;
+11 a sud, ibo (~zatože) knez togo světa uže (~veče) jest osudženy.
+12 Ješče mnogo imam vam govoriti, ale tutčas (~nyně) ne možete to nesti.
+13 Ale kogda prijde On, Duh pravdy (~istiny), nauči vas vsej pravdě (~istině). Ibo (~zatože) ne bude govoriti sam od Sebe, ale bude govoriti to, čto uslyši, i objavi vam to, čto ima prijdti.
+14 On Mene proslavi, ibo (~zatože) vozme od Mojego i objavi vam.
+15 Vse, čto ima Otec, jest Moje. Zato jesm rěkl, da (~že) vozme od Mojego i objavi vam.
+16 Malo, i uže (~veče) Mene ne uvidite; i snova malo, i uvidite Mene, ibo (~zatože) idu k Otcu.
+17 Togda něktori iz Jego učenikov govorili jedin k drugomu: Čto jest to, čto nam govori: Malo, i ne uvidite Mene; i snova malo, i uvidite Mene; i: Ibo (~zatože) idu k Otcu?
+18 Togda govorili: Čto jest to, čto govori: Malo? Ne znajemo, čto govori.
+19 A Jesus poznal, da (~že) Jego htěli (~iskali[bg]) pytati (~sprositi[ru]), i rěkl jim: O tom se pytate (~sprašyvajete[ru]) medžu soboju, da (~že) jesm rěkl: Malo, i ne uvidite Mene; i snova malo, i uvidite Mene.
+20 Istinno, istinno govorju vam, da (~že) vy budete plakati i narěkati, a svět se bude radovati. Vy budete smutni, ale vaša žalost (~smutok) obrati se v radost.
+21 Žena, kogda rodi, ima žalost (~smutok), ibo (~zatože) prišla jej časina. Ale kogda rodi děte, uže (~veče) ne pametaje muky iz povoda radosti, da (~že) se narodil člověk na svět.
+22 I vy togda tutčas (~nyně) imate žalost (~smutok), ale snova vas uvidžu, i vaše srdce se bude radovati, i vašu radost nikto od vas ne vozme.
+23 I v toj denj Mene ničego ne budete pytati (~sprašyvati[ru]). Istinno, istinno govorju vam: Jestli poprosite Otca o něčto v Mojem imenu, da vam.
+24 Až do tutčas (~nyně) jeste ničego ne prosili v Mojem imenu. Prosite, i prijmete, daby vaša radost byla polna.
+25 To jesm vam govoril v parabolah. Prihodi časina, kogda uže (~veče) ne budu vam govoriti v parabolah, ale javno vam objavju o Otcu.
+26 V toj denj budete prositi v Mojem imenu, i ne govorju vam, da (~že) Ja budu prositi Otca za vas,
+27 ibo (~zatože) sam Otec vas ljubi, ibo (~zatože) vy jeste Mene ljubili i uvěrili, da (~že) Ja jesm izšel od Boga.
+28 Izšel jesm od Otca i prišel na svět. Snova ostavjaju svět i idu k Otcu.
+29 Rěkli Jemu Jego učeniki: Gledaj, tutčas (~nyně) govoriš javno i ne govoriš nijednoj paraboly.
+30 Tutčas (~nyně) znajemo, da (~že) znaješ vse i ne trěbuješ, daby Tebe kto (~koj) pytal (~sprašyval[ru]). Po tom věrimo, da (~že) jesi izšel od Boga.
+31 Jesus jim odgovoril (~odpověděl): Tutčas (~nyně) věrite?
+32 Gledajte, prihodi časina, i uže (~veče) prišla, da (~že) se razběžite, každy (~vsaky) k svojim, i Mene samogo ostavite. A ne jesm sam, ibo (~zatože) Otec jest so Mnoju.
+33 To jesm vam govoril, dabyste vo Mně iměli mir. Na světu budete iměti muku, ale imajte dověrje (~budte odvažni): Ja jesm pobědil (~zwyciężyłem[pl], zvítězil[cs]) svět.
 
 ## Razděl 17
 
-1 To govoril Jesus i voznesl svoje oči k nebu i rěkl: Otče! Prišla časina, proslavi Syna Tvojego, daby i Syn Tvoj proslavil Tebe.
-2 Kako jesi Jemu dal moč nad každym tělom, daby vsim, ktoryh jesi Jemu dal, dal věčny život.
-3 A to jest věčny život, daby poznali Tebe, jedinogo pravdivogo Boga, i ktorogo jesi poslal, Jesusa Hristosa.
-4 Jesm Tebe proslavil na zemji i dokončil dělo, ktoro jesi Mně dal. 
-5 A nyně proslavi Mene, Otče u Sebe samogo slavoju, ktoru Ja iměl u Tebe, prědže než svět byl.
-6 Jesm odkryl ime Tvoje ljudam, ktoryh jesi Mně dal iz světa; Tvoji byli i jesi dal Mně jih, i oni shranili slovo Tvoje.
-7 A nyně poznali, da vse, čto jesi Mně dal, od Tebe jest.
-8 Ibo slovesa, ktore jesi Mně dal, Jesm dal jim; a oni je prijeli, i poznali istinno, da Jesm od Tebe izšel, a uvěrili, da jesi Ty Mene poslal.
-9 Ja za njimi prošu, a ne za světom prošu, ale za tyh, ktoryh jesi Mně dal; ibo Tvoji sut.
-10 I vse Moje jest Tvoje, a Tvoje Moje, i Jesm se proslavil v njih.
-11 A ne Jesm veče na světu, ale oni sut na světu, a Ja idu do Tebe. Otče Svety, shrani jih v imenu Tvojem, ktore jesi Mně dal, daby byli jedno, kako i My.
-12 Kogdy Ja byl s njimi na světu, Ja jih shranil v imenu Tvojem, ktoro jesi Mně dal; Jesm ohranil jih i ne jedin iz njih ne izgynul, toliko syn izguby, daby se Pismo napolnilo.
-13 Ale tutčas idu do Tebe i govorju to na světu, daby iměli radost Moju doskonalu (~ sovršenu) v sobě.
-14 Jesm jim dal slovo Tvoje, a svět jih iměl v nenavisti; ibo ne sut iz světa, kako i Ja ne Jesm iz světa.
-15 Ne prošu, dabys jih vzel iz světa, ale dabys jih shranil od zlogo.
-16 Ne sut od světa, kako i Ja ne Jesm od světa.
-17 Posveti jih v Tvojej pravdě; Tvoje slovo jest pravda.
-18 Kako Ty jesi Mene poslal na svět, tako i Ja posylaju jih na svět.
-19 A ja posvečaju samogo Sebe za njih, aby i oni posvečeni byli v pravdě.
-20 Ne toliko za tyh prošu, ale i za ovyh, ktori črěz slovo jih uvěret v Mene;
-21 Aby vsi byli jedno, kako Ty, Otče, vo Mně, a Ja v Tobě; aby i oni v Nas jedno byli, aby svět uvěril, da Ty jesi Mene poslal.
-22 A Ja Jesm dal jim slavu, ktoru jesi Mně dal, aby byli jedno, kako My jedno Jesmo;
-23 Ja v njih, a ty vo Mně, aby byli doskonalymi v jedno, aby svět poznal, da jesi Mene poslal i jih poljubil, kako jesi Mene poljubil.
-24 Otče! Ktoryh jesi dal Mně, hču, aby tam kde Jesm Ja, oni byli so Mnoju, aby ogledali slavu Moju, ktoru jesi Mně dal; ibo jesi Mene poljubil prěd založenjem světa.
-25 Otče spravědlivy! I svět Tebe ne poznal; ale Jesm Zebe poznal i ti poznali, da jesi poslal Mene.
-26 I Jesm oglasil jim Tvoje ime i oglašu, aby ljubov, ktoroju jesi Mene poljubil, v njih byla, a Ja v njih.
+1 To govoril Jesus, i voznesl Svoje oči k nebu i rěkl: Otče, prišla časina. Proslavi Tvojego Syna, daby Tvoj Syn proslavil Tebe,
+2 kako jesi Jemu dal vlast nad vsakym tělom, daby vsemu, čto jesi Jemu dal, dal jim život (~žitje) věčny.
+3 A to jest život (~žitje) věčny: daby poznali Tebe, jedinogo istinnogo Boga, i Togo, ktorogo (~kojego) jesi poslal, Jesusa Hristosa.
+4 Ja jesm Tebe proslavil na zemji; dokončil jesm dělo, ktoro (~koje) jesi Mi dal, dabyh je učinil.
+5 I tutčas (~nyně) proslavi Mene Ty, Otče, u samogo Sebe slavoju, ktoru (~koju) jesm iměl u Tebe prěd tym, kako byl svět.
+6 Objavil jesm Tvoje ime ljudam, ktoryh (~kojih) jesi Mi dal od světa. Tvoji byli, i Mi jih jesi dal, i oni shranili Tvoje slovo.
+7 Tutčas (~nyně) poznali, da (~že) vse, čto jesi Mi dal, jest od Tebe,
+8 ibo (~zatože) slova, ktore (~koje) jesi Mi dal, dal jesm jim. I oni je prijeli i poznali istinno, da (~že) jesm izšel od Tebe, i uvěrili, da (~že) Ty jesi Mene poslal.
+9 Ja prošu za njih; ne prošu za svět, ale za tyh, ktoryh (~kojih) jesi Mi dal, ibo (~zatože) sut Tvoji.
+10 I vse Moje jest Tvoje, i Tvoje jest Moje, i jesm proslavjeny v njih.
+11 I uže (~veče) ne jesm na světu, a oni sut na světu, i Ja idu k Tobě. Otče Svety, shrani v Tvojem imenu tyh, ktoryh (~kojih) jesi Mi dal, daby byli jedno, kako i My.
+12 Kogda jesm byl s njimi, Ja jih shranjal v Tvojem imenu. Tyh, ktoryh (~kojih) jesi Mi dal, ohranil jesm, i nikto iz njih ne pogynul, jedino (~toliko) syn utraty (~izguby), daby se izpolnilo Pismo.
+13 Ale tutčas (~nyně) idu k Tobě, i to govorju na světu, daby iměli Moju radost izpolnjenu v sobě.
+14 Ja jesm jim dal Tvoje slovo, i svět jih nenaviděl (~mrzil[jug]), ibo (~zatože) ne sut od světa, kako i Ja ne jesm od světa.
+15 Ne prošu, dabys jih vzel od světa, ale dabys jih shranil od zla.
+16 Ne sut od světa, kako i Ja ne jesm od světa.
+17 Posveti jih v pravdě (~istině). Tvoje slovo jest pravda (~istina).
+18 Kako Ty jesi Mene poslal na svět, i Ja jesm jih poslal na svět.
+19 I za njih Ja posveču samogo Sebe, daby i oni byli posvečeni v pravdě (~istině).
+20 A ne prošu jedino (~toliko) za njih, ale i za tyh, ktori (~koji) uvěret v Mene črěz (~prěz) jih slovo,
+21 daby vsi byli jedno, kako Ty, Otče, vo Mně i Ja v Tobě, daby i oni byli jedno v Nas, daby svět uvěril, da (~že) Ty jesi Mene poslal.
+22 I Ja jesm jim dal slavu, ktoru (~koju) jesi Mi dal, daby byli jedno, kako i My jesmo jedno:
+23 Ja v njih i Ty vo Mně, daby byli sovršeni v jedno, i daby svět poznal, da (~že) Ty jesi Mene poslal i ljubil jih, kako jesi ljubil Mene.
+24 Otče, hču (~iskam[bg]), daby tam, kde Ja jesm, byli so Mnoju i ti, ktoryh (~kojih) jesi Mi dal, daby viděli Moju slavu, ktoru (~koju) jesi Mi dal, ibo (~zatože) jesi Mene ljubil prěd založenjem světa.
+25 Otče pravedny, svět Tebe ne poznal, ale Ja jesm Tebe poznal, i ti poznali, da (~že) Ty jesi Mene poslal.
+26 I objavil jesm jim Tvoje ime i objavju, daby ljubov (~miłość[pl]), ktoroju (~kojoju) jesi Mene ljubil, byla v njih, i Ja v njih.
 
 ## Razděl 18
 
-1 I rěkši to, Jesus izšel so Wvojimi učenikami za potok Cedron, kde byl sad, do ktorogo on vstupil i Jego učeniki.
-2 A znal i Judas, ktory Jego izdal, to město; ibo često tam shodil Jesus so Svojimi učenikami.
-3 I tak Judas vzel vojakov i slugov od glavnyh svečennikov i farisejev, prišel tam s světilkami i s fakljami, i s oružjem.
-4 Togda Jesus, znavši vse, čto nyně imělo prijdti, izšel i rěkl jim: Kogo iščete?
-5 Odgovorili Jemu: Jesusa Nazaretskogo. Rěkl jim Jesus: To Ja Jesm. A stal s njimi i Judas, ktory Jego izdal.
-6 A kak jim rěkl: To Ja Jesm, odstupili nazad i padli na zemju.
-7 Togda jih snova spytal: Kogo iščete? A oni rěkli: Jesusa Nazaretskogo.
-8 Odgovoril Jesus: Jesm rěkl vam, da Ja jesm; jestli Mně iščete, dopustite tym odidti;
-9 By se izpolnilo slovo, ktoro rěkl: Ne Jesm gubil nikogo iz tyh, ktoryh jesi Mně dal.
-10 Togda Simon Petr imajuči meč, iztegnul jego, i udaril slugu najvysšego svečennika, i urězal jemu uho pravo; a tomu slugě ime bylo Meleh.
-11 I rěkl Jesus Petru: Vloži meč tvoj v nožnicu; či ne imam piti čašky toj, ktoru Mně dal Otec?
-12 Vojaki togda i jih načelnik, i židovski slugi shvatili Jesusa i svezali Jego.
-13 I vedli Jego naprěd do Annasa; ibo on byl testom Kajfasa, ktory byl najvysšim svečennikom ovogo goda.
-14 A Kajfas byl tym, ktory Židam radil, da koristno jest, daby jedin člověk umrl za narod.
-15 I šel za Jesusom Simon Petr i drugy učenik. A toj učenik byl znany najvysšemu svečenniku, i všel s Jesusom do dvora najvysšego svečennika.
-16 Ale Petr stal pri dverah vně. Izšel togdy drugy učenik, ktory byl znany najvysšemu kaplanu, i govoril s dverničkoju, i vvedl tam Petra.
-17 Togdy rěkla Petru dvernička: Či i ty ne jesi od učenikov Ovogo Člověka? On odgovoril: Ne jesm.
-18 Stali togdy slugi i čeljad u vuglja tvorivši ogonj, ibo bylo zimno; i grěli se; byl tož s njimi Petr, stoječi i grějuči se.
-19 A tak najvysši kaplan pytal Jesusa o Jego učenikov i o nauku Jego.
-20 Odgovoril jemu Jesus: Ja javno govoril světu; Ja vsegda učil v svetilišču, kde vsi Židi shodet, a tajemno ničto Jesm ne govoril.
-21 Čego Mene pytaješ? Pytaj tyh, ktori slyšali, čto Jesm jim govoril; ti to znajut, čto Jesm govoril.
-22 A kogda On to govoril, jedin iz slugov, ktory tam stal, udaril po licu Jesusa, govoreči: I tako odgovoriš najvysšemu kaplanu?
-23 Odgovoril jemu Jesus: Jestli Jesm zlo rěkl, daj svědočstvo o zlom, a jestli Jesm rěkl dobro, po čto Mene biješ?
-24 I odslal Jego Annas svezany do Kajfasa, najvysšego kaplana.
-25 A Simon Petr stal i grěl se. I rěkli do njego: Či že i ty ne jesi od učenikov Jego? A on zaprěčil, govoreči: Ne jesm.
-26 Rěkl jemu něktory iz slugov kaplana najvysšego srodnik togo, komu Petr odrězal uho: Či že jesm ja tebe ne viděl v sadu s njimi?
-27 Zaprěčil Petr, a neočekyvano kokot spěval.
-28 Vedli togda Jesusa od Kajfasa do ratuša, a bylo rano. I ne vošli sami do ratuša, aby se ne sramili i mogli sjesti barana Pashy.
-29 Togdy izšel do njih Pilat, i rěkl: Kaku težbu (~ skargu) prinosite protiv Tomu Člověku?
-30 Odgovorili jemu: Kogda by Toj ne byl zločincem, byhmo tebe Jego ne podali.
-31 I rěkl Pilat: Vy vozmite Jego i po vašemu zakonu sudite Jego. Rěkli jemu Židi: Nam ne godi se ubivati nikogo;
-32 I izpolnjaje se slovo Jesusa, ktoro rěkl objavjajuči, kakoju smrtju iměl umrti.
-33 Togda snova všel Pilat do ratuša i zval Jesusa i rěkl Jemu: Či Ty jesi židovsky kralj?
-34 Odgovoril jemu Jesus: Či sam ty to od sebe govoriš, ili ini pověděli ti o Mně?
-35 Odgovoril Pilat: Či ja jesm Židom? Narod Tvoj i starši svečenniki podali mně Tebe; čto Jesi učinil?
-36 Odgovoril Jesus: Kraljevstvo Moje ne jest od togo světa; jestli by Kraljevstvo Moje od togo světa bylo, to Moji slugi by Mene obranjali, dabyh Ja ne byl izdany Židam; no tutčas Kraljevstvo Moje ne jest odsud.
-37 Togda rěkl Jemu Pilat: To že Ty Jesi Kraljem? Odgovoril jemu Jesus: Ty govoriš, da Jesm Kraljem. Jesm se na to rodil i na to prišel na svět, daby ja svědočstvo dal pravdě; každy, ktory jest od pravdy, sluša glasa Mojego.
-38 Rěkl Jemu Pilat: Čto jest pravdoju? I rěkl to, izšel snova do Židov i rěkl jim: Ja v Njem ne najdu nijednoj viny.
-39 No u vas jest obyčaj, dabyh ja vam jednogo pustil na Pashu; želate li togdy, dabyh ja vam pustil Ovogo Židovskogo Kralja?
-40 Togda snova kazali glasno: Ne Ovogo, toliko Barabasa! A toj Barabas byl razbojnikom.
+1 Kogda Jesus to rěkl, vyšel (~izšel) so Svojimi učenikami za potok Kedron, kde byl sad, v ktory (~koj) vstupili On i Jego učeniki.
+2 A i Judas, ktory (~koj) Jego prědal, znal to město, ibo (~zatože) Jesus tam često shodil se so Svojimi učenikami.
+3 Togda Judas vzel kohortu i služebnikov od najvysših kaplanov i farisejev i prišel tamo (~tudy) s lampami i fakljami i s oružjem.
+4 Togda Jesus, znajuči vse, čto imělo prijdti na Njego, vyšel (~izšel) naprěd i rěkl jim: Kogo (~kojego) iščete (~probujete najdti)?
+5 Odgovorili (~odpověděli) Jemu: Jesusa Nazaretskogo. Rěkl jim Jesus: To jesm Ja. A s njimi stojal i Judas, ktory (~koj) Jego prědal.
+6 Togda, kogda jim rěkl: To jesm Ja, odstupili nazad i upadli na zemju.
+7 Togda jih snova pytal (~sprosil[ru]): Kogo (~kojego) iščete (~probujete najdti)? A oni rěkli: Jesusa Nazaretskogo.
+8 Jesus odgovoril (~odpověděl): Rěkl jesm vam, da (~že) to jesm Ja. Togda jestli Mene iščete (~probujete najdti), pustite tyh odidti.
+9 Daby se izpolnilo slovo, ktoro (~koje) rěkl: Iz tyh, ktoryh (~kojih) jesi Mi dal, nikogo ne izgubil jesm.
+10 Togda Simon Petr, ktory (~koj) iměl meč, iztegnul (~vytegnul) jego i udaril slugu najvysšego kaplana i odsěkl jemu pravo uho. A ime slugy bylo Malh.
+11 Togda Jesus rěkl Petru: Vloži tvoj meč v pohvu. Čašu, ktoru (~koju) Mi dal Otec, či (~li) ne budu piti?
+12 Togda kohorta i tysečnik (~načelnik) i služebniki Židov (~Jevrejev) shvatili Jesusa i svezali Jego.
+13 I privedli Jego najprvo k Annasu, ibo (~zatože) byl otec ženy Kajfasa, ktory (~koj) byl najvysši kaplan togo lěta (~goda).
+14 A Kajfas byl toj, ktory (~koj) dal radu Židam (~Jevrejam): Lěpje (~lučše[ru]) jest, daby jedin člověk umrl za narod.
+15 A za Jesusom šli Simon Petr i drugy učenik. A toj učenik byl znany najvysšemu kaplanu, i vstupil s Jesusom v dvor (~atrium) najvysšego kaplana.
+16 A Petr stojal vně pri dverah (~vratah). Togda vyšel (~izšel) drugy učenik, ktory (~koj) byl znany najvysšemu kaplanu, i rěkl ženě, ktora (~koja) strěgla dveri (~vrata), i privedl Petra vnutri.
+17 Togda žena, ktora (~koja) strěgla dveri (~vrata), rěkla Petru: Či (~li) i ty jesi iz učenikov togo člověka? On rěkl: Ne jesm.
+18 A slugi i služebniki stojali pri žaru, ibo (~zatože) bylo studeno (~hladno), i grěli se. I s njimi byl Petr, stoječi i grějuči se.
+19 Togda najvysši kaplan pytal (~sprosil[ru]) Jesusa o Jego učenikah i o Jego naukě.
+20 Jesus jemu odgovoril (~odpověděl): Ja jesm javno govoril světu. Ja vsegda (~vždy[zap]) učil v synagogě i v svetilišču, kde se shodet vsi Židi (~Jevreji), i v tajnosti ničego ne govoril jesm.
+21 Čemu Mene pytaješ (~sprašyvaješ[ru])? Pytaj (~sprosi[ru]) tyh, ktori (~koji) slyšali, čto jesm jim govoril. Gledaj, oni znajut, čto jesm rěkl.
+22 A kogda to rěkl, jedin iz služebnikov, ktory (~koj) tam stojal, udaril Jesusa dlanju po licu, govoreči: Tako odgovarjaješ (~odpovědaješ) najvysšemu kaplanu?
+23 Jesus jemu odgovoril (~odpověděl): Jestli jesm rěkl zlo, svědči o zlu; a jestli dobro, čemu Mene biješ?
+24 I Annas poslal Jego svezanogo k Kajfasu, najvysšemu kaplanu.
+25 A Simon Petr stojal i grěl se. Togda jemu rěkli: Či (~li) i ty jesi iz Jego učenikov? On odrěkl i rěkl: Ne jesm.
+26 Rěkl jemu jedin iz služebnikov najvysšego kaplana, srodnik (~rodstvennik[ru]) togo, komu Petr odsěkl uho: Či (~li) jesm ja tebe ne viděl v sadu s Njim?
+27 Togda Petr snova odrěkl, i momentalno kokot (~kur, petel[bg],kogut[pl],pěvenj[uk]) spěval.
+28 Togda veli Jesusa od Kajfasa v palac (~dvor) naměstnika. A bylo rano. I oni sami ne vstupili v palac (~dvor), daby ne stali nečisti, ale daby mogli jesti Pashu.
+29 Togda Pilat vyšel (~izšel) k njim von i rěkl: Kako obvinjenje prinosite protiv togo člověka?
+30 Odgovorili (~odpověděli) i rěkli jemu: Jestliby On ne byl zločinec, ne prědali byhmo Jego tobě.
+31 Togda jim rěkl Pilat: Vozmite Jego vy i sudite Jego po vašemu zakonu (~prawu[pl]). Togda Židi (~Jevreji) rěkli jemu: Nam ne jest dozvoljeno nikogo ubiti.
+32 Daby se izpolnilo slovo Jesusa, ktoro (~koje) rěkl, označajuči, kakoju smrtju iměl umrti.
+33 Togda Pilat snova vstupil v palac (~dvor) i pozval Jesusa i rěkl Jemu: Ty jesi kralj židovsky (~jevrejsky)?
+34 Jesus odgovoril (~odpověděl): Govoriš ty to sam od sebe, ili (~abo) ti drugi rěkli o Mně?
+35 Pilat odgovoril (~odpověděl): Či (~li) ja jesm Žid (~Jevrej)? Tvoj narod i najvysši kaplani prědali Tebe mně. Čto jesi učinil?
+36 Jesus odgovoril (~odpověděl): Moje Kraljevstvo ne jest od togo světa. Jestliby Moje Kraljevstvo bylo od togo světa, Moji slugi by se istinno bojevali (~borili), dabyh ne byl prědany Židam (~Jevrejam). Ale tutčas (~nyně) Moje Kraljevstvo ne jest odtud.
+37 Togda Jemu rěkl Pilat: Togda Ty jesi kralj? Jesus odgovoril (~odpověděl): Ty govoriš, da (~že) Ja jesm kralj. Ja jesm na to rodženy i na to jesm prišel na svět, dabyh svědčil o pravdě (~istině). Vsaky, kto (~koj) jest od pravdy (~istiny), slyši Moj glas.
+38 Rěkl Jemu Pilat: Čto jest pravda (~istina)? I kogda to rěkl, snova vyšel (~izšel) k Židam (~Jevrejam) i rěkl jim: Ja ne nahodžu v Njem nijednoj viny.
+39 A u vas jest obyčaj, dabyh vam na Pashu pustil jednogo. Hčete (~iskate[bg]) li togda, dabyh vam pustil kralja židovskogo (~jevrejskogo)?
+40 Togda vsi snova kričali, govoreči: Ne Togo, ale Barabasa! A Barabas byl razbojnik.
 
 ## Razděl 19
 
-1 Togdy Pilat vzel Jesusa i kazal bičevati Jego.
-2 A vojaki spletli věnec iz trna i položili na Jego glavu i plaščem purpurnym oděli Jego,
-3 A govorili: Budi pozdravjeny, Kralju Židovsky! i bili Jemu v lice.
-4 I snova izšel Pilat vně i rěkl jim: Vot Jego vam izvedu vně, dabyste znali, da v Njem nikakoj viny ne najdu.
-5 Togdy Jesus izšel vně, nesl toj věnec iz trna i plašč purpurny; i rěkl jim Pilat: Vot Člověk!
-6 A kogda Jego uzrěli vrhovni svečenniki i slugi jih, kazali glasno: Ukrižuj, ukrižuj Jego! Rěkl jim Pilat: Vozmite Jego, a ukrižujte, ibo ja v Njem nikakoj viny ne najdu.
-7 Odgovorili jemu Židi: My zakon imamo i po našemu zakonu On ima umrti; ibo se činil Synom Božjim.
-8 A kogda Pilat uslyšal te slova, silněje se prěstrašil.
-9 I všel snova do ratuša i rěkl Jesusu: Odkud že Ty Jesi? Ale Jesus jemu ne dal odgovora.
-10 Togdy Jemu rěkl Pilat: Ne govoriš so mnoju? Ne znaš, da imam moč ukrižovati Tebe i imam moč pustiti Tebe?
-11 Odgovoril Jesus: Ne bys iměl nikakoj moči nad Mnoju, jestli by tobě ona ne byla dana iz gory; itak, kto Mene tobě izdal, boljši grěh ima.
-12 Odtud Pilat staral se o to, kako by Jego izpustil; ale Židi kazali glasno: Jestli Jego izpustiš, ne jesi prijateljem cěsara; ibo každy, kto se kraljem čini, protivi se cěsaru.
-13 A Pilat uslyšavši te slova, izvedl Jesusa vně i sědl na stolici, na městu, ktori zove se Litostrotos, a po židovsku Gabbata.
-14 A bylo to v dnju prigotovjenja prěd Pashoju, okolo šestoj časiny, i rěkl Pilat Židam: Vot vaš Kralj!
-15 A oni kazali: Von s Njim, von s Njim! Ukrižuj Jego! Rěkl jim Pilat: Vašego Kralja ukrižuju? Odgovorili vrhovni svečenniki: Ne imamo kralja, toliko cěsara.
-16 Togda on jim Jego izdal, daby byl ukrižovany. I vzeli Jesusa i izvedli.
-17 I on, nesl Svoj križ, izšel na to město, ktoro nazyvalo se Město Čerepa, a po židovsku nazyvaje se Golgota;
-18 Tam, kde jego ukrižovali, byli s Njim dva ini s oboh stran, a posrěd njih Jesus.
-19 Napisal že Pilat napis, i postavil nad križem; a bylo napisano: Jesus Nazaretsky, Kralj Židovsky.
-20 I toj napis čitalo mnogo Židov; ibo blizko grada bylo to město, kde byl ukrižovany Jesus; a bylo napisano po židovsku, po grečsku i po latinsku.
-21 Togda rěkli Pilatu vrhovni svečenniki židovski: Ne piši: Kralj židovsky, ale že On govoril: Jesm Kralj Židovsky.
-22 Odgovoril Pilat: Čto jesm napisal, to jesm napisal.
-23 A kogda vojaki Jesusa ukrižovali, vzeli Jego oděž i učinili iz njej četyri česti, každomu vojaku jednu čest, i vzeli suknju; a ta suknja ne byla šita, ale iz jednoj tkaniny.
-24 Togda rěkli jedni k drugym: Ne krojimo jej, ale o nju kydnemo kostky, čija ona povinna byti; tako se Pismo izpolnilo, ktoro govori: Podělili medžu soboju Moju oděž, a o suknju kydnuli kostky. To že učinili vojaki.
-25 A stojali pri križu Jesusa Jego mati i sestra Jego materi, Marija Kleofasova, i Marija Magdalena.
-26 Togda Jesus, videči Svoju mati i učenika tu stoječego, ktorogo ljubil, rěkl Svojej materi: Ženo, vot syn tvoj!
-27 Potom rěkl učeniku: Vot mati tvoja! A od togo času vzel ju učenik do sebe.
-28 Potom znal Jesus, da uže vse se izpolnilo, aby se izpolnilo Pismo, i rěkl: Žedaju.
-29 A Jemu postavjena byla posuda s octom; togda oni, napolnili gubku octom i dali ju na rozgu i podali ju Jego ustam.
-30 A kogda Jesus vkusil ocet, rěkl: Izpolnilo se; i naklonivši Svoju glavu, oddal duha.
-31 Togdy Židi, daby těla na križu v subotu ne ostali, prosili Pilata, daby jim kolěna lamali, i sjeli je, ibo byl denj prigotovjenja.
-32 Prišli togdy vojaki, a prvomu slomili kolěna i drugomu, ktory s Njim byl ukrižovany.
-33 Ale do Jesusa priševši uzrěli, da už umrl, i ne lamali Jemu kolěn.
-34 No jedin iz vojakov kopjem otvoril bok Jego, a už iztekla krov i voda.
-35 A toj, ktory to viděl, svědčil o tom i pravdivo jest svědočstvo jego; a on zna, da pravdu govori, dabyste i vy věrili.
-36 Ibo se to stalo, daby se izpolnilo Pismo: Kost Jego ne bude slomjena.
-37 I tož v drugom městu Pisma govori: Uzret, kogo bodnuli (~ probili).
-38 A potom prosil Pilata Josef iz Arimateje, (ktory byl učenikom Jesusa, ale tajnym iz bojaznji Židov),  aby sjel Tělo Jesusa. I pozvolil Pilat. Pošel togdy i sjel Tělo Jesusa.
-39 Prišel tož i Nikodem, (ktory prědtym prišel v noči do Jesusa), nesl směs mirry i aloe, okolo sto funtov.
-40 Vzeli togdy Tělo Jesusa i svezali Jego v platno s ovymi věčami vonjajučimi, kako jest obyčaj Židam umrlyh hovati.
-41 A byl na onom městu, kde byl ukrižovany, sad, a v sadu grob novy, v ktorom ješče nikto ne byl položeny.
-42 Togda tam iz povoda dnja prigotovjenja židovskogo, ibo grob byl blizko, položili Jesusa.
+1 Togda Pilat vzel Jesusa i dal Jego bičevati.
+2 I vojaki spletli koronu iz trna i položili na Jego glavu, i oděli (~oblekli[bg]) Jego v purpur.
+3 I prihodili k Njemu i govorili: Vitaj, kralju židovsky (~jevrejsky)! I bili Jego dlanjami po licu.
+4 Togda Pilat snova vyšel (~izšel) von i rěkl jim: Gledajte, izvodžu Jego k vam von, dabyste poznali, da (~že) ne nahodžu v Njem nijednoj viny.
+5 Togda Jesus vyšel (~izšel) von, nesuči koronu iz trna i purpurnu odědžu (~obleklo[bg]). I Pilat rěkl jim: Gledajte, člověk!
+6 Togda, kogda Jego uviděli najvysši kaplani i služebniki, kričali, govoreči: Ukrižuj (~razpni na križu), ukrižuj (~razpni na križu) Jego! Rěkl jim Pilat: Vozmite Jego vy i ukrižujte (~razpnite na križu), ibo (~zatože) ja ne nahodžu v Njem viny.
+7 Židi (~Jevreji) jemu odgovorili (~odpověděli): My imamo zakon (~prawo[pl]), i po zakonu (~prawie[pl]) On ima umrti, ibo (~zatože) činil Sebe Synom Božjim.
+8 Togda, kogda Pilat uslyšal to slovo, ješče veče se prěstrašil.
+9 I snova vstupil v palac (~dvor) i rěkl k Jesusu: Odkud Ty jesi? Ale Jesus ne dal jemu odgovora (~odpovědi).
+10 Togda Jemu rěkl Pilat: Mně ne govoriš? Ne znaješ, da (~že) imam vlast Tebe ukrižovati (~razpeti na križu) i imam vlast Tebe pustiti?
+11 Jesus odgovoril (~odpověděl): Ne iměl by nijednoj vlasti nad Mnoju, jestliby tobě ne bylo dano od gory (~svyše). Zato toj, ktory (~koj) Mene tobě prědal, ima večši grěh.
+12 I od togo Pilat iskal, kako by Jego pustil. Ale Židi (~Jevreji) kričali, govoreči: Jestli Jego pustiš, ne jesi prijatelj cěsara. Ibo (~zatože) vsaky, kto (~koj) se čini kraljem, protivi se cěsaru.
+13 A Pilat, kogda uslyšal te slova, izvedl Jesusa von i sědnul na sudno krěslo, na městu, ktoro (~koje) se nazyvaje Litostrotos, a po jevrejsky Gabbata.
+14 A byl denj prigotovjenja Pashy, okolo šestoj časiny. I rěkl Židam (~Jevrejam): Gledajte, vaš kralj!
+15 A oni kričali: Vozmi, vozmi, ukrižuj (~razpni na križu) Jego! Rěkl jim Pilat: Vašego kralja imam ukrižovati (~razpeti na križu)? Najvysši kaplani odgovorili (~odpověděli): Ne imamo kralja, jedino (~toliko) cěsara.
+16 Togda jim Jego prědal, daby byl ukrižovany (~razpety na križu). I vzeli Jesusa i izvedli.
+17 I nesuči Sebe križ, vyšel (~izšel) na město, ktoro (~koje) se nazyvaje Město čerepa (~czaszki[pl]), a po jevrejsky Golgota.
+18 Tam Jego ukrižovali (~razpeli na križu), i s Njim dvoh drugyh, jednogo s jednoj i drugogo s drugoj strany, a Jesusa posrěd.
+19 I Pilat napisal napis i postavil na križ. A bylo napisano: Jesus Nazaretsky, Kralj židovsky (~jevrejsky).
+20 Togda mnogi iz Židov (~Jevrejev) čitali toj napis, ibo (~zatože) město, kde Jesus byl ukrižovany (~razpety na križu), bylo blizko grada (~města[cs,sk]). I bylo napisano po jevrejsky, po grečsky i po latinsky.
+21 Togda najvysši kaplani Židov (~Jevrejev) govorili Pilatu: Ne piši: Kralj židovsky (~jevrejsky), ale da (~že) On rěkl: Jesm kralj židovsky (~jevrejsky).
+22 Pilat odgovoril (~odpověděl): Čto jesm napisal, napisal jesm.
+23 Togda vojaki, kogda Jego ukrižovali (~razpeli na križu), vzeli Jego odědžu (~obleklo[bg]) i učinili četyri česti, každomu (~vsakomu) vojaku čest, i košulju. A košulja byla bez šva, od vrha cěla tkana.
+24 Togda rěkli jedin k drugomu: Ne razdirajmo jej, ale metnimo žrěbij (~los[pl],žreb[bg]), čija bude. Daby se izpolnilo Pismo, ktoro (~koje) govori: Razdělili medžu soboju Moju odědžu (~obleklo[bg]), i za Moju odědžu (~obleklo[bg]) metali žrěbij (~los[pl],žreb[bg]). I vojaki to učinili.
+25 A pri križu Jesusa stojali Jego mati (~majka) i sestra Jego matere (~majky), Marija Kleofova, i Marija Magdalena.
+26 Togda Jesus, kogda uviděl mati (~majku) i učenika, ktorogo (~kojego) ljubil, stoječego pri njej, rěkl Svojej materi (~majkoj[bg]): Ženo, gledaj, tvoj syn.
+27 Potom (~poslě) rěkl učeniku: Gledaj, tvoja mati (~majka). I od toj časiny učenik vzel ju k sobě.
+28 Potom (~poslě) Jesus, znajuči, da (~že) vse uže (~veče) jest dokončeno, daby se izpolnilo Pismo, rěkl: Žedaju (~Hču piti).
+29 A tam stojala posuda polna octa. A oni napolnili gubku octom, vložili ju na hisop (~trstinu) i podali k Jego ustam.
+30 Togda, kogda Jesus prijel ocet, rěkl: Dokončeno jest. I naklonil glavu i oddal duha.
+31 Togda Židi (~Jevreji), ibo (~zatože) byl denj prigotovjenja, daby těla ne ostali na križu v subotu (ibo (~zatože) toj denj suboty byl veliky), prosili Pilata, daby jim slomili nogy i daby je sjeli (~vzeli).
+32 Togda prišli vojaki i slomili nogy prvomu i drugomu, ktory (~koj) byl ukrižovany (~razpety na križu) s Njim.
+33 Ale kogda prišli k Jesusu i uviděli, da (~že) jest uže (~veče) mrtvy, ne slomili Jemu nog,
+34 ale jedin iz vojakov kopjem otvoril Jego bok (~rebro), i momentalno vyšla (~izšla) krov i voda.
+35 I toj, ktory (~koj) to viděl, svědčil, i jego svědočstvo jest istinno. I on znaje, da (~že) govori pravdu (~istinu), dabyste i vy věrili.
+36 Ibo (~zatože) to se stalo, daby se izpolnilo Pismo: Ne slomite Jemu kosti.
+37 I snova drugo Pismo govori: Uvidet Togo, ktorogo (~kojego) probili.
+38 A potom (~poslě) Josef iz Arimateje, ibo (~zatože) byl učenik Jesusa, ale tajny iz straha prěd Židami (~Jevrejami), prosil Pilata, daby mogl sjeti (~vzeti) tělo Jesusa. I Pilat dozvolil. Togda prišel i vzel tělo Jesusa.
+39 Prišel i Nikodem, ktory (~koj) najprvo prišel k Jesusu v noči, i prinesl směs mirry i aloe, okolo sto funtov.
+40 Togda vzeli tělo Jesusa i obvili jego ljněnymi platnami s aromatami (~zapahnymi mastjami), kako jest obyčaj u Židov (~Jevrejev) pogrebati.
+41 A na městu, kde byl ukrižovany (~razpety na križu), byl sad, i v sadu novy grob, v ktory (~koj) ješče nikto ne byl položeny.
+42 Tam togda, iz povoda dnja prigotovjenja Židov (~Jevrejev), ibo (~zatože) grob byl blizko, položili Jesusa.
 
 ## Razděl 20
 
-1 A prvogo dnja po subotě Marija Magdalena prišla rano do groba, kogda ješče bylo temno, i uzrěla kamen vzety od groba.
-2 Běgala i prišla do Simona Petra i do ovogo drugogo učenika, kogo ljubil Jesus, i rěkla jim: Vzeli Gospoda iz groba, a ne znamo, kde Jego položili.
-3 Togda izšel Petr i drugy učenik i šli do groba.
-4 I běgli oba razom; ale drugi učenik byl skorějši od Petra i prvy prišel do groba.
-5 A klonil se, uzrěl ležeče platno; ale tudy ne všel.
-6 Prišel takože Simon Petr, iduči za njim, i všel do groba, i uzrěl platno ležeče,
-7 I šatku, ktora byla na glavě Jego, ne s platnami položena, ale osobna na jednom městu byla.
-8 Potom všel i drugi učenik, ktory prvy prišel do groba, i uzrěl i uvěril.
-9 Ibo ješče ne razuměli Pisma, da iměl vozkresnuti.
-10 I odšli učeniki do doma.
-11 Ale Marija stala pri grobu plačuča; a kogda plakala, sklonila se k grobu.
-12 I uzrěla dvoh Angelov v bělosti sědeči, jednogo u glavy, a drugogo u nog, tam kde bylo položeno Tělo Jesusa.
-13 Jej rěkli: Ženo! čemu plačeš? Rěkla jim: Ibo vzeli Gospoda mojego, a ne znam, kde Jego položili.
-14 A to rěkši, obratila se nazad i uzrěla Jesusa stoječego; a ne znala, da to Jesus byl.
-15 Rěkl jej Jesus: Ženo! čemu plačeš? Kogo iščeš? A ona myslila, da byl to sadovnik. Rěkla Jemu: Gospodine! jestli jesi Jego vzel, skaži mně, kde jesi Jego položil, a ja Jego vozmu.
-16 Rěkl jej Jesus: Marijo! Ona obratila se, rěkla Jemu: Rabini! čto znači: Učitelju!
-17 Rěkl jej Jesus: Ne dotyči Mene, ibo ješče Jesm ne vstupil do Svojego Otca; ale idi do Mojih bratov i skaži jim: Ja vstupaju do Svojego Otca i do vašego Otca, do Svojego Boga i do vašego Boga.
-18 Togda prišla Marija Magdalena, oglasila učenikam, da viděla Gospoda, i to, čto On jej pověděl.
-19 A kogda byl večer ovogo prvogo dnja po subotě, a dveri byli zamknute, ibo učeniki bojali se židov, prišel Jesus i stanul posrěd njih i rěkl jim: Pokoj vam!
-20 I pověděvši to, pokazal jim Svoje ruky i Svoj bok. I radovali se učeniki, viděvši Gospoda.
-21 Rěkl jim snova Jesus: Pokoj vam! Kako Mene Otec poslal, takože Ja vas posylaju.
-22 I pověděvši to, dal dyh na njih i rěkl jim: Prijmite Duha Svetogo.
-23 Ktoryh grěhy odpustite, sut jim odpuščene, a ktoryh zatrimate, sut zatrimane.
-24 A Tomas, jedin iz dvanadseti, kogo zovut Didymos, ne byl s njimi, kogda prišel Jesus.
-25 I rěkli jemu drugi učeniki: Viděli jesmo Gospoda. Ale on jim rěkl: Jestli ne uzrju v Jego rukah znakov gvozdev, i ne vložu prsta svojego v znaky gvozdev, i ne vložu ruky svoje v Jego bok, ne uvěrju.
-26 A po osmi dnjah byli snova Jego učeniki v domu, i Tomas s njimi. I prišel Jesus, kogda dveri byli zamknute, i stanul posrěd njih, i rěkl: Pokoj vam!
-27 Potom rěkl Tomasu: Daj prst svoj i ogledaj Moji ruky, i daj ruku svoju i vloži ju v Moj bok, i ne budi nevěrnym, ale věrnym.
-28 Togda odgovoril Tomas i rěkl Jemu: Gospodi Moj i Bože Moj!
-29 Rěkl jemu Jesus: Jesi Mene viděl, Tomase, jesi uvěril; blagoslovjeni ti, ktori ne viděli i uvěrili.
-30 Mnogo i inyh čudes tvoril Jesus prěd očami Svojih učenikov, ktore ne sut napisane v tyh knigah.
-31 Ale to jest napisano, aby vy věrili, da Jesus jest Hristos, Syn Božji, i byste věreči život iměli v imenu Jego.
+1 A v prvy denj po subotě Marija Magdalena prišla rano k grobu, kogda ješče byl mrak, i uviděla kamenj odvaljeny (~odsunuty) od groba.
+2 Togda priběgla i prišla k Simonu Petru i k drugomu učeniku, ktorogo (~kojego) Jesus ljubil, i rěkla jim: Vzeli Gospoda iz groba, i ne znajemo, kde Jego položili.
+3 Togda Petr i toj drugy učenik vyšli (~izšli) i šli k grobu.
+4 I oba běgli zajedno, ale toj drugy učenik běgl bystrěje od Petra i prišel prvy k grobu.
+5 I kogda se naklonil, uviděl ležeče platna, ale ne vstupil.
+6 Togda prišel Simon Petr, iduči za njim, i vstupil v grob, i uviděl ležeče platna
+7 i ručnik (~platno), ktory (~koj) byl na Jego glavě, ne ležeči s platnami, ale oddělno složeny na jednom městu.
+8 Togda vstupil i toj učenik, ktory (~koj) prvy prišel k grobu, i uviděl i uvěril.
+9 Ibo (~zatože) ješče ne razuměli Pisma, da (~že) trěba Jemu vstati iz mrtvyh.
+10 Togda učeniki snova odšli k sobě.
+11 A Marija stojala vně pri grobu i plakala. I kogda plakala, naklonila se i pogledala v grob,
+12 i uviděla dvoh angelov v bělom, sědečih, jednogo pri glavě i jednogo pri nogah, tam, kde bylo položeno tělo Jesusa.
+13 Oni jej rěkli: Ženo, čemu plačeš? Rěkla jim: Ibo (~zatože) vzeli mojego Gospoda, i ne znaju, kde Jego položili.
+14 Kogda to rěkla, obratila se nazad i uviděla Jesusa stoječego, i ne znala, da (~že) to jest Jesus.
+15 Rěkl jej Jesus: Ženo, čemu plačeš? Kogo (~kojego) iščeš (~probuješ najdti)? Ona, mysleči, da (~že) jest sadovnik (~vrtlar[srbcr], ogrodnik[pl]), rěkla Jemu: Gospodine, jestli Ty jesi Jego odnesl, govori mi, kde jesi Jego položil, i ja Jego vozmu.
+16 Rěkl jej Jesus: Marijo! Ona obratila se i rěkla Jemu: Rabboni (to jest: Učitelju)!
+17 Rěkl jej Jesus: Ne dotkni se Mene, ibo (~zatože) ješče ne vstupil jesm k Mojemu Otcu. Ale idi k Mojim bratam i govori jim: Vstupaju k Mojemu Otcu i k vašemu Otcu, k Mojemu Bogu i k vašemu Bogu.
+18 Prišla Marija Magdalena i pověděla (~govorila) učenikam: Viděla jesm Gospoda, i to mi rěkl.
+19 Kogda byl večer v toj denj, prvy po subotě, i dveri (~vrata) byli zakryte tam, kde byli učeniki sobrani iz straha prěd Židami (~Jevrejami), prišel Jesus i stal posrěd njih i rěkl jim: Mir vam.
+20 I kogda to rěkl, pokazal jim ruky i bok (~rebro). Togda se učeniki obradovali, kogda uviděli Gospoda.
+21 Togda jim snova rěkl: Mir vam. Kako Mene poslal Otec, i Ja posylaju vas.
+22 Kogda to rěkl, dohnul na njih i rěkl jim: Prijmite Duha Svetogo.
+23 Komu odpustite grěhy, sut jim odpuščene; komu jih zadržite, sut zadržane.
+24 A Tomas, jedin iz Dvanadseti, ktory (~koj) se nazyvaje Didymos (~Bliznec), ne byl s njimi, kogda prišel Jesus.
+25 Togda drugi učeniki jemu rěkli: Viděli jesmo Gospoda. A on jim rěkl: Jestli ne uvidžu na Jego rukah rany od gvozdev (~hřebíků[cs]) i ne vložu mojego prsta v město gvozdev (~hřebíků[cs]) i ne vložu mojej ruky v Jego bok (~rebro), ne uvěrju.
+26 I po osmi dnjah byli Jego učeniki snova vnutri, i Tomas s njimi. Prišel Jesus, kogda dveri (~vrata) byli zakryte, i stal posrěd njih i rěkl: Mir vam.
+27 Potom (~poslě) rěkl Tomasu: Vloži tvoj prst tut i pogledaj Moje ruky, i podaj tvoju ruku i vloži ju v Moj bok (~rebro), i ne budi nevěrny, ale věrny.
+28 Tomas odgovoril (~odpověděl) i rěkl Jemu: Moj Gospod i moj Bog!
+29 Rěkl jemu Jesus: Zatože (~ibo) jesi Mene viděl, Tomase, uvěril jesi. Blaženi ti, ktori (~koji) ne viděli i uvěrili.
+30 Mnoge i druge znamenja tvoril Jesus prěd Svojimi učenikami, ktore (~koje) ne sut napisane v toj knigě.
+31 Ale te sut napisane, dabyste věrili, da (~že) Jesus jest Hristos, Syn Božji, i dabyste, věreči, iměli život (~žitje) v Jego imenu.
 
 ## Razděl 21
 
-1 Potom se ukazal Jesus Svojim učenikam pri morju Tiberijadskom, i ukazal se tako.
-2 Byli razom Simon Petr i Tomas, kogo zovut Didymos, i Natanael, ktory byl iz Kany Galilejskoj, i syni Zebedeja, i drugi dva iz jego učenikov.
-3 Rěkl jim Simon Petr: Idu loviti ryby. Govorili jemu: Idemo i my s toboju. I izšli, i skoro vstupili v lod, a v ovoj noči ničego ne izlovili.
-4 A kogdy uže bylo rano, stanul Jesus na brěgu; nikto ne znal iz učenikov, da to jest Jesus.
-5 Rěkl jim togdy Jesus: Děti! Či imate ryby? Odgovorili Jemu: Ne imamo.
-6 A on jim rěkl: Zapustite sět po pravoj straně lodi, i najdete. I zapustili, a uže dalje ne mogli jej tegnuti iz povoda množinstva ryb.
-7 I rěkl učenik, kogo ljubil Jesus, Petru: To jest Gospod. Simon Petr, uslyšavši, da to jest Gospod, oděl se odědžeju, (ibo byl nagy) i kydnul se v morje.
-8 A drugi učeniki priplyvli v lodi; (ibo nedaleko bylo od brěga, Toliko okolo dvěstě laktev) tegnuči sět s rybami.
-9 A kogdy vstupili na brěg, uzrěli vugolj položeny, i rybu na njih ležeču i hlěb.
-10 Rěkl jim Jesus: Prinesite ješče ryb, ktore jeste v tutom momentu izlovili.
-11 Vstupil Simon Petr i iztegnul sět na zemju, polnu velikyh ryb, ktoryh bylo sto petdeset tri; a hot jih tak mnogo bylo, ne uniščila se sět.
-12 Rěkl jim Jesus: Pojdite, obědajte. I nijedin iz učenikov ne směl Jego pytati: Ty kto Jesi? Znajuči, da to jest Gospodin.
-13 Togdy prišel Jesus i vzel hlěb, i dal jim, takože i rybu.
-14 A uže tretji raz ukazal se Jesus Svojim učenikam po vozkrešenju.
-15 A kogdy oběd jedali, rěkl Jesus Simonu Petru: Simone syne Joana, či miluješ Mene boljše než oni? Rěkl Jemu: Jest tako, Gospodine! Ty znaješ, da Tebe ljubju. Rěkl jemu: Pasi baranki Moje.
-16 Rěkl jemu povtorno: Simone, syne Joana! Či miluješ Mene? Rěkl Jemu: Da, Gospodine! Ty znaješ, da ja Tebe ljubju. Rěkl jemu: Pasi ovce moje.
-17 Rěkl jemu po tretji raz: Simone, syne Joana! Či ljubiš mene? I smutil se Petr, da jemu po tretji raz rěkl: Či ljubiš Mene? I odgovoril Jemu: Gospodine! Ty vse znaješ, Ty znaješ, da ja Tebe ljubju. Rěkl jemu Jesus: Pasi ovce moje.
-18 Istinno, istinno govorju tobě: Kogdy jesi byl mlady, sam jesi oděval se i hodil, kudy jesi htěl; no kogdy budeš stary, iztegneš ruky tvoje, a iny tebe oděvati bude i provodi, kudy bys ne htěl.
-19 A to pověděl, aby znal, kakoju smrtju iměl by proslaviti Boga. A to govorivši, rěkl jemu: Idi za Mnoju.
-20 A Petr obratil se, uzrěl ovogo učenika, za soboju idučego i kogo ljubil Jesus, ktory se položil pri večerji na grudi Jego, i rěkl: Gospodine! Kto jest on, kto Tebe izda?
-21 Togdy jego uzrěvši Petr rěkl Jesusu: Gospodine! A on čto?
-22 Rěkl jemu Jesus: Jestli Ja hču, aby on ostal, poka prijdu nazad, čto tobě do togo? Ty idi za mnoju.
-23 I izšla ta pověst medžu bratami, da učenik umrti ne iměl. No ne rěkl Jesus, da ne iměl umrti; ale: Jestli Ja hču, aby on ostal, poka prijdu nazad, čto tobě do togo?
-24 On jest učenikom, ktory svědči o tom, i to napisal; a znamo, da pravdivo jest svědočstvo jego.
-25 Jest tož ješče i inyh mnogo věčij, ktore činil Jesus; ktore kak by byli vse napisane, myslju, i sam svět ne mogl by pojmati knig, ktore by se imělo napisati. Amen
+1 Potom (~poslě) se Jesus snova objavil Svojim učenikam pri Tiberijadskom morju. A objavil se tako.
+2 Byli zajedno Simon Petr i Tomas, ktory (~koj) se nazyvaje Didymos (~Bliznec), i Natanael, ktory (~koj) byl iz Kany Galilejskoj, i syni Zebedeja, i dva drugi iz Jego učenikov.
+3 Rěkl jim Simon Petr: Idu loviti ryby. Rěkli jemu: Pojdemo i my s toboju. I vyšli (~izšli) i vstupili v lodku (~čoln, malu lod), i v tu noč ničego ne izlovili.
+4 A kogda nastalo rano, stal Jesus na brěgu, ale učeniki ne poznali, da (~že) to jest Jesus.
+5 Togda jim rěkl Jesus: Děti, či (~li) imate něčto k jedenju? Odgovorili (~odpověděli) Jemu: Ne.
+6 Rěkl jim: Kydnite (~metnite[bg],bacite[srbcr], zarzućcie[pl]) sět (~mrěžu) na pravu stranu lodky (~čolna, maloj lodi), i najdete. Togda kydnuli (~metnuli[bg],bacili[srbcr], zarzucili[pl]), i uže (~veče) ne mogli jej tegnuti iz povoda množstva ryb.
+7 Togda toj učenik, ktorogo (~kojego) Jesus ljubil, rěkl Petru: To jest Gospod. Simon Petr, kogda uslyšal, da (~že) to jest Gospod, obvezal se odědžeju (~obleklom[bg]) (ibo (~zatože) byl goly) i kydnul se (~metnul se[bg],bacil se[srbcr], rzucił się[pl]) v morje.
+8 A drugi učeniki prišli v lodkě (~čolnu, maloj lodi) (ibo (~zatože) ne byli daleko od zemje, jedino (~toliko) okolo dvěstě laktev), tegnuči sět (~mrěžu) s rybami.
+9 Togda, kogda vyšli (~izšli) na zemju, uviděli žar (~gorečy vugolj) i na njem položenu rybu i hlěb.
+10 Rěkl jim Jesus: Prinesite od ryb, ktore (~koje) jeste tutčas (~nyně) izlovili.
+11 Simon Petr vstupil v lodku (~čoln, malu lod) i iztegnul sět (~mrěžu) na zemju, polnu velikyh ryb, sto petdeset tri. I pri takom množstvu ryb sět (~mrěža) se ne razdrla.
+12 Rěkl jim Jesus: Pojdite, obědajte. I nikto iz učenikov ne směl Jego pytati (~sprositi[ru]): Kto (~koj) Ty jesi? Ibo (~zatože) znali, da (~že) to jest Gospod.
+13 I prišel Jesus i vzel hlěb i dal jim, i takože rybu.
+14 To uže (~veče) tretji raz se Jesus objavil Svojim učenikam, kogda vstal iz mrtvyh.
+15 Togda, kogda obědali, rěkl Jesus Simonu Petru: Simone, syne Joana, ljubiš li Mene veče než (~nego[jug],otkolkoto[bg]) ti? Rěkl Jemu: Da, Gospodine, Ty znaješ, da (~že) Tebe ljubju. Rěkl jemu: Pasi Moje baranky (~jagnjeta).
+16 Rěkl jemu snova: Simone, syne Joana, ljubiš li Mene? Rěkl Jemu: Da, Gospodine, Ty znaješ, da (~že) Tebe ljubju. Rěkl jemu: Pasi Moje baranky (~jagnjeta).
+17 Rěkl jemu tretji raz: Simone, syne Joana, ljubiš li Mene? Petr stal smutny, da (~že) jemu tretji raz rěkl: Ljubiš li Mene? I rěkl Jemu: Gospodine, Ty vse znaješ; Ty znaješ, da (~že) Tebe ljubju. Rěkl jemu: Pasi Moje ovce.
+18 Istinno, istinno govorju tobě: Kogda jesi byl mladši, sam jesi se obvezyval i hodil, kamo (~kudy) jesi htěl (~iskal[bg]). Ale kogda budeš stary, iztegneš (~vytegneš) svoje ruky, i drugy tebe obveže i odvede, kamo ty ne hčeš (~iskaš[bg]).
+19 A to rěkl, označajuči, kakoju smrtju iměl proslaviti Boga. I kogda to rěkl, rěkl jemu: Pojdi za Mnoju.
+20 Petr se obratil i uviděl, da (~že) za njim ide toj učenik, ktorogo (~kojego) Jesus ljubil, ktory (~koj) se i pri večerji naklonil na Jego prsi (~grud) i rěkl: Gospodine, kto (~koj) jest toj, ktory (~koj) Tebe prěda?
+21 Togda Petr, kogda jego uviděl, rěkl Jesusu: Gospodine, a čto s njim?
+22 Rěkl jemu Jesus: Jestli hču (~iskam[bg]), daby on ostal, poka (~dok[jug],dokato[bg]) ne prijdu, čto tobě do togo? Ty pojdi za Mnoju.
+23 Togda izšlo to slovo medžu bratami, da (~že) toj učenik ne umre. A Jesus jemu ne rěkl: Ne umre, ale: Jestli hču (~iskam[bg]), daby on ostal, poka (~dok[jug],dokato[bg]) ne prijdu, čto tobě do togo?
+24 To jest toj učenik, ktory (~koj) svědči o tom i to napisal, i znajemo, da (~že) jego svědočstvo jest istinno.
+25 Jest ješče i mnogo drugyh věčij (~stvar), ktore (~koje) tvoril Jesus. Jestliby byli napisane jedno po jednom, myslju, da (~že) ni sam svět ne mogl by vměstiti knig, ktore (~koje) by trěba bylo napisati.
