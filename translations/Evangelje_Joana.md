@@ -234,7 +234,7 @@
 2 I šla za Njim velika tolpa (~množstvo ljudij), ibo (~zatože) viděli znamenja, ktore (~koje) tvoril nad boljnymi (~hvorymi).
 3 Togda Jesus všel na goru (~planinu[bg]) i tam sěděl so Svojimi učenikami.
 4 A blizko byla Pasha, denj sveta Židov (~Jevrejev).
-5 Kogda Jesus voznesl oči i uviděl, da (~že) k Njemu ide velmi (~mnogo) velika tolpa (~množstvo ljudij), rěkl Filipu: Odkud kupimo hlěby, daby ti jeli?
+5 Kogda Jesus voznesl oči i uviděl, da (~že) k Njemu ide velmi (~mnogo) velika tolpa (~množstvo ljudij), rěkl Filipu: Odkud kupimo hlěby, daby ti jedli?
 6 A to govoril, pokušajuči jego, ibo (~zatože) sam znal, čto iměl tvoriti.
 7 Filip Jemu odgovoril (~odpověděl): Hlěbov za dvěstě denarijev (~srěbrnyh monet) jim ne dostane, daby každy (~vsaky) vzel hot malo.
 8 Rěkl Jemu jedin iz Jego učenikov, Andrej, brat Simona Petra:
@@ -242,7 +242,7 @@
 10 Togda Jesus rěkl: Prikažite ljudam sěsti. A na tom městu bylo mnogo travy. Togda sědnuli muži, v čislu okolo pet tysečij.
 11 Togda Jesus vzel hlěby, blagodaril i razdal sědečim, i takože od ryb, koliko htěli (~iskali[bg]).
 12 A kogda se nasytili, rěkl Svojim učenikam: Sberite ostatky, ktore (~koje) ostali, daby ničto ne bylo izgubjeno.
-13 Togda sobrali i napolnili dvanadset košev ostatkov od pet ječmennyh hlěbov, ktore (~koje) ostali od tyh, ktori (~koji) jeli.
+13 Togda sobrali i napolnili dvanadset košev ostatkov od pet ječmennyh hlěbov, ktore (~koje) ostali od tyh, ktori (~koji) jedli.
 14 Togda ti ljudi, kogda uviděli znamenje, ktoro (~koje) učinil Jesus, govorili: To jest istinno prorok, ktory (~koj) ima prijdti na svět.
 15 Togda Jesus, kogda poznal, da (~že) hčut (~iskat[bg]) prijdti i shvatiti Jego, daby Jego učinili kraljem, snova utekl na goru (~planinu[bg]) sam jedin.
 16 A kogda nastal večer, Jego učeniki sošli k morju.
@@ -252,15 +252,15 @@
 20 A On jim rěkl: To Ja JESM. Ne bojite se.
 21 Togda htěli (~iskali[bg]) Jego vzeti v lodku (~čoln, malu lod), i momentalno lodka (~čoln, mala lod) byla pri zemji, kamo (~kudy) plyvli.
 22 Na drugy denj tolpa (~množstvo ljudij), ktora (~koja) stojala na drugoj straně morja, viděla, da (~že) tam ne bylo drugoj lodky (~čolna, maloj lodi), jedino (~toliko) jedna, i da (~že) Jesus ne vstupil so Svojimi učenikami v lodku (~čoln, malu lod), ale da (~že) Jego učeniki odplyvli sami.
-23 A druge lodky (~čolny, male lodi) prišli iz Tiberijady blizko města, kde jeli hlěb, kogda Gospod blagodaril.
+23 A druge lodky (~čolny, male lodi) prišli iz Tiberijady blizko města, kde jedli hlěb, kogda Gospod blagodaril.
 24 Togda, kogda tolpa (~množstvo ljudij) uviděla, da (~že) tam ne bylo Jesusa ni Jego učenikov, vstupili v lodky (~čolny, male lodi) i prišli do Kafarnauma, daby našli Jesusa.
 25 I kogda Jego našli na drugoj straně morja, rěkli Jemu: Rabbi (~Učitelju), kogda jesi tut prišel?
-26 Jesus jim odgovoril (~odpověděl) i rěkl: Istinno, istinno govorju vam: Iščete (~probujete najdti) Mene ne zatože (~ibo) jeste viděli znamenja, ale zatože (~ibo) jeste jeli od hlěbov i nasytili se.
+26 Jesus jim odgovoril (~odpověděl) i rěkl: Istinno, istinno govorju vam: Iščete (~probujete najdti) Mene ne zatože (~ibo) jeste viděli znamenja, ale zatože (~ibo) jeste jedli od hlěbov i nasytili se.
 27 Starajte se ne o jedlo, ktoro (~koje) propadaje, ale o jedlo, ktoro (~koje) ostavaje v život (~žitje) věčny, ktoro (~koje) vam da Syn Člověčsky. Ibo (~zatože) Jego potvrdil svojeju pečatju Bog Otec.
 28 Togda rěkli k Njemu: Čto imamo činiti, dabyhmo dělali děla Božje?
 29 Jesus odgovoril (~odpověděl) i rěkl jim: To jest dělo Božje, dabyste věrili v Togo, ktorogo (~kojego) On poslal.
 30 Togda Jemu rěkli: Kako že znamenje Ty tvoriš, dabyhmo uviděli i věrili Tobě? Čto dělaješ?
-31 Naši otci jeli mannu na pustynji, kako jest napisano: Hlěb s neba dal jim jesti.
+31 Naši otci jedli mannu na pustynji, kako jest napisano: Hlěb s neba dal jim jesti.
 32 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Ne Mojzes vam dal hlěb s neba, ale Moj Otec davaje vam istinny hlěb s neba.
 33 Ibo (~zatože) hlěb Božji jest Toj, ktory (~koj) shodi s neba i davaje život (~žitje) světu.
 34 Togda rěkli k Njemu: Gospodine, davaj nam vsegda (~vždy[zap]) toj hlěb.
@@ -278,7 +278,7 @@
 46 Ne da (~že) by někto viděl Otca, jedino (~toliko) Toj, ktory (~koj) jest od Boga, On viděl Otca.
 47 Istinno, istinno govorju vam: Kto (~koj) věri v Mene, ima život (~žitje) věčny.
 48 Ja jesm hlěb života (~žitja).
-49 Vaši otci jeli mannu na pustynji i umrli.
+49 Vaši otci jedli mannu na pustynji i umrli.
 50 To jest hlěb, ktory (~koj) shodi iz neba, daby kto (~koj) od njego je, ne umrl.
 51 Ja jesm živy hlěb, ktory (~koj) jesm sošel s neba. Jestli kto (~koj) bude jesti od togo hlěba, bude žiti na věky. A hlěb, ktory (~koj) Ja dam, jest Moje tělo za život (~žitje) světa.
 52 Togda se Židi (~Jevreji) sporili medžu soboju, govoreči: Kako nam On može dati Svoje tělo jesti?
@@ -287,7 +287,7 @@
 55 Ibo (~zatože) Moje tělo istinno jest jedlo, i Moja krov istinno jest pitje.
 56 Kto (~koj) je Moje tělo i pije Moju krov, ostavaje vo Mně, i Ja v njem.
 57 Kako Mene poslal živy Otec, i Ja živu črěz (~prěz) Otca, tako i kto (~koj) je Mene, i on bude žiti črěz (~prěz) Mene.
-58 To jest hlěb, ktory (~koj) sošel s neba. Ne kako vaši otci jeli mannu i umrli. Kto (~koj) je toj hlěb, bude žiti na věky.
+58 To jest hlěb, ktory (~koj) sošel s neba. Ne kako vaši otci jedli mannu i umrli. Kto (~koj) je toj hlěb, bude žiti na věky.
 59 To rěkl v synagogě, učeči v Kafarnaumu.
 60 Togda mnogi iz Jego učenikov, kogda to uslyšali, rěkli: Tvrdo jest to slovo, i kto (~koj) može jego slušati?
 61 A Jesus, znajuči v Sobě, da (~že) Jego učeniki o tom roptajut (~szemrzą[pl]), rěkl jim: Či (~li) se o to spotknete (~odpadete)?
