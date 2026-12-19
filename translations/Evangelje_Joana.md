@@ -33,7 +33,7 @@
 29 Na drugy denj uviděl Joan Jesusa, kako ide k njemu, i rěkl: Gledajte, Baranok Božji, gledajte, Toj, ktory (~koj) bere grěh světa.
 30 To jest Toj, o ktorom (~kojem) jesm rěkl: Za mnoju ide muž, ktory (~koj) stal se prěd mnoju, ibo (~zatože) byl prěd mnoju.
 31 I ja Jego ne znal, ale daby byl objavjeny Izraelu, zato jesm prišel krestiti vodoju.
-32 I Joan svědčil, govoreči: Jesm viděl Duha, ktory (~koj) shodil kako golubica s neba i ostal na Njem.
+32 I Joan svědčil, govoreči: Jesm viděl Duha, ktory (~koj) shodil kako golubica iz neba i ostal na Njem.
 33 I ja Jego ne znal, ale Toj, ktory (~koj) mene poslal krestiti vodoju, rěkl mi: Na kogo (~kojego) uvidiš Duha shodečego i ostavajučego na Njem, to jest Toj, ktory (~koj) kresti Duhom Svetym.
 34 I ja jesm viděl i svědčil, da (~že) On jest Syn Božji.
 35 Na drugy denj snova stojal tam Joan i dva iz jego učenikov.
@@ -110,11 +110,11 @@
 24 Ibo (~zatože) Joan ješče ne byl vrgnuty (~metany) v vezenje (~tjurmu[ru],zatvor[sr]).
 25 I stal se spor medžu učenikami Joana i Židami (~Jevrejami) o očiščenju.
 26 I prišli k Joanu i rěkli jemu: Rabbi (~Učitelju), Toj, ktory (~koj) byl s toboju za Jordanom, o ktorom (~kojem) ty jesi svědčil, gledaj, On kresti, i vsi idut k Njemu.
-27 Joan odgovoril (~odpověděl) i rěkl: Člověk ne može ničego prijeti, jestli jemu ne bude dano s neba.
+27 Joan odgovoril (~odpověděl) i rěkl: Člověk ne može ničego prijeti, jestli jemu ne bude dano iz neba.
 28 Vy sami jeste mi svědki, da (~že) jesm rěkl: Ja ne jesm Hristos, ale jesm poslany prěd Njim.
 29 Kto (~koj) ima nevěstu, jest mladoženih. A prijatelj mladoženiha, ktory (~koj) stoji i slyši jego, radostju se raduje iz povoda glasa mladoženiha. Tako ta moja radost jest izpolnjena.
 30 Jemu trěba rasti, a mně byti menšim.
-31 Kto (~koj) prihodi od gory (~planiny[bg]), jest nad vsimi. Kto (~koj) jest od zemje, od zemje jest i od zemje govori. Kto (~koj) prihodi s neba, jest nad vsimi.
+31 Kto (~koj) prihodi od gory (~planiny[bg]), jest nad vsimi. Kto (~koj) jest od zemje, od zemje jest i od zemje govori. Kto (~koj) prihodi iz neba, jest nad vsimi.
 32 I svědči o tom, čto viděl i slyšal, a Jego svědočstva nikto ne prijmaje.
 33 Kto (~koj) prijel Jego svědočstvo, potvrdil, da (~že) Bog jest istinny.
 34 Ibo (~zatože) Toj, ktorogo (~kojego) Bog poslal, govori Božje slova, ibo (~zatože) Bog ne davaje Duha po měrě.
@@ -260,9 +260,9 @@
 28 Togda rěkli k Njemu: Čto imamo činiti, dabyhmo dělali děla Božje?
 29 Jesus odgovoril (~odpověděl) i rěkl jim: To jest dělo Božje, dabyste věrili v Togo, ktorogo (~kojego) On poslal.
 30 Togda Jemu rěkli: Kako že znamenje Ty tvoriš, dabyhmo uviděli i věrili Tobě? Čto dělaješ?
-31 Naši otci jedli mannu na pustynji, kako jest napisano: Hlěb s neba dal jim jesti.
-32 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Ne Mojzes vam dal hlěb s neba, ale Moj Otec davaje vam istinny hlěb s neba.
-33 Ibo (~zatože) hlěb Božji jest Toj, ktory (~koj) shodi s neba i davaje život (~žitje) světu.
+31 Naši otci jedli mannu na pustynji, kako jest napisano: Hlěb iz neba dal jim jesti.
+32 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Ne Mojzes vam dal hlěb iz neba, ale Moj Otec davaje vam istinny hlěb iz neba.
+33 Ibo (~zatože) hlěb Božji jest Toj, ktory (~koj) shodi iz neba i davaje život (~žitje) světu.
 34 Togda rěkli k Njemu: Gospodine, davaj nam vsegda (~vždy[zap]) toj hlěb.
 35 A Jesus jim rěkl: Ja jesm hlěb života (~žitja). Kto (~koj) prihodi ko Mně, ne bude gladny, i kto (~koj) věri v Mene, nikogda ne bude žedati (~hotěti piti).
 36 Ale jesm vam rěkl, da (~že) jeste Mene i viděli, a ne věrite.
@@ -270,8 +270,8 @@
 38 ibo (~zatože) jesm sošel iz neba ne daby tvoril Moju volju, ale volju Togo, ktory (~koj) Mene poslal.
 39 A to jest volja Otca, ktory (~koj) Mene poslal, dabyh iz vsego, čto Mi dal, ničego ne izgubil, ale dabyh to vozkresil v poslědnji denj.
 40 A to jest volja Mojego Otca, ktory (~koj) Mene poslal, daby vsaky, kto (~koj) vidi Syna i věri v Njego, iměl život (~žitje) věčny, i Ja jego vozkrešu v poslědnji denj.
-41 Togda Židi (~Jevreji) roptali (~szemrali[pl]) o Njem, zatože (~ibo) rěkl: Ja jesm živy hlěb, ktory (~koj) jesm sošel s neba.
-42 I govorili: Či (~li) to ne jest Jesus, syn Josefa, ktorogo (~kojego) otca i mati (~majku) my znajemo? Kako že tutčas (~nyně) govori: Jesm sošel s neba?
+41 Togda Židi (~Jevreji) roptali (~szemrali[pl]) o Njem, zatože (~ibo) rěkl: Ja jesm živy hlěb, ktory (~koj) jesm sošel iz neba.
+42 I govorili: Či (~li) to ne jest Jesus, syn Josefa, ktorogo (~kojego) otca i mati (~majku) my znajemo? Kako že tutčas (~nyně) govori: Jesm sošel iz neba?
 43 Togda Jesus odgovoril (~odpověděl) i rěkl jim: Ne roptajte (~ne szemrajcie[pl]) medžu soboju.
 44 Nikto ne može prijdti ko Mně, jestli jego ne pritegne (~privuče[jug]) Otec, ktory (~koj) Mene poslal. I Ja jego vozkrešu v poslědnji denj.
 45 Jest napisano u prorokov: I budut vsi naučeni od Boga. Vsaky, kto (~koj) slyšal od Otca i naučil se, prihodi ko Mně.
@@ -280,14 +280,14 @@
 48 Ja jesm hlěb života (~žitja).
 49 Vaši otci jedli mannu na pustynji i umrli.
 50 To jest hlěb, ktory (~koj) shodi iz neba, daby kto (~koj) od njego je, ne umrl.
-51 Ja jesm živy hlěb, ktory (~koj) jesm sošel s neba. Jestli kto (~koj) bude jesti od togo hlěba, bude žiti na věky. A hlěb, ktory (~koj) Ja dam, jest Moje tělo za život (~žitje) světa.
+51 Ja jesm živy hlěb, ktory (~koj) jesm sošel iz neba. Jestli kto (~koj) bude jesti od togo hlěba, bude žiti na věky. A hlěb, ktory (~koj) Ja dam, jest Moje tělo za život (~žitje) světa.
 52 Togda se Židi (~Jevreji) sporili medžu soboju, govoreči: Kako nam On može dati Svoje tělo jesti?
 53 Togda rěkl jim Jesus: Istinno, istinno govorju vam: Jestli ne budete jesti těla Syna Člověčskogo i piti Jego krvi, ne budete iměti života (~žitja) v sobě.
 54 Kto (~koj) je Moje tělo i pije Moju krov, ima život (~žitje) věčny, i Ja jego vozkrešu v poslědnji denj.
 55 Ibo (~zatože) Moje tělo istinno jest jedlo, i Moja krov istinno jest pitje.
 56 Kto (~koj) je Moje tělo i pije Moju krov, ostavaje vo Mně, i Ja v njem.
 57 Kako Mene poslal živy Otec, i Ja živu črěz (~prěz) Otca, tako i kto (~koj) je Mene, i on bude žiti črěz (~prěz) Mene.
-58 To jest hlěb, ktory (~koj) sošel s neba. Ne kako vaši otci jedli mannu i umrli. Kto (~koj) je toj hlěb, bude žiti na věky.
+58 To jest hlěb, ktory (~koj) sošel iz neba. Ne kako vaši otci jedli mannu i umrli. Kto (~koj) je toj hlěb, bude žiti na věky.
 59 To rěkl v synagogě, učeči v Kafarnaumu.
 60 Togda mnogi iz Jego učenikov, kogda to uslyšali, rěkli: Tvrdo jest to slovo, i kto (~koj) može jego slušati?
 61 A Jesus, znajuči v Sobě, da (~že) Jego učeniki o tom roptajut (~szemrzą[pl]), rěkl jim: Či (~li) se o to spotknete (~odpadete)?
@@ -598,7 +598,7 @@
 25 Kto (~koj) ljubi svoj život (~svoju dušu), izgubi jego, a kto (~koj) nenavidi (~mrzi[jug]) svoj život (~svoju dušu) na tom světu, ohrani jego v život (~žitje) věčny.
 26 Jestli Mi kto (~koj) služi, nehaj ide za Mnoju, i kde Ja jesm, tam bude i Moj sluga. Jestli Mi kto (~koj) bude služiti, Moj Otec da jemu čest.
 27 Tutčas (~nyně) Moja duša jest smučena. I čto imam rěkti? Otče, spasi Mene od toj časiny. Ale zato jesm prišel v tu časinu.
-28 Otče, proslavi Tvoje ime. Togda prišel glas s neba: I proslavil jesm i snova proslavju.
+28 Otče, proslavi Tvoje ime. Togda prišel glas iz neba: I proslavil jesm i snova proslavju.
 29 Togda tolpa (~množstvo ljudij), ktora (~koja) stojala i slyšala, govorila, da (~že) to byl grom. Drugi govorili: Angel Jemu govoril.
 30 Jesus odgovoril (~odpověděl) i rěkl: Toj glas ne prišel iz povoda Mene, ale iz povoda vas.
 31 Tutčas (~nyně) jest sud togo světa; tutčas (~nyně) knez togo světa bude izkydnuty (~izmetnat[bg],izbačen[srbcr], wyrzucony[pl]) von.
