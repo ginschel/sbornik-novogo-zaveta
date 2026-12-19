@@ -12,7 +12,7 @@
 8 On ne byl světlo, ale prišel, daby svědčil o světlu.
 9 Bylo istinno světlo, ktoro (~koje) osvětljaje vsakogo člověka, prihodečego na toj svět.
 10 Na světu byl, i svět črěz (~prěz) Njego stal se, a svět Jego ne poznal.
-11 Prišel v Svoje, a Svoji Jego ne prijeli.
+11 Prišel v Svoje iměnje (~vlasnost), a Svoji Jego ne prijeli.
 12 A vsim, ktori (~koji) Jego prijeli, dal vlast stati se synami Božjimi, tym, ktori (~koji) věret v Jego ime,
 13 ktori (~koji) ne iz krvi, ni iz volje tělesnoj, ni iz volje muža, ale iz Boga sut rodženi.
 14 I Slovo stalo se tělom i prěbyvalo medžu nami. I jesmo viděli Jego slavu, slavu kako Jedinorodnogo (~jedinogo rodženogo) od Otca, polnogo milosti (~łaski[pl]) i pravdy (~istiny).
