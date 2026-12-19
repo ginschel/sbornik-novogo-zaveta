@@ -181,7 +181,7 @@
 ## Razděl 5
 
 1 Potom (~poslě) byl denj sveta Židov (~Jevrejev), i Jesus vstupil do Jerusalema.
-2 A v Jerusalemu jest jezero ovc, ktoro (~koje) se po jevrejsky nazyvaje Betsaida i ima pet hal.
+2 A v Jerusalemu jest jezero ovc, ktoro (~koje) se po jevrejsky nazyvaje Betsaida i ima pet halej.
 3 V njih ležalo veliko množstvo boljnyh (~hvoryh), slěpyh, hromyh, izsušenyh, ktori (~koji) čekali na dviženje (~ruch[pl,uk],pohyb[cz,sk]) vody.
 4 Ibo (~zatože) angel Gospodnji v svoje vrěme shodil v jezero i voda se dvigala. I kto (~koj) prvy vstupil v jezero poslě dviženja vody, ozdravjal od vsakoj bolěznji (~hvoroby), ktoru (~koju) iměl.
 5 A byl tam jedin člověk, ktory (~koj) byl boljny (~hvory) trideset i osm lět (~godov).
@@ -488,7 +488,7 @@
 20 A mnogi iz njih govorili: Ima demona (~črta) i odšel od smyslov. Čemu Jego slušajete?
 21 Drugi govorili: Te slova ne sut od togo, kto (~koj) ima demona (~črta). Či (~li) može demon (~črt) otvoriti oči slěpym?
 22 I bylo v Jerusalemu Sveto Posvečenja svetilišča, i byla zima.
-23 I Jesus hodil v svetilišču, v galeriji Salomona.
+23 I Jesus hodil v svetilišču, v halji Salomona.
 24 Togda Jego okružili Židi (~Jevreji) i govorili Jemu: Dokolě budeš držati našu dušu v čekanju? Jestli Ty jesi Hristos, govori nam javno.
 25 Jesus jim odgovoril (~odpověděl): Govorju vam, a ne věrite. Děla, ktore (~koje) Ja tvorju v imenu Mojego Otca, ti svědčet o Mně.
 26 Ale vy ne věrite, ibo (~zatože) ne jeste iz Mojih ovec.
