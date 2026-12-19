@@ -478,7 +478,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 20 A rano, iduči mimo (~pokraj[bg]), viděli, da (~že) drěvo figovo izsohnulo od korenjev.
 21 I Petr pripomněl sobě, rěkl Jemu: Rabbi, gledaj, drěvo figovo, ktoro (~koje) jesi proklel, izsohnulo.
 22 A Jesus odgovoril (~odpověděl) jim: Imajte věru Božju (~věru v Boga).
-23 Istinno govorju vam: Kto (~koj) rěče toj gorě (~planině[bg]): «Voznesi se i kydni se v morje», i ne bude sumněvati se v svojem srdcu, ale bude věriti, da (~že) se stane to, čto govori, tomu se to stane.
+23 Istinno govorju vam: Kto (~koj) rěče toj gorě (~planině[bg]): Voznesi se i kydni se v morje; i ne bude sumněvati se v svojem srdcu, ale bude věriti, da (~že) se stane to, čto govori, tomu se to stane.
 24 Zato vam govorju: Vse, o čem v molitvě prosite, věrite, da (~že) prijmete, i stane se vam.
 25 I kogdy stanete moliti se, odpuščajte, jestli imate něčto protiv kogo-nebud, daby i vaš Otec, ktory (~koj) jest na nebesah, odpuščal vam vaše grěhy.
 26 Ale jestli vy ne odpuščajete, ni vaš Otec, ktory (~koj) jest na nebesah, ne odpusti vam vaše grěhy.
