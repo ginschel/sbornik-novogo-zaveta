@@ -272,7 +272,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 1 I sobrali se pri Njem fariseji i něktori od učenyh v Pismu, ktori (~koji) prišli iz Jerusalema.
 2 A viděvši, da (~že) něktori iz Jego učenikov jedli hlěb s nečistymi rukami, to jest neumytymi, napominali jih.
 3 Ibo (~zatože) fariseji i vsi Židi se držet tradicije starših i ne jedut, dokolě često ne umyjut ruk.
-4 I vrativši se s trga, ne jedut, jestli se ne umyjut. I mnogo jest drugyh věčij (~stvar), ktore (~koje) jim do hranjenja sut podane: umyvanja čašek (~kubkov[pl]) i džbankov, i posud mědnyh, i lož.
+4 I vrativši se iz trga, ne jedut, jestli se ne umyjut. I mnogo jest drugyh věčij (~stvar), ktore (~koje) jim do hranjenja sut podane: umyvanja čašek (~kubkov[pl]) i džbankov, i posud mědnyh, i lož.
 5 I pytali (~sprosili[ru]) Jego fariseji i učeni v Pismu: Čemu Tvoji učeniki ne hodet po tradiciji starših, ale jedut hlěb s nečistymi rukami?
 6 A On rěkl jim: Dobro Izaja o vas, liceměrah, prorokoval, kako jest napisano: Ljud toj čti Mene ustami, no jego srdce jest daleko od Mene.
 7 No naprazdno Mene čtet, učeči naukam i zapovědam ljudskym.
@@ -318,7 +318,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 8 I vsi jedli i nasytili se. I sobrali sedm košev ostatkov.
 9 A bylo tyh, ktori (~koji) jedli, okolo četyri tyseči. I odpustil jih.
 10 I momentalno vstupil v lodku (~čoln, malu lod) s učenikami Svojimi, prišel v stranu Dalmanuty.
-11 I prišli fariseji i počeli sporiti s Njim. Htěli (~iskali[bg]) od Njego znamenje s neba, daby Jego pokušati.
+11 I prišli fariseji i počeli sporiti s Njim. Htěli (~iskali[bg]) od Njego znamenje iz neba, daby Jego pokušati.
 12 I vozdyhavši v duhu, rěkl: Čemu to pokoljenje išče znamenja? Zapravdu govorju vam, nijedno znamenje ne bude dano tomu pokoljenju.
 13 I odpustivši jih, snova vstupil do lodky (~čolna, maloj lodi) i odplyvl na drugy brěg.
 14 I zabezpametili vzeti hlěba so soboju, iměli jedino jedin hlěb v lodkě (~čolnu, maloj lodi).
@@ -673,7 +673,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 17 I oděli (~oblekli[bg]) Jego v purpur, i položili na Njego koronu iz trna, ktoru (~koju) spletli.
 18 I počeli Jego pozdravjati: Vitaj, kralju židovsky (~jevrejsky)!
 19 I bili Jego glavu trstinoju, i pljuvali na Njego, a padajuči na kolěna, klanjali se Jemu.
-20 A kogdy se iz Njego smějali, sjeli s Njego purpur i oděli (~oblekli[bg]) Jego v Jego odědžu (~obleklo[bg]). I izvedli Jego, daby Jego ukrižovati (~razpeti na križu).
+20 A kogdy se iz Njego smějali, sjeli iz Njego purpur i oděli (~oblekli[bg]) Jego v Jego odědžu (~obleklo[bg]). I izvedli Jego, daby Jego ukrižovati (~razpeti na križu).
 21 I prinudili někakogo mimo (~pokraj[bg]) idučego, Simona iz Kireny, idučego iz sela, otca Aleksandra i Rufa, daby nesl Jego križ.
 22 I privedli Jego na město Golgota, čto znači město čerepa (~czaszki[pl],čerepu[uk]).
 23 I davali Jemu piti vino s mirroju. I ne vzel.
@@ -683,9 +683,9 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 27 A s Njim ukrižovali (~razpeli na križu) dvoh razbojnikov, jednogo po pravici (~desnici), a drugogo po lěvici Jego.
 28 I izpolnilo se Pismo, ktoro (~koje) govori: I Jego čislili medžu zločincami.
 29 A ti, ktori (~koji) mimo (~pokraj[bg]) prěhodili, uražali Jego (~govorili zlo o Njem), kyvajuči glavami svojimi i govoreči: Ah! Ty, ktory (~koj) razvaljaješ svetilišče Božje i vo trěh dnjah nanovo postaviš:
-30 spasi samogo sebe, shodeči s križa!
+30 spasi samogo sebe, shodeči iz križa!
 31 Takože najvysši kaplani izsmějali Jego, jedin k drugomu s učenymi v Pismu govorili: Inyh (~drugyh) spasal, a samogo Sebe spasti ne može.
-32 Nehaj Hristos, kralj Izraela, tutčas (~nyně) sojde s križa, daby my uviděli i uvěrili. I ti, ktori (~koji) s Njim byli ukrižovani (~razpeti na križu), sramotili Jego.
+32 Nehaj Hristos, kralj Izraela, tutčas (~nyně) sojde iz križa, daby my uviděli i uvěrili. I ti, ktori (~koji) s Njim byli ukrižovani (~razpeti na križu), sramotili Jego.
 33 A kogdy nastupila časina šesta, objel mrak vsu zemju do devetoj časiny.
 34 O devetoj časině kriknul Jesus ogromnym glasom: Eloi, Eloi, lamma sabakhtani? To jest: Bože moj, Bože moj, čemu jesi Mene ostavil?
 35 A slyšavši to něktori iz okolo stoječih, govorili: Gledajte, Iliju zove.
@@ -699,7 +699,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 43 prišel Josef iz Arimateje, uvažany člen rady, ktory (~koj) takože očekyval Kraljevstva Božjego, i smělo vstupil do Pilata, i prosil o tělo Jesusa.
 44 A Pilat se začudil, da (~že) už (~veče) umrl. A pozvavši sotnika, pytal jego, či (~li) už (~veče) umrl.
 45 I kogdy sotnik to potvrdil, Pilat dal tělo Josefu.
-46 A Josef, kupivši ljněno platno i sjevši (~vzevši) Jego s križa, ovinul Jego v platno i položil Jego v grob, ktory (~koj) byl izsěčeny v skalě. I privalil kamenj k vhodu do groba.
+46 A Josef, kupivši ljněno platno i sjevši (~vzevši) Jego iz križa, ovinul Jego v platno i položil Jego v grob, ktory (~koj) byl izsěčeny v skalě. I privalil kamenj k vhodu do groba.
 47 A Marija Magdalena i Marija, mati (~majka) Josefa, viděli, kde Jego kladli.
 
 ## Razděl 16
