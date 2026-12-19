@@ -251,7 +251,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 39 I prikazal jim, daby vsi sědnuli v grupah na zelenu travu. 
 40 I sěděli po stu i po petdeseti. 
 41 A vzevši pet hlěbov i dvě ryby, gleděl na nebo, blagoslovil i razlomil hlěby, i daval učenikam Svojim, daby kladli je prěd njimi; i dvě ryby razdělil medžu vsimi. 
-42 I jeli vsi, i nasytili se. 
+42 I jeldi vsi, i nasytili se. 
 43 I sobrali dvanadset polnyh košev ostatkov hlěba i ryb.
 44 A tyh, ktori (~koji) jedli, bylo pet tyseč mužev. 
 45 I momentalno poslal svojih učenikov vstupiti v lodku (~čoln, malu lod) i plyvti prěd Njim na drugy brěg, do Betsaidy, poka (~dok[jug],dokato[bg]) On odpusti tolpu.
