@@ -530,7 +530,7 @@
 17 Togda Jesus prišel i našel jego uže (~veče) četyri dni ležečego v grobu.
 18 (A Betanija byla blizko Jerusalema, okolo petnadset stadijev (~grečskyh měr dolžiny).)
 19 A mnogi iz Židov (~Jevrejev) prišli k Martě i Mariji, daby jih utěšili iz povoda jih brata.
-20 Togda Marta, kogda uslyšala, da (~že) ide Jesus, vyšla (~izšla) Jemu naprotiv; a Marija sěděla doma.
+20 Togda Marta, kogda uslyšala, da (~že) ide Jesus, vyšla (~izšla) Jemu naprotiv; a Marija sěděla v domu.
 21 Togda Marta rěkla k Jesusu: Gospodine, jestliby Ty jesi byl tut, moj brat by ne umrl.
 22 Ale i tutčas (~nyně) znaju, da (~že) čto-nebud poprosiš od Boga, Bog Tobě da.
 23 Rěkl jej Jesus: Tvoj brat vstane.
