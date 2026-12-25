@@ -2,1091 +2,1090 @@
 
 ## Razděl 1
 
-1 V prvoj knigě jesm pisal, o Teofile, o vsem, čto načel Jesus tvoriti i učiti,
-2 do dnja ovogo, kogda dal zapověd Apostolam, ktoryh izbral črěz Svetogo Duha, i byl vzety v goru.
-3 Jim po stradanju Svojem živym ukazal se s različnymi dovodami. Črěz četyrideset dnjev ukazal se jim i govoril o Kraljevstvu Božjem.
-4 I s njimi jedavši, prědskazal jim, daby ne odšli iz Jerusalema, no daby čekali na oběčanja Otca, o ktoryh jeste slyšali od mene.
-5 Joan krestil vodoju, no vy budete kreščeni Svetym Duhom po nemnogo dnjah.
-6 A tako oni sjedinivši se, pytali Jego: Gospodine, či v tom času obnoviš kraljevstvo Izraelsko?
-7 On že rěkl jim: Ne jest vaša věč, znati vrěme i časinu, ktore Otec v Svojej moči izbral.
-8 No prijmete moč Svetogo Duha, ktory prijde na vas; i budete Mně svědkami v Jerusalemu, i v cěloj Judeji, i v Samariji, do poslědnjej granice zemji.
-9 I rěkl to, kogda oni gleděli, i byl vozneseny v goru, i oblak vzel Jego od očij jih.
-10 I kogda za Njim v nebu idučim spěšno zrěli, vot, dva muži stali pri njimi v bělyh oděžah,
-11 i rěkli: Muži galilejski, začto stojite, gledajuči v nebo? Toj Jesus, ktory vzety jest od vas v nebo, tako prijde, kako Jego jeste viděli idučego v nebo.
-12 Togda se vratili do Jerusalema od gory, ktoru zovut Olivnoju i jest blizko Jerusalema, imajuči put jedinoj suboty.
-13 I kogda izšli, vstupili do večernoj komnaty, kde žili Petr i Jakob i Joan i Andrej i Filip i Tomas, Bartolomej i Matej, Jakob, syn Alfeusa, i Simon gorlivy i Judas Jakob.
-14 Vsi ti kak jednoju dušeju byvali v molitvě i prosbah, so ženami i s Marijeju, materju Jesusa, i s bratami Jego.
-15 I v ovyh dnjah, vstal Petr v posrěd učenikov i rěkl: (A bylo mnogo ljudij. Okolo stu dvadeseti ljudij).
-16 Brati. Trěba izpolniti ovo pismo, ktoro prědskazal Duh Svety črěz usta Davida o Judasu, ktory byl vodžem tyh, ktori pojeli Jesusa;
-17 on byl jedin iz nas i tož dostal tu službu.
-18 On dostal polje iz zaplaty za nečestno dělo, pověsil se, prsknul na pol i izšli vse vnutrnosti jego.
-19 I bylo to javno vsim žiteljam v Jerusalemu, tako že nazvali ovo polje na svojem jezyku Hakeldama, to jest polje krvi.
-20 Ibo jest napisano v knigah Psalmov: Nehaj bude kvartira jego pusta, i daby ne bylo nikogo, kto by v njem žil, i biskupstvo jego daby vzel iny.
-21 Jedin iz tyh mužev, ktori s nami byvali po cělom vrěmenu, kogda Gospodin Jesus prěbyval medžu nami,
-22 ktory od kreščenja Joana poka do togo dnja, v ktorym Jego vzeli do neba od nas, byl s nami svědkom vozkrešenja Jego.
-23 I postavili dvoh: Josefa, ktorogo zvali Barnabasom, ktorogo tož nazyvali spravědlivogo, i Mateja.
-24 I molili se i govorili: Ty, Gospodine, ktory znaš srdca vsih, okaži iz tyh dvoh jedinogo, ktorogo Jesi izbral,
-25 aby prijel město služby i apostolstvo, iz ktorogo izpadl Judas, aby pošel na město svoje.
-26 I metali prěznačenje za njih. I padlo prěznačenje na Mateja, i stal se jednym iz jedinnadset Apostolov.
+1 Prvu knigu jesm napisal, o Teofile, o vsem, čto Jesus počel (~načel) tvoriti i učiti,
+2 až do dnja, v ktory (~koj), kogda dal zapovědi apostolam, ktoryh (~kojih) izbral črěz (~prěz) Duha Svetogo, byl vzety na nebo.
+3 Jim se i pokazal živym poslě Svojego stradanja s mnogymi dokazami, četyrideset dnjev se jim javjajuči i govoreči o Kraljevstvu Božjem.
+4 I kogda jedl s njimi, prikazal jim, daby ne odhodili iz Jerusalema, ale daby čekali na oběčanje Otca, o ktorom (~kojem) jeste slyšali (rěkl Jesus) iz Mojih ust,
+5 ibo (~zatože) Joan krestil vodoju, a vy budete kreščeni Duhom Svetym ne mnogo dnjev poslě togo.
+6 Togda ti, ktori (~koji) se sobrali, pytali (~sprosili[ru]) Jego, govoreči: Gospodine, či (~li) v toj čas (~vrěme) obnoviš kraljevstvo Izraela?
+7 A On jim rěkl: Ne jest vaša věč znati vrěmena ili (~abo) momenty, ktore (~koje) Otec položil v Svojej vlasti,
+8 ale prijmete silu Duha Svetogo, ktory (~koj) prijde na vas, i budete Mi svědki v Jerusalemu i v cěloj Judeji i Samariji, i až do kraja zemje.
+9 I kogda to rěkl, kogda oni gleděli, byl vozneseny, i oblak Jego vzel prěd jih očami.
+10 I kogda gleděli na nebo, kako On odhodi, gledaj, dva muži stali pri njih v bělyh odědžah (~obleklah[bg])
+11 i rěkli: Muži Galilejci, čemu stojite i gledite na nebo? Toj Jesus, ktory (~koj) byl vzety od vas na nebo, tako prijde, kako jeste Jego viděli idučego na nebo.
+12 Togda se vratili do Jerusalema od gory (~planiny[bg]), ktora (~koja) se nazyvaje Olivna, ktora (~koja) jest blizko Jerusalema, na put (~stežku) jednoj suboty.
+13 I kogda vošli, vstupili v gornju (~vyšnju) komnatu, kde prěbyvali Petr i Joan, Jakob i Andrej, Filip i Tomas, Bartolomej i Matej, Jakob, syn Alfeja, i Simon Zelot (~Gorlivy), i Judas, brat Jakoba.
+14 Vsi oni soglasno ostavali v molitvě so ženami i s Marijeju, materju (~majkoju) Jesusa, i s Jego bratami.
+15 V te dni vstal Petr posrěd bratov i rěkl (a bylo tam zajedno okolo sto dvadeset ljudij):
+16 Muži brati, trěba bylo, daby se izpolnilo Pismo, ktoro (~koje) prědskazal (~prorokoval) Duh Svety črěz (~prěz) usta Davida o Judasu, ktory (~koj) byl vodžem tyh, ktori (~koji) shvatili Jesusa.
+17 On byl jedin iz nas i dostal čest v toj službě.
+18 I on prijel polje za platu nepravdy, i pověsil (~obesil[sr]) se i razdrl se posrěd, i vse jego vnutrnosti se izlili.
+19 I to stalo se znano vsim žiteljam Jerusalema, tako da (~že) to polje bylo nazvano na jih jezyku Hakeldama, to jest polje krvi.
+20 Ibo (~zatože) jest napisano v knigě Psalmov: Nehaj jih žilišče bude pusto i nehaj ne bude nikogo, kto (~koj) by v njem žil; i jego službu nadzora nehaj vozme drugy.
+21 Zato trěba, daby iz tyh mužev, ktori (~koji) byli s nami vse vrěme, kogda Gospod Jesus vhodil i izhodil medžu nami,
+22 počinajuči (~načinajuči) od kreščenja Joana až do dnja, v ktory (~koj) byl od nas vzety, jedin iz njih stal se s nami svědkom Jego vozkrešenja.
+23 I postavili dvoh: Josefa, ktory (~koj) se nazyval Barsabas, a drugym imenem Just, i Matiju.
+24 I molili se i rěkli: Ty, Gospodine, ktory (~koj) znaješ srdca vsih, pokaži, ktorogo (~kojego) iz tyh dvoh jesi izbral,
+25 daby prijel město toj služby i apostolstva (~apostolskoj služby), od ktorogo (~kojego) odpadl Judas, daby odšel na svoje město.
+26 I metali za njih žrěbij (~los[pl],žreb[bg]), i žrěbij (~los[pl],žreb[bg]) padl na Matiju, i byl prijety k jedinnadseti apostolam.
 
 ## Razděl 2
 
-1 I kogda prišel denj petdesety, byli vsi na jednom městu.
-2 Togdy vniknul skoro iz neba šum, kakoby pripadal větr nasilny, i napolnil cěly dom, kde sěděli.
-3 I ukazali se jim jezyky kakby iz ognja, ktore byli razděljene, i usědl jedin na každom iz njih.
-4 I napolnjeni byli vsi Duhom Svetym, i načeli govoriti inymi jezykami, kako jim Duh pozvaljal govarjati.
-5 A byli v Jerusalemu Židi, muži bogati, iz každogo naroda, ktori sut pod nebom.
-6 A kogda postal toj šum, nabralo se mnogo ljudij i bojali se, da každy iz njih slyšal jih govoreči vlastnym svojim jezykom.
-7 I začudili se vsi, i divili se, govoreči jedni k drugym: Či vsi ti, ktori govoret, ne sut Galilejci?
-8 A kako každy iz nas svoj vlastny jezyk od njih slyši, v ktorom jesmo se urodili?
-9 Parti i Medi, i Elamiti, i ti, ktori živut v Mesopotamiji, v Judejskoj zemji, i v Kapadokiji, v Pontu, i v Aziji;
-10 V Frigiji, i v Pamfiliji, v Egiptu, i v stranah Libiji, ktora jest pri Kireně, i ljudi rimski; 
-11 Židi, i novo obračeni; Kretenčici, i Arabi; slyšimo jih, govoreči jezykami našimi velike děla Božje.
-12 I začudili se vsi, i divili se, govoreči jedin k drugomu: Čto že to imaje byti?
-13 No drugi podsměhali se i govorili: Ti sladkym vinom se popili.
-14 A stal Petr s jedinnadsetju, voznesl glas svoj i kazal jim: Muži Judejski i vsi, ktori živete v Jerusalemu! Nehaj vam to javno bude, a prijmete v ušah slova moje.
-15 Oni ne sut, kako vy mněvate, pijani, ibo toliko jest tretja časina.
-16 No to jest ovo, čto bylo kazano črěz proroka Joela:
-17 I bude v poslědnje dni, (govori Bog): Izliju Duha Mojego na vsako tělo, i prorokovati budut syni vaši i dočery vaše, i junaki vaši viděnja viděti budut, i staršim vašim sny budut.
-18 V ove dni na slugi Moje i na služebnice Moje izliju Duha Mojego, i budut prorokovati;
-19 I pokažu čudesa na nebesah i znamenja na zemji. Krov, i ogonj, i několiko dyma.
-20 Solnce se obrati v temnotě, a měsec v krov, prědže než prijde denj Gospodina veliky i znamenity.
-21 I stane se, da každy, ktore krikne ime Gospodina, bude spaseny.
-22 Muži Izraelski! Slušajte slovesa te Jesusa, Ovogo iz Nazareta, Muža od Boga proslavjenogo u vas silami i čudesami, i znamenjami, ktore tvoril Bog črěz Njego posrěd vas, kako vy sami znate;
-23 Togo po rěšenom sovětu (~ konsilium), ktoromu prězrěnje Božje bylo dano, črěz ruky bezbožnikov ukrižovavši, jeste ubili.
-24 Togo Bog vozbudil, izpustil iz bolja smrti: ibo bylo to nemožno, aby On od njej iměl byti zadržany.
-25 O Njem govori David: Jesm viděl vsegda Gospodina prěd licem mojim; ibo mně jest po pravici, abyh ne kolěbal se.
-26 Tomu se razveselilo srdce moje i razradoval se jezyk moj, i tělo moje odpočne v naději;
-27 I ne ostaviš duše mojej v pekli, a ne daš svetomu Tvojemu ogledati dekompozicije.
-28 Jesi oglasil mně stežky života, a napolniš mene radostju prěd licem Tvojem.
-29 Brati! Mogu bezpečno govoriti do vas o patriarhu Davidu, da umrl i pogrebeny jest, a grob jego jest u nas až do dnja dnešnjego.
-30 Buduči prorokom i znajuči, da jemu Bog prisegnul, daby usědl potomka na tronu jego.
-31 Prědviděvši to, on rěkl o vozkrešenju Hristosa, daby ne ostavjena jest duša Jego v peklu i Tělo Jego ne ogledalo dekompozicije.
-32 Togo Jesusa vozkresil Bog, čego my vsi jesmo svědkami.
-33 Po pravici Božjej byvši vozvyšeny, i oběčanje Svetogo Duha prijevši od Otca, izlil to, čto vy nyně vidite i slyšite.
-34 Ibo David ne vstupil do neba, no sam govori: Rěče Gospodin Gospodu mojemu, sědi po pravici mojej,
-35 poka položu vragov tvojih pri podnožju nog tvojih.
-36 Nehaj togdy zna věrno cěly dom Izraelsky, da Jego Bog Gospodinom i Hristosom učinil. Togo Jesusa, kogo vy ukrižovali.
-37 A to slyšavši, byli smutni v srdcah i rěkli Petru i drugym Apostolom: Čto imamo činiti, brati?
-38 Togdy Petr rěkl jim: Pokajanje činite, i nehaj každy iz vas bude kreščeny v ime Jesusa Hristosa na odpuščanje grěhov, i prijmete dar Svetogo Duha.
-39 Ibo vam jest to oběčanje i dětam vašim, i vsem, ktori daleko sut. Kogokoli označi Gospodin, Bog naš.
-40 I mnogo inymi slovami posvědčal i napominal jih, govoreči: Izbavjajte se od togo pokoljenja nemoralnogo.
-41 Kto togdy prijel slovo jego, byl kreščeny, i prilučilo se dnja ovogo okolo trěh tysečij duš.
-42 I byvali v naukě Apostolov i v občině (~ spoločnosti), i v lamanju hlěba, i v molitvah.
-43 I prišel strah na vsake duše, a mnogo znamenij i čudes odbyvalo se črěz děla Apostolov v Jerusalemu i byla velika bojaznj vo vsih.
-44 A vsi, ktori uvěrili, byli zajedno, i vse iměli zajedno (~ razom).
-45 A iměnja prodavali, i dělili to s inymi, kako komu bylo trěba.
-46 V každy denj trvali soglasno v svetilišču i hlěb lamajuči v domah, prijmali jedlo s radostju i v prostosti srdečnoj.
-47 Hvaleči Boga i imajuči milost u vsego naroda. A Gospodin privedl v svetilišče na každy denj tyh, ktori iměli byti spaseni.
+1 I kogda se izpolnili dni Petdesetnice (~Pentekoste), byli vsi zajedno na jednom městu.
+2 I naglo (~iznenada[sr],vnezapno[ru]) stal se iz neba šum, kako by prihodil silny větr, i napolnil cěly dom, kde sěděli.
+3 I javili se jim razděljene jezyky kako ogonj, i usědl na každogo (~vsakogo) iz njih.
+4 I vsi byli napolnjeni Duhom Svetym i počeli (~načeli) govoriti različnymi jezykami, kako jim Duh Svety davaje govoriti.
+5 A v Jerusalemu žili Židi (~Jevreji), nabožni (~pobožni) muži iz vsakogo naroda, ktory (~koj) jest pod nebom.
+6 A kogda se stal toj glas, sobralo se množstvo ljudij i bylo zaměšano, ibo (~zatože) každy (~vsaky) slyšal jih govorečih na svojem jezyku.
+7 I vsi se čudili i divili, govoreči: Či (~li) ne sut, gledajte, vsi ti, ktori (~koji) govoret, Galilejci?
+8 I kako my slyšimo, každy (~vsaky) svoj jezyk, v ktorom (~kojem) jesmo se narodili?
+9 Parti i Medi, i Elamiti, i ti, ktori (~koji) živut v Mesopotamiji, Judeji i Kapadokiji, Pontu i Aziji,
+10 Frigiji i Pamfiliji, Egiptu i v čestih Libije, ktora (~koja) jest okolo Kireny, i ti, ktori (~koji) prišli iz Rima,
+11 Židi (~Jevreji) i Prozeliti (~obraćeni k židovskoj věrě), Kretjani i Arabi: slyšimo jih govorečih našimi jezykami o velikyh dělah Božjih.
+12 I vsi se čudili i divili, govoreči jedin k drugomu: Čto to imaje značiti?
+13 A drugi se smějali i govorili: Ti sut polni mladogo vina.
+14 Togda Petr vstal s jedinnadsetju, voznesl svoj glas i govoril jim: Muži Židi (~Jevreji) i vsi, ktori (~koji) živete v Jerusalemu, nehaj vam to bude znano, i poslušajte moje slova.
+15 Ibo (~zatože) ti ne sut pijani, kako vy myslite, ibo (~zatože) jest jedino (~toliko) tretja časina dnja.
+16 Ale to jest to, čto bylo rěčeno črěz (~prěz) proroka Joela:
+17 I bude v poslědnje dni, govori Gospod, izliju od Mojego Duha na vsako tělo, i budut prorokovati vaši syni i vaše dočery, i vaši mladi ljudi (~junaki) budut viděti viděnja, i vaši starci budut sniti sny.
+18 I v te dni izliju od Mojego Duha i na Moje slugi i na Moje rabynje, i budut prorokovati.
+19 I dam čudesa vysoko na nebu i znamenja nizko na zemji: krov i ogonj i oblak dyma.
+20 Solnce se obrati v mrak i měsec (~luna) v krov, prěd tym, kako prijde veliky i javny denj Gospodnji.
+21 I bude: vsaky, kto (~koj) prizove ime Gospodnje, bude spaseny.
+22 Muži Izraelci, slušajte te slova: Jesusa Nazaretskogo, muža, potvrdženogo od Boga medžu vami silnymi dělami i čudesami i znamenjami, ktore (~koje) Bog črěz (~prěz) Njego tvoril posrěd vas, kako i vy sami znajete,
+23 Togo, prědanogo po ustanovjenoj radě i prědznanju (~prědvidjenju) Božjem, jeste rukami bezbožnyh ljudij pribili na križ i ubili.
+24 A Bog Jego vozkresil, razvezavši muky pekla, ibo (~zatože) bylo nemožno, daby On byl držany od njego.
+25 Ibo (~zatože) David govori o Njem: Vsegda (~vždy[zap]) jesm viděl Gospoda prěd soboju, ibo (~zatože) jest mi po pravici (~desnici), dabyh ne byl potreseny.
+26 Zato se obradovalo moje srdce i veselil se moj jezyk, i ješče i moje tělo bude odpočivati v naději,
+27 ibo (~zatože) ne ostaviš mojej duše v peklu, ni ne daš Tvojemu Svetomu viděti gnitja.
+28 Jesi mi objavil puti (~stežky) života (~žitja); napolniš mene radostju prěd Tvojim licem.
+29 Muži brati, nehaj mi bude dozvoljeno smělo govoriti vam o patriarhu Davidu, da (~že) umrl i byl pogrebeny, i jego grob jest u nas až do dnešnjego (~dzisiejszego[pl],segodnjašnjego[ru]) dnja.
+30 Togda, ibo (~zatože) byl prorok i znal, da (~že) jemu Bog prisegoju prisegnul, da (~že) iz ploda jego krvi někto bude sěděti na jego tronu,
+31 prědviděvši to, govoril o vozkrešenju Hristosa, da (~že) ni ne byl ostavjeny v peklu, ni Jego tělo ne viděl gnitja.
+32 Togo Jesusa Bog vozkresil, čego my vsi jesmo svědki.
+33 Togda, vozneseny pravoju rukoju (~desnicoju) Božjeju i prijevši od Otca oběčanje Duha Svetogo, izlil to, čto vy vidite i slyšite.
+34 Ibo (~zatože) David ne vstupil na nebo, ale sam govori: Rěkl Gospod Gospodu mojemu: Sědi po Mojej pravici (~desnici),
+35 až učinju Tvojih neprijateljev podnožjem (~oporoju) Tvojih nog.
+36 Nehaj togda ves (~cěly) dom Izraela zna najvěrněje, da (~že) Bog Jego učinil i Gospodom i Hristosom, togo Jesusa, ktorogo (~kojego) vy jeste ukrižovali (~razpeli na križu).
+37 Kogda to uslyšali, byli ranjeni v srdcu i rěkli Petru i drugym apostolam: Čto imamo činiti, muži brati?
+38 A Petr jim rěkl: Pokajajte se (~obratite se), i každy (~vsaky) iz vas nehaj se da krestiti v imenu Jesusa Hristosa na odpuščenje vaših grěhov, i prijmete dar Duha Svetogo.
+39 Ibo (~zatože) za vas jest to oběčanje i za vaših synov i za vsih, ktori (~koji) sut daleko, kogo (~kojego)-nebud prizove Gospod, naš Bog.
+40 I ješče mnogymi drugymi slovami svědčil i napominal jih, govoreči: Spasite se od togo zlogo pokoljenja.
+41 Togda ti, ktori (~koji) prijeli jego slovo, byli kreščeni, i v toj denj se prilučilo okolo tri tyseči duš.
+42 I ostavali v naukě apostolov i v spoločnosti (~wspólnocie[pl],obščenii[ru],zajednici[sr]) lamanja hlěba i v molitvah.
+43 I strah prihodil na vsaku dušu, i mnogo čudes i znamenij se dějalo črěz (~prěz) apostolov v Jerusalemu, i veliky strah byl na vsih.
+44 I vsi, ktori (~koji) věrili, byli zajedno i iměli vse zajedno.
+45 Iměnja i vse, čto iměli, prodavali i razděljali to vsim, kako komu bylo trěba.
+46 I každy (~vsaky) denj soglasno ostavali v svetilišču, i lamali hlěb po domah, i prijmali jedlo s radostju i prostostju srdca,
+47 hvaleči Boga i imajuči blagovolěnje u vsego naroda. A Gospod každy (~vsaky) denj dodaval (~pribavjal) k njim tyh, ktori (~koji) iměli byti spaseni.
 
 ## Razděl 3
 
-1 A Petr i Joan vstupali do svetilišča o devetoj časině na molitvu.
-2 A něktory muž byl hromy od života materi svojej i nosili jego. Každy denj jego sadili pri dverah svetilišča, ktore nazyvali se Krasnymi, aby prosil o milostynje od tyh, ktori vhodili do svetilišča.
-3 On, viděvši Petra i Joana, ibo htěli idti do svetilišča, prosil jih o milostynje.
-4 A Petr i Joan na njego gleděli i rěkli: Gledaj na nas!
-5 On gleděl na njih, nadějuči se, aby něčto od njih vzeti.
-6 A Petr rěkl: Srěbra i zlata ne imam; no čto imam, to tobě dam: V imenu Jesusa Hristosa Nazaretskogo vstani i hodi!
-7 I vzevši jego za pravu ruku, vozdvignul jego, i už prišla sila v jego nogy i kosti.
-8 I vskočivši, stal i hodil, i vstupil s njimi do svetilišča, hodeči i skakajuči i hvaleči Boga.
-9 A vsaki ljudi viděli jego hodečego i hvalečego Boga.
-10 I poznali, da to byl on, ktory za milostynje sěděl u Krasnyh dverah svetilišča, i napolnili se strahom i udivjenjem nad tym, čto se jemu stalo.
-11 A kogda on hromy, držal Petra i Joana, priběgli k njemu vsi ljudi do saly, ktora nazyvala se sala Salomona, udivivši se.
-12 Kogda Petr to viděl, kazal ljudam: Muži Izraelski! Čemu se tomu divite, abo čemu gledate na nas, kakoby naša sila ili moč to učinila, aby on hodil?
-13 Bog Abrahama i Isaaka i Jakoba, Bog otcev naših, proslavil Jesusa, Syna Svojego, ktorogo vy jeste izdali i kogo se jeste odrěkli prěd licem Pilata, ktory myslil, da on zasluživaje izpuščenje.
-14 No vy se jeste odrěkli Ovogo Svetogo i Spravědlivogo i jeste prosili o ubijcu, aby vam byl darovany.
-15 I jeste ubili Daritelja života, ktorogo Bog vozkresil od mrtvyh, čemu my svědkami jesmo.
-16 A črěz věru v Jego ime, togo, kogo vy vidite i znajete, utvrdilo se ime Jego; věra, ktora črěz Njego jest, dala tomu to doskonalo zdravje prěd licem vas vsih.
-17 No nyně, brati! Znam, da jeste to iz nesvědomosti učinili, kako i načelniki vaši.
-18 No Bog, ktory črěz usta prorokov svojih prědpověděl, da Hristos Jego stradati bude, tak to izpolnil.
-19 Činite pokajanje, a odvratite se, aby byli izgladženi grěhy vaše.
-20 Daby prišli časy radosti od Gospodina, by poslal Ovogo, ktory vam prěznačany jest, Jesusa Hristosa.
-21 Zaisto nebesa ima objeti do vrěmene popravjenja vsih věčij, čto prědpověděl Bog črěz usta Zvojih svetyh prorokov od věkov.
-22 Už Mojzes do otcev rěkl: Proroka vam vozbudi Gospodin, Bog vaš, iz bratov vaših, kako mene; ovogo slušati budete vo vsem, čto do vas govoriti bude.
-23 I stane se, da každa duša, ktora by ne slušala togo proroka, bude izgladžena iz naroda.
-24 I vsi proroki od Samuela i ini po njem, ktori izstupili, prědpověděli tož te dni.
-25 Vy jeste synami prorokov i zavěta, ktory postanovil Bog s otcami našimi, govoreči do Abrahama: A v sěmenu tvojem blagoslovjene budut vse narody zemje.
-26 Vam najprvo Bog vozbudil Syna Svojego Jesusa i poslal Jego, aby vas blagoslovil; daby se každy iz vas odvrati od zlosti svojej.
+1 A Petr i Joan vstupali v svetilišče v devetu časinu molitvy.
+2 I byl jedin muž, ktory (~koj) byl hromy od lona svojej matere (~majky); jego nosili i každy (~vsaky) denj kladli pri vratah svetilišča, ktore (~koje) se nazyvajut Lěpe (~Krasne), daby prosil milostynju od tyh, ktori (~koji) vhodili v svetilišče.
+3 Kogda on uviděl Petra i Joana, kako htěli (~iskali[bg]) vojdti v svetilišče, prosil jih o milostynju.
+4 A Petr i Joan pogledali na njego, i Petr rěkl: Pogledaj na nas.
+5 A on gleděl na njih, nadějuči se, da (~že) od njih něčto dostane.
+6 A Petr rěkl: Srěbra i zlata ne imam, ale čto imam, to tobě davaju: V imenu Jesusa Hristosa Nazaretskogo vstani i hodi.
+7 I vzel jego za pravu ruku i voznesl jego, i momentalno se utvrdili jego nogy i stopy (~stopala).
+8 I vskočil i stal, i hodil, i vstupil s njimi v svetilišče, hodeči i skakajuči i hvaleči Boga.
+9 I ves (~cěly) narod viděl jego, kako hodi i hvali Boga.
+10 I poznali jego, da (~že) to byl on, ktory (~koj) sěděl za milostynju pri Lěpyh (~Krasnyh) vratah svetilišča; i byli napolnjeni udivjenjem i užasom (~przerażeniem[pl]) nad tym, čto se jemu stalo.
+11 A kogda on držal Petra i Joana, ves (~cěly) narod priběgl k njim v galeriju Salomona, i byli udivjeni.
+12 Kogda to Petr uviděl, odgovoril (~odpověděl) narodu: Muži Izraelci, čemu se tomu divite, ili (~abo) čemu gledite na nas, kako by my našeju siloju ili (~abo) vlastju učinili, da (~že) on hodi?
+13 Bog Abrahama i Bog Isaaka i Bog Jakoba, Bog naših otcev, proslavil Svojego Syna Jesusa, ktorogo (~kojego) vy jeste prědali i odrěkli se Jego prěd Pilatom, kogda on sudil, da (~že) Jego trěba pustiti.
+14 A vy jeste se odrěkli Svetogo i Pravednogo i prosili, daby vam byl darovany člověk ubijca.
+15 A Načelnika (~Tvorca) života (~žitja) jeste ubili, ktorogo (~kojego) Bog vozkresil iz mrtvyh, čego my jesmo svědki.
+16 I za věru v Jego ime toj, ktorogo (~kojego) vy vidite i znajete, byl utvrdženy Jego imenem; i věra, ktora (~koja) jest črěz (~prěz) Njego, dala jemu to cělo zdravje prěd vami vsimi.
+17 I tutčas (~nyně), brati, znaju, da (~že) jeste to učinili iz neznanja, kako i vaši načelniki.
+18 A Bog tako izpolnil to, čto prědpověděl črěz (~prěz) usta vsih prorokov: da (~že) Jego Hristos ima trpěti.
+19 Togda se pokajajte i obratite, daby byli izgladženi vaši grěhy,
+20 dabyste, kogda prijdut vrěmena odpočinka (~otdyha[ru]) od lica Gospodnjego, i kogda pošlje Togo, ktory (~koj) vam byl propovědany (~glašeny), Jesusa Hristosa,
+21 ktorogo (~kojego) trěba nebu prijeti až do vrěmen obnovjenja vsego, o čem Bog govoril črěz (~prěz) usta Svojih svetyh prorokov od věka.
+22 Mojzes rěkl: Proroka vam vozdvigne (~podnime) Gospod, vaš Bog, iz vaših bratov, kako mene. Jego budete slušati vo vsem, čto vam bude govoriti.
+23 A bude: vsaka duša, ktora (~koja) ne uslyši togo proroka, bude uniščena iz naroda.
+24 I vsi proroki od Samuela i dalje, ktori (~koji) govorili, objavili te dni.
+25 Vy jeste syni prorokov i zavěta, ktory (~koj) Bog ustanovil s našimi otcami, govoreči k Abrahamu: I v tvojem sěmeni budut blagoslovjeni vsi rody zemje.
+26 Vam najprvo Bog vozdvignul (~podnjal) Svojego Syna i poslal Jego, daby vas blagoslovil, daby se každy (~vsaky) iz vas obratil od svojej zlosti.
 
 ## Razděl 4
 
-1 I kogda oni govorili k ljudu, prišli do njih svečenniki i vojevody svetilišča, i Saduceji.
-2 Razgněvani byli, da učili ljudij, i glasili o Jesusa vozkrešenju iz mrtvyh.
-3 I pojmali jih, i dali jih do tjurmy do zautra; ibo už byl večer.
-4 A mnogo iz tyh, ktori ove slova slyšali, uvěrili; i bylo čislo mužev okolo peti tysečev.
-5 I stalo se zautra, da se sobrali načelniki jih i starši, i učeni v Pismu v Jerusalemu,
-6 I Annas, vrhovny svečennik, i Kajfas, i Joan, i Aleksandr, i koliko jih bylo iz roda vrhovnyh svečennikov;
-7 I postavivši jih v srědinu, pytali jih: Kakoju siloju i kakym imenem to jeste učinili?
-8 Togda Petr, buduči polny Duha Svetogo, rěkl jim: Načelniki ljudski i starši izraelski!
-9 Kak my dnes imajemo byti sudženi, da jesmo sdělali dobročinstvo člověku hvoromu, aby on byl uzdravjeny;
-10 Nehaj vam vsim znano bude i vsemu ljudu izraelskomu, da v imenu Jesusa Hristosa Nazaretskogo, ktorogo jeste ukrižovali, ktorogo Bog vozbudil iz mrtvyh - črěz Togo ov stoji prěd vami zdravy.
-11 To jest kamen kydnuty črěz vas budujučih, ktory se stal glavoju vuglja (~ finanlny kamen svoda?).
-12 I ne imaš v nijednom inom spasenja; ibo ne jest nikogo inogo imena pod nebom, danogo ljudam, črěz kogo byste smogli byti spaseni.
-13 Videči bezpečnost Petra i Joana, i razuměvši, da oni byli ljudami neučenymi i prostakami, divili se i poznali, da oni byli s Jesusom.
-14 Videči tož ovogo člověka s njimi stoječego, ktory byl uzdravjeny, ne iměli čto protiv tomu govoriti.
-15 A razkazyvali jim izstupiti iz rady, radili se medžu soboju,
-16 Govorili: Čto imajemo dělati s tymi ljudami? Ibo znamenje činjeno jest črěz njih, to vsim byvajučim v Jerusalemu jest znano, a ne možemo togo zaprěčiti.
-17 No aby se to vyše ne razglasilo medžu ljudami, zagrozimo jim silno, aby vyše v tom imenu nikomu ne govorili.
-18 A prizvavši jih, zakazali jim, aby už ne govorili, i ne učili v imenu Jesusa.
-19 No Petr i Joan rěkli jim: Jest li to spravědlivo prěd licem Božjim, vašim kazanjam bolje slušati než kazanjam Boga? Razsudite.
-20 Ibo my ne možemo togo, čto jesmo viděli i slyšali, ne govoriti.
-21 A oni zagrozivši jim, pustili jih, ničego ne naševši, kako by jih pokarati, ibo narod jih hvalil za to, čto se stalo.
-22 Ibo ovomu člověku bylo vyše než četyrideset let, ktoromu se stalo to znamenje izcěljenja.
-23 A kogda jih pustili, prišli k svojim i oglasili jim vse, čto jim vysši svečenniki i starši govorili.
-24 Slyšavši to, jedninoju myslju vozdvignuli glas svoj k Bogu i rěkli: Gospodine! Ty jesi Bog, ktory učinil nebo i zemju, i morje i vse, čto v njih jest:
-25 Ktory jesi Duhom Svetym črěz usta Davida, Tvojego slugy, pověděl: Čemu se pobudžali narody, a narody prazdne věči myslili?
-26 Stanuli kralji zemje i knezi sobrali se razom protiv Gospodinu i protiv Jego namazanogo.
-27 Ibo se sobrali istinno protiv svetogo Syna Tvojego Jesusa, ktorogo jesi namazal, Herod i Poncky Pilat s poganami i s narodom Izraelskym.
-28 Aby učinili, vse čto ruka Tvoja i rada Tvoja prěd tym postavila, aby se stalo.
-29 I nyně, Gospodine! gledni na grozby jih, a daj slugam Tvojim s vsim bezpečnost, aby govoriti slovo Tvoje,
-30 Segnuvši ruku Tvoju k izcěljenju i k činjenju znamenij i čudes, črěz ime svetogo Syna Tvojego Jesusa.
-31 I kogda oni se molili, potresalo se ovo město, na ktorom byli sobrani, i napolnjeni byli vsi Svetym Duhom i govorili slovo Božje s bezpečnostju.
-32 A u ovogo množstva věrečih bylo srdce jedno i duša jedna, a ne jedin iz njih nazyval to, čto imal, jego vlastnostju, ibo iměli vse věči razom.
-33 A velikoju siloju Apostoli davali svědočstvo o vozkrešenju Gospodina Jesusa i bylo veliko milosrdje nad njimi vsimi.
-34 Ibo nijednogo ne bylo medžu njimi v potrěbě; ibo ktokoli iměl polja abo domy, prodaval je i prinesl groše za to, čto prodal,
-35 I kladli je prěd nogami Apostolov, i razdavano to bylo každomu, koliko komu bylo trěba.
-36 Togdy Josef, ktory nazvany jest od Apostolov Barnabasom, (to jest syn razkoš), Levit, ktory narodil se na Kipru,
-37 Imajuči polje, prodavši je, prinesl groše i položil je u nog Apostolov.
+1 A kogda oni govorili k narodu, prišli k njim kaplani i načelnik svetilišča i saduceji,
+2 gněvajuči se, da (~že) učili narod i glasili v Jesusu vozkrešenje iz mrtvyh.
+3 I položili na njih ruky i dali jih pod stražu do drugogo dnja, ibo (~zatože) uže (~veče) byl večer.
+4 A mnogi iz tyh, ktori (~koji) slyšali slovo, uvěrili, i čislo mužev stalo se pet tysečij.
+5 I stalo se na drugy denj, da (~že) se sobrali v Jerusalemu jih načelniki i starějši i učeni v Pismu,
+6 i Annas, najvysši kaplan, i Kajfas, i Joan, i Aleksandr, i vsi, koliko jih bylo iz roda najvysših kaplanov.
+7 I postavili jih na srědinu i pytali (~sprosili[ru]): Kakoju siloju ili (~abo) v kakom imenu jeste vy to učinili?
+8 Togda Petr, napolnjeny Duhom Svetym, rěkl jim: Načelniki naroda i starějši, slušajte:
+9 Jestli nas dnes sudet za dobro dělo boljnomu (~hvoromu) člověku, kako jest on ozdravjeny,
+10 nehaj bude znano vam vsim i vsemu narodu Izraela, da (~že) v imenu našego Gospoda Jesusa Hristosa Nazaretskogo, ktorogo (~kojego) vy jeste ukrižovali (~razpeli na križu), ktorogo (~kojego) Bog vozkresil iz mrtvyh, črěz (~prěz) Njego toj stoji prěd vami zdrav.
+11 To jest kamenj, ktory (~koj) vy, budovniki, odkydnuli (~odmetnuli[bg],odbacili[srbcr], odrzucili[pl]), ktory (~koj) stal se narožnym kamenjem.
+12 I ne jest spasenja ni v kom (~kojem) drugom; ibo (~zatože) ne jest pod nebom drugogo imena, danogo ljudam, v ktorom (~kojem) imamo byti spaseni.
+13 Kogda uviděli smělost Petra i Joana i uznali, da (~že) sut neučeni i prosti ljudi, divili se i poznali jih, da (~že) byli s Jesusom.
+14 A kogda viděli i togo člověka, ktory (~koj) byl uzdravjeny, stoječego s njimi, ne mogli ničego protiv rěkti.
+15 Togda jim prikazali izojdti von iz rady i radili se medžu soboju,
+16 govoreči: Čto učinimo s tymi ljudami? Ibo (~zatože) znamenje, učinjeno črěz (~prěz) njih, jest znano vsim žiteljam Jerusalema; to jest javno, i ne možemo to odrěkti.
+17 Ale daby se to ješče veče ne razglasilo v narodu, zagrozimo jim, daby uže (~veče) nikomu iz ljudij ne govorili v tom imenu.
+18 I pozvali jih i prikazali jim, daby nikako ne govorili ni ne učili v imenu Jesusa.
+19 A Petr i Joan jim odgovorili (~odpověděli) i rěkli: Či (~li) jest pravedno prěd Bogom slušati veče vas než (~nego[jug],otkolkoto[bg]) Boga, sudite sami.
+20 Ibo (~zatože) ne možemo ne govoriti o tom, čto jesmo viděli i slyšali.
+21 A oni jim zagrozili i pustili jih, ne naševši, kako by jih pokarali (~nakazali) iz povoda naroda, ibo (~zatože) vsi slavili Boga za to, čto se stalo.
+22 Ibo (~zatože) člověk, na ktorom (~kojem) se stalo to znamenje uzdravjenja, iměl veče než (~nego[jug],otkolkoto[bg]) četyrideset lět (~godov).
+23 A kogda jih pustili, prišli k svojim i pověděli (~govorili) jim vse, čto jim govorili najvysši kaplani i starějši.
+24 A oni, kogda to uslyšali, soglasno voznesli glas k Bogu i rěkli: Gospodine, Ty jesi Toj, ktory (~koj) učinil nebo i zemju, morje i vse, čto v njih jest,
+25 ktory (~koj) jesi Duhom Svetym rěkl črěz (~prěz) usta našego otca Davida, Tvojego slugy: Čemu se gněvali narody i ljudi myslili prazdne věči (~stvari)?
+26 Vstali kralji zemje i knezi se sobrali zajedno protiv Gospoda i protiv Jego Hristosa.
+27 Ibo (~zatože) se istinno sobrali v tom gradu (~městu[cs,sk]) protiv Tvojego svetogo Slugy Jesusa, ktorogo (~kojego) jesi pomazal, Herod i Pontij Pilat s poganami i s narodom Izraela,
+28 daby učinili to, čto Tvoja ruka i Tvoja rada rěšili (~postanowili[pl],rozhodli[cs],odlučili[sr]), daby se stalo.
+29 I tutčas (~nyně), Gospodine, pogledaj na jih grozby (~pretnje[sr]) i daj Tvojim slugam govoriti Tvoje slovo so vsakoju smělostju,
+30 kogda iztegneš (~vytegneš) Tvoju ruku k uzdravjenju, i daby se dějali znamenja i čudesa črěz (~prěz) ime Tvojego svetogo Syna Jesusa.
+31 I kogda se pomolili, potreslo se město, na ktorom (~kojem) byli sobrani, i vsi byli napolnjeni Duhom Svetym i govorili slovo Božje so smělostju.
+32 A množstvo věrečih imalo jedno srdce i jednu dušu, i nikto ne govoril, da (~že) něčto iz togo, čto iměl, jest jego, ale iměli vse zajedno.
+33 I apostoli s velikoju siloju svědčili o vozkrešenju Jesusa Hristosa, našego Gospoda, i velika milost (~łaska[pl]) byla na vsih njih.
+34 Ibo (~zatože) medžu njimi ne bylo nikogo v bědě. Ibo (~zatože) vsi, ktori (~koji) iměli polja ili (~abo) domy, prodavali je i prinosili cěnu togo, čto prodali,
+35 i kladli ju pri nogah apostolov. I bylo razdavano každomu (~vsakomu), kako komu bylo trěba.
+36 A Josef, ktorogo (~kojego) apostoli nazvali Barnabas (to jest, prěvodženo: Syn utěšenja), Levit, rodom iz Cipra,
+37 iměl polje, prodal jego i prinesl cěnu i položil ju pri nogah apostolov.
 
 ## Razděl 5
 
-1 Jedin muž, imenom Ananijas, s ženoju svojeju Safiroju, prodal polje,
-2 i odjel něčto od tyh pěnezy za sebe, o čem jego žena znala, i prinesl něktoru čest i položil ju k nogam Apostolov.
-3 I rěkl Petr: Ananijase, čemu že Satan napolnil tvoje srdce, dabys lgal Svetomu Duhu i odjel od pěnezov za polje?
-4 Či to, čto jesi iměl, ne bylo tvoje? A čto jesi prodal, ne v tvojej oblasti ostavalo? Čemu že jesi dopustil taku věč k tvojemu srdcu? Ne jesi lgal ljudam, no Bogu.
-5 Čujuči to, Ananijas padl i umrl. I prišel veliky strah na vsih, ktori to uslyšali.
-6 A vstavši, junaki vzeli jego na bok i iznesli i pogrebali.
-7 I stalo se po někakom vrěmeni, približno po trěh časinah, da i jego žena, ne znajuči, čto se stalo, prišla.
-8 I rěkl jej Petr: Rěči mi, či za toliko jeste prodali to polje? A ona rěkla: Da, za toliko.
-9 I rěkl jej Petr: Čemu že jeste se dogovorili, dabyste pokusili Duha Gospodina? Vot ti, ktori pogrebali tvojego muža, sut pri dverah i tebe iznesut.
-10 I padla ona naglo pri jego nogah i umrla. A junaki našli ju mrtvu, i iznesli, pogrebali ju blizko jej muža.
-11 I prišel veliky strah na cělu parafiju i na vsih, ktori to uslyšali.
-12 Potom črěz ruky Apostolov dějalo se mnogo znamenij i čudes medžu ljudami. A vsi oni byli soglasno razom v salě Salomona.
-13 A od inyh nikto ne iměl smělosti približiti se jim, no ljudi vysoko jih ocěnjali.
-14 I veče i veče ljudij uvěrilo v Gospodina, mužev i žen.
-15 Takože iznosili boljnyh na ulice i kladli jih na posteljah i ložah, daby kak Petr prišel, zatmil těnjem svojim něktoryh iz njih, aby jih izcěliti.
-16 Prišlo tož mnogo iz okolnyh gradov do Jerusalema, prinoseči boljnyh i imajuči v sobě nečisti duhy; i vsi ti byli uzdravjeni.
-17 Togda vstal najvysši svečennik i vsi, ktori s njim byli, ktori byli iz sekty Saducejev, i byli napolnjeni zavistju;
-18 I shvatili Apostolov i dali jih do obyčajnogo vezenja (~ zaključiljnje).
-19 No Angel Gospodnji v noči otvoril dveri vezenja, i izvedši jih rěkl:
-20 Idite že, govorite k ljudam v svetilišču vse slovesa togo života.
-21 Togda oni uslyšavši to, vošli na svitanju do svetilišča i učili. A priševši najvysši svečennik i ti, ktori s njim byli, sozvali sovět i vsih starějših synov Izraelskyh, i poslali do vezenja, aby Apostolov privedli.
-22 A kogda slugi prišli, ne našli jih v vezenju, i vrativši se, objavili:
-23 Vezenje jest zamknuto so vsakoju starannostju, i straži vně prěd dverami stojet, no otvorivši, nikogo jesmo v njem ne našli.
-24 A kogda te slovesa uslyšali najvysši svečennik, i hetman svetilišča, ne znali, čto to značilo.
-25 A prišel někto, objavil jim: Vot muži, ktoryh jeste dali do vezenja, stojet v svetilišču, i učet ljudij.
-26 Togda pošel hetman so slugami i privedl jih bez nasilja; (ibo se ljudij bojali, aby ne byli kamenovani.)
-27 A privedši jih, postavili jih prěd sovětom; i pytal jih najvysši svečennik:
-28 Či jesmo vam strogo ne zabranili (~ vozbranili), byste v tom imenu ne učili? A jeste napolnili Jerusalem naukoju vašeju i hčete na nas privesti krov Togo Člověka.
-29 Togda odgovorili Petr i Apostoli: Boljše trěba slušati Boga, než ljudij.
-30 Bog otcev naših vozbudil Jesusa, kogo jeste ubili, pověsivši na drěvu.
-31 Togo Bog kako kneza i izbavitelja vozvysil po pravici Svojej, daby dano bylo ljudu Izraelskomu pokajanje i odpuščenje grěhov.
-32 A my jesmo svědkami Jego v tom, čto govorimo, takože i Duh Svety, kogo dal Bog tym, ktori Jemu poslušni sut.
-33 A oni to slyšavši, srdili se i radili o tom, kako by jih ubiti.
-34 Togdy vstal v radě něktory Farisej, imenom Gamalijel, učitelj zakona, považany u vsego naroda, prikazal, aby na maly čas izvedli Apostolov;
-35 I rěkl jim: Muži Izraelski! imějte se na pozornosti, čto s tymi ljduami byste iměli činiti.
-36 Prěd tymi dnjami vstal Teodas, izobrazivši se za čto, do kogo se privezalo mužev okolo četyristo; Jego ubili, a vsi, ktori s njim občili se, razsypani sut.
-37 Po njem vstal Judas Galilejsky za dni čisljenja ljuda i rukovodil mnogo naroda za soboju; no i on umrl, i vsi, ktori s njim občili se, razsypani sut.
-38 Nyně govorim vam: Dajte pokoj tym ljudam i ostavite jih; ibo jestli jest od ljudij ta rada ili to dělo, propade;
-39 No jestli jest od Boga, ne budete mogli togo niščiti, abyste se ne našli v boju s Bogom.
-40 I uslyšali jego. I kazali do sebe Apostolov i bivši jih, zabranili, aby govorili v imenu Jesusa; i izpustili jih.
-41 A tako oni izšli iz ovoj rady, radujuči se, da se stali godnymi trpěti za ime Jesusa.
-42 I dalje na každy denj v svetilišču i po domah učili i govorili o Jesusu Hristosu.
+1 A jedin muž, imenem Ananijas, so svojeju ženoju Safiroju prodal polje
+2 i skryl čest od cěny polja so znanjem svojej ženy, i prinesl jedinu čest i položil ju pri nogah apostolov.
+3 A Petr rěkl: Ananijase, čemu Satan (~djabol) pokušal tvoje srdce, da (~že) jesi lgal Duhu Svetomu i skryl čest od cěny polja?
+4 Či (~li) ne ostavalo tvoje, dokolě ostavalo, i kogda bylo prodano, či (~li) ne bylo v tvojej vlasti? Čemu jesi položil v svojem srdcu tu věč? Ne jesi lgal ljudam, ale Bogu.
+5 Kogda Ananijas uslyšal te slova, upadl i oddal duha. I veliky strah prišel na vsih, ktori (~koji) to slyšali.
+6 A mladi ljudi (~junaki) vstali, vzeli jego i iznesli i pogrebli.
+7 I stalo se okolo trěh časin poslě togo, da (~že) vošla jego žena, ne znajuči, čto se stalo.
+8 A Petr jej rěkl: Govori mi, ženo, či (~li) jeste za toliko prodali polje? A ona rěkla: Da, za toliko.
+9 A Petr jej rěkl: Čemu jeste se dogovorili pokušati Duha Gospodnjego? Gledaj, nogy tyh, ktori (~koji) pogrebli tvojego muža, sut pri dverah (~vratah), i iznesut tebe.
+10 I momentalno upadla pri jego nogah i oddala duha. A mladi ljudi (~junaki) vošli i našli ju mrtvu, i iznesli i pogrebli ju pri jej mužu.
+11 I veliky strah prišel na cělu crkvu i na vsih, ktori (~koji) to slyšali.
+12 A črěz (~prěz) ruky apostolov se dějalo mnogo znamenij i čudes v narodu. I vsi byli zajedno (~razom) v halji (~galeriji) Salomona.
+13 A iz drugyh nikto ne směl prilučiti se k njim, ale narod jih velmi (~mnogo) hvalil.
+14 I vse veče rastlo množstvo tyh, ktori (~koji) věrili v Gospoda, mužev i žen,
+15 tako da (~že) iznosili (~vynosili) boljnyh (~hvoryh) na ulice i kladli jih na posteljah i ložah, daby, kogda prijde Petr, jedino (~toliko) jego těnj (~sěnj) zakryla někogo iz njih i daby byli osvobodženi od svojih bolěznij (~hvorob).
+16 I sbiralo se takože množstvo iz okolnyh gradov (~měst[cs,sk]) do Jerusalema, prinoseči boljnyh (~hvoryh) i mučenyh od nečistyh duhov; i vsi byli uzdravjeni.
+17 Togda vstal najvysši kaplan i vsi, ktori (~koji) byli s njim (to jest sekta saducejev), i byli napolnjeni zavistju,
+18 i položili ruky na apostolov i dali jih v javno vezenje (~tjurmu[ru],zatvor[sr]).
+19 Ale angel Gospodnji v noči otvoril dveri (~vrata) vezenja (~tjurmy[ru],zatvora[sr]), izvedl jih i rěkl:
+20 Idite, stanite i govorite v svetilišču narodu vse slova togo života (~žitja).
+21 Kogda oni to uslyšali, vošli rano utrom v svetilišče i učili. A najvysši kaplan i ti, ktori (~koji) byli s njim, prišli i sozvali radu i vsih starějših synov Izraela, i poslali do vezenja (~tjurmy[ru],zatvora[sr]), daby jih privedli.
+22 Ale kogda služebniki prišli i otvorili vezenje (~tjurmu[ru],zatvor[sr]), ne našli jih, i vratili se i pověděli (~govorili),
+23 govoreči: Vezenje (~tjurmu[ru],zatvor[sr]) jesmo našli zakryto so vsakoju ostražnostju (~opreznošću[sr],ostorožnostju[ru]) i stražu stoječu prěd dverami (~vratami), ale kogda jesmo otvorili, nikogo vnutri jesmo ne našli.
+24 Kogda te slova uslyšali načelnik svetilišča i najvysši kaplani, ne znali, čto iz togo bude.
+25 Ale prišel někto i pověděl (~govoril) jim: Gledajte, muži, ktoryh (~kojih) jeste dali v vezenje (~tjurmu[ru],zatvor[sr]), sut v svetilišču, stojet i učet narod.
+26 Togda odšel načelnik so služebnikami i privedl jih bez nasilja, ibo (~zatože) se bojali naroda, daby ne byli kamenovani (~ubiti kamenjem).
+27 I kogda jih privedli, postavili jih prěd radoju, i najvysši kaplan jih pytal (~sprosil[ru]),
+28 govoreči: Strogo jesmo vam prikazali, dabyste ne učili v tom imenu, i gledajte, napolnili jeste Jerusalem vašeju naukoju i hčete (~iskate[bg]) privesti na nas krov togo člověka.
+29 A Petr i apostoli odgovorili (~odpověděli) i rěkli: Trěba veče slušati Boga než (~nego[jug],otkolkoto[bg]) ljudij.
+30 Bog naših otcev vozkresil Jesusa, ktorogo (~kojego) vy jeste ubili, pověsivši (~obesivši[sr]) na drěvo.
+31 Togo Bog Svojeju pravoju rukoju (~desnicoju) voznesl kako Kneza i Spasitelja (~Zbawiciela[pl]), daby dal Izraelu pokajanje i odpuščenje grěhov.
+32 I my jesmo svědki tyh slov, i Duh Svety, ktorogo (~kojego) Bog dal vsim, ktori (~koji) Jemu sut poslušni.
+33 Kogda to uslyšali, razgněvali se i myslili jih ubiti.
+34 Ale vstal v radě jedin farisej, imenem Gamalijel, učitelj zakona (~prawa[pl]), uvažany od vsego naroda, i prikazal na kratko izvesti ljudij von,
+35 i rěkl jim: Muži Izraelci, budte ostražni, čto imate učiniti s tymi ljudami.
+36 Ibo (~zatože) prěd tymi dnjami vstal Teodas, govoreči, da (~že) jest někto velik, i za njim pošlo okolo četyrista mužev. On byl ubity, i vsi, ktori (~koji) jemu věrili, byli razsějani i obratili se v ničto.
+37 Poslě njego vstal Judas Galilejec v dni sčitanja (~spisu[pl],popisa[sr]) naroda i odvlěkl narod za soboju. I on pogynul, i vsi, ktori (~koji) jemu poslušali, byli razsějani.
+38 I tutčas (~nyně) vam govorju: Odstupite od tyh ljudij i ostavite jih, ibo (~zatože) jestli ta rada ili (~abo) to dělo jest od ljudij, pogyne.
+39 Ale jestli jest od Boga, ne budete mogli to razrušiti, daby se ne okazalo (~javilo), da (~že) se protivite Bogu. I oni jemu poslušali.
+40 I sozvali apostolov, izbili jih i zabranili jim govoriti v imenu Jesusa, i pustili jih.
+41 I oni odhodili od rady i radovali se, da (~že) byli dostojni trpěti sramotu za ime Jesusa.
+42 I každy (~vsaky) denj ne prěstavali v svetilišču i po domah učiti i propovědati (~glasiti) Evangelje o Hristosu Jesusu.
 
 ## Razděl 6
 
-1 A v ove dni, kogda kolikost učenikov rastla, vozneslo se roptanje Grkov protiv Židam, ibo byly zanedbane vdovy jih v dostavjenju jedenjem.
-2 I tako ovi dvanadset zvali do sebe množstvo učenikov, rěkli: Ne jest pravo, by my ostavili slovo Božje i služili stolam.
-3 Izberite, brati, medžu soboju sedmi mužev, imějučih dobro svědočstvo, polnyh Duha Svetogo i mudrosti, ktore postavimo nad tym dělom.
-4 A my budemo o molitvy i poslušnost slova dbati.
-5 I podobalo se slovo vsemu množstvu. I izbrali Stepana, muža polnogo věry i Duha Svetogo, i Filipa, i Prohora, i Nikanora, i Timona, i Parmena, i Nikola, proselita iz Antiohije.
-6 Tyh postavili prěd Apostolami, ktori molivši se, položili na njih ruky.
-7 I rastlo slovo Božje, i množilo se velmi čislo učenikov v Jerusalemu; i veliko množstvo svečennikov bylo poslušno věrě.
-8 A Stepan, polny věry i sily, tvoril čudesa i velike znamenja medžu ljudami.
-9 I vstali něktori iz tyh, ktori byli iz synagogy, ktoru zovut synagogoju Libertincov i Kirenčanov, i Aleksandrijcev, i tyh, ktori byli iz Kilikije i Azije, i sporili se s Stepanom.
-10 No ne mogli protiv staviti se mudrosti i Duha, ktory iz njego govoril.
-11 Togda najeli mužev, ktori pověděli: My slyšali jego govorečego bogohulne slova protiv Mojzesa i protiv Boga.
-12 I vozbudili ljudij i starših, i učiteljev Zakona; i shvatili jego i privedli do rady.
-13 I postavili lživyh svědkov, ktori rěkli: Toj člověk ne prěstane govoriti bogohulnyh slov protiv togo svetogo města i zakona.
-14 Ibo jesmo slyšali jego govorečego: Toj Jesus Nazaretsky unišči to město i izměni zakony, ktore nam dal Mojzes.
-15 A vsi, sědeči v radě, vgleděvši se na njego, viděli lice jego kako lice angela.
+1 V te dni, kogda čislo učenikov rastlo, nastalo roptanje (~szemranie[pl]) Grekov protiv Jevrejev, ibo (~zatože) jih vdovy byli prězirane v službě každogo (~vsakogo) dnja.
+2 Togda dvanadset sozvali množstvo učenikov i rěkli: Ne jest pravedno, dabyhmo ostavili slovo Božje i služili pri stolah.
+3 Togda, brati, izberite iz vas sedm mužev dobrogo svědočstva, polnyh Duha Svetogo i mudrosti, ktoryh (~kojih) postavimo nad tym dělom.
+4 A my budemo postojanno (~stale[pl]) prěbyvati v molitvě i v službě slova.
+5 I to slovo bylo ugodno vsemu množstvu. I izbrali Stefana, muža polnogo věry i Duha Svetogo, i Filipa, i Prohora, i Nikanora, i Timona, i Parmena, i Nikolu, prozelita (~obraćenogo k židovskoj věrě) iz Antiohije.
+6 Tyh postavili prěd apostolami, i oni se pomolili i položili na njih ruky.
+7 I slovo Gospodnje rastlo, i čislo učenikov v Jerusalemu velmi (~mnogo) se množilo; i veliko množstvo kaplanov bylo poslušno věrě.
+8 A Stefan, polny milosti (~łaski[pl]) i sily, tvoril čudesa i velike znamenja v narodu.
+9 Togda vstali něktori iz synagogy, ktora (~koja) se nazyvaje synagoga Libertincev (~osvobodženyh), i Kirenejcev, i Aleksandrijcev, i tyh, ktori (~koji) byli iz Kilikije i Azije, i sporili so Stefanom.
+10 I ne mogli se protiviti mudrosti i Duhu, ktory (~koj) govoril.
+11 Togda podgovorili mužev, daby govorili, da (~že) jego slyšali govorečego bogohulne (~rouhavá[cs]) slova protiv Mojzesa i protiv Boga.
+12 I podgovorili narod i starějših i učenyh v Pismu, i priběgli, shvatili jego i privedli v radu,
+13 i postavili lživyh (~ložnyh[ru]) svědkov, ktori (~koji) govorili: Toj člověk ne prěstavaje govoriti slova protiv svetogo města i zakona (~prawa[pl]).
+14 Ibo (~zatože) jesmo slyšali jego govorečego, da (~že) toj Jesus Nazaretsky razruši to město i izměni obyčaje, ktore (~koje) nam prědal Mojzes.
+15 I vsi, ktori (~koji) sěděli v radě, pogledali na njego i viděli jego lice kako lice angela.
 
 ## Razděl 7
 
-1 Togdy rěkl vysši kaplan: A tako jest to?
-2 A on rěkl: Brati i otci, slušajte! Bog slavy pokazal se otcu našemu Abrahamu, kogdy byl v Mesopotamiji, prědže než byl v Haraně.
-3 I rěkl jemu: Izojdi iz zemje tvojej i od tvojej rodiny, i idi do zemje, ktoru ti pokažu.
-4 Togdy izševši iz zemje Haldejskoj, byl v Haraně, a odtud, kogdy umrl otec jego, prěnesl jego Bog do zemje toj, v ktoroj vy tutčas byvate.
-5 I ne dal jemu v njej naslědovanja i takože ne navet jednoj širokosti nogy, hot jemu ju oběčal dati v naslědovanju, i potomkom jego po njem, kogdy ješče ne iměl potomka.
-6 I govoril jemu tako Bog: Potomki tvoje budut čudžincami v čudžej zemji i budut v nevolji, i zlo jim bude črěz četyrista let.
-7 No toj narod, komu služiti budut, Ja budu sudil, rěkl Bog; a potom izojdut i služiti Mně budut na tom městu.
-8 I dal jemu zavět obrězanja; i tako Abraham splodil Izaka i obrězal jego dnja osmogo, a Izak Jakoba, a Jakob dvanadseti patriarhov.
-9 A patriarhi nenaviděli Josefa, prodali jego do Egipta; no Bog byl s njim.
-10 I izrval jego iz vsih jego morjenja, a dal jemu lasku i mudrost prěd Faraonom, kraljem Egiptskym, ktory postavil jego načelnikom nad Egiptom i nad vsim domom svojem.
-11 Potom prišel glad na cělu zemju Egiptsku i Kanaanejsku, i veliko morjenje, i ne nahodili jedenja otci naši.
-12 A kogdy uslyšal Jakob, da žita byli v Egiptu, poslal otcev naših prvy raz.
-13 A za vtorym razom Josefa brati jego poznali i poznal Faraon izvodženje (~genezu) Josefa.
-14 Togda Josef, prizval otca svojego Jakoba i cělu svoju rodinu sedmdeseti peti duš.
-15 I stupil Jakob do Egipta, i tam umrl on i otci naši.
-16 I prěnesli se do Sihema, i položili v grob, ktory kupil Abraham za pěnezy u synov Hemora, otca Sihema.
-17 A kogda se približil čas oběčanja, o ktorom prisegal Bog Abrahamu, rastl narod i razmnožil se v Egiptu.
-18 Až nastal iny kralj, ktory ne znal Josefa.
-19 On hytrym sposobom gnetl naš narod i mučil naših otcev tako, by iměli opuščati děti svoje, by ne žili i ne uveličalo se pleme.
-20 V to vrěme rodil se Mojzes, i byl prěkrasny prěd Bogom. On byl tri měseče hranjeny v domu otca jego.
-21 A kogda jego opuščeno, vzela jego dočera Faraona i vozpitala jego kako syna.
-22 I naučil se Mojzes cěloj egiptskoj mudrosti, i byl silny v besědah i dělah.
-23 A kogda jemu bylo četyrideset lět, htěl, aby navědil (~posětil) bratov svojih, synov Israelskyh.
-24 I viděl jedinogo maltretovanogo, stal v jego obraně i odmstil maltretovanogo, ktory stradal nepravo, ubivši Egipčanina.
-25 Dumal sobě, da brati jego razumějut, da Bog črěz njego da jim izbavjenje, no oni togo ne razuměli.
-26 A na drugy denj pokazal se jim, kogda se so soboju bili, i podgovoril jih k pokoju: Bratami jeste! Začto krivdite jedin drugogo?
-27 Jedin že, ktory krivdi bližnjego, izpihal jego: Kto te postavil knezem i sudjeju nad nami?
-28 Či mene hčeš ubiti, kako včera jesi ubil Egipčanina?
-29 I utekl Mojzes pri slyšanju tyh slov i byl čudžincem na Madjanskoj zemji, kde splodil dvoh synov.
-30 A kogda se izpolnili četyrideset lět, izjavil jemu se na pustynji gory Sinaj Angel Gospodnji v plamenju ognja v kustu.
-31 A Mojzes viděvši to, divil se tomu viděnju; a kogdy pristupil, aby na to pogledati, objavil se jemu glas Gospodnji:
-32 Ja Jesm Bog otcev tvojih, Bog Abrahama, Bog Isaaka i Bog Jakoba. A Mojzes, zadržavši, ne směl se pogledati.
-33 I rěkl jemu Gospodin: Razděvaj obuv s nog tvojih, ibo město, na ktorom stojiš, jest zemja sveta.
-34 Jesm viděl stradanja naroda Mojego, ktory jest v Egiptu, i Jesm slyšal vozdyhanje jego, i Jesm sošel, dabyh jego izbavil; nyně pojdi, izšlju tebe do Egipta.
-35 Togo Mojzesa, ktorogo se odrěkali: Kto tebe postavil knezem i sudjeju? Togo Bog poslal knezem i izbaviteljem črěz ruky Angela, ktory se jemu ukazal v kustu.
-36 I on jih izvedl, tvoril čudesa i znamenja na zemji Egiptskoj i na morju Črvenom, i na pustynji, črěz četyrideset lět.
-37 To jest Mojzes, ktory rěkl synam Izraelskym: Proroka vam vozdvigne Gospod, Bog vaš, iz bratov vaših, kako mene, Jego budete slušati;
-38 To jest, ktory byl v gromadženju na pustynji s Angelom, ktory govoril jemu na gorě Sinaj, i s otcami našimi, ktory prijel žive slovesa, aby jih nam podal.
-39 Ktoromu ne htěli byti poslušni otci naši, no jego odkydnuli i obratili se srdcami svojimi do Egipta.
-40 Govorili Aaronu: Sdělaj nam bogov, ktori by šli prěd nami; Ibo ne znamo, čto se stalo s Mojzesom, ktory nas izvedl iz zemje Egiptskoj.
-41 I sdělali v ove dni tele i prinosili žrtvu tomu idolu, i veselili se v dělah ruk svojih;
-42 I odvratil se Bog i prědal jih, aby služili vojsku nebeskomu, kako jest napisano v knigah proročskyh: Či jeste prinosili Mně podarky i ine žrtvy na pustynji črěz četyrideset lět, dome Izraelsky?
-43 Jeste prijeli šator Moloha i nebesno tělo boga vašego Remfana. Ti obrazy, ktore jeste sobě stvorili, aby se jim klanjati; za to Ja vas izgonu za Babylon.
-44 Šator svědočstva iměli otci naši na pustynji, kako Bog jim kazal, ibo pověděl Mojzesu, aby jego stvoril po obrazu, ktory viděl.
-45 Otci naši ju vnesli s Josuem tam, kde byla zemja poganov, ktoryh Bog izgnal od obličja otcev naših, do dnjev Davida;
-46 Toj našel milost prěd licem Božjim i prosil, da najde žilišče Bogu Jakoba.
-47 A Salomon Jemu postavil dom.
-48 No Najvysši ne prěbyva v svetiliščah rukami tvorjenyh, kako prorok skazal:
-49 Nebesa sut tronom Mojim, a zemja podnožje nog Mojih. Kaky dom Mně sbudujete, govori Gospodin, ili ktoro jest město pokoja Mojego?
-50 Či ruka Moja ne učinila vse to?
-51 Tvrde zatylky! Ljudi s neobrězanym srdcem i ušami! Vy se vsegda protivite Svetomu Duhu, kako otci vaši, tako i vy.
-52 Kogo iz prorokov ne gonili otci vaši? I ubili tyh, ktori glasili o prihodu Spravědlivogo, ktorogo nyně jeste se stali izdajnikami i ubijcami?
-53 Jeste prijeli zakon črěz Angelov, a jeste jego ne strěgli.
-54 Togda poslušali to, srdili se v srdcah svojih i skripěli na njego zubami.
-55 A on byl polny Svetogo Duha, spěšno gleděl v nebo, viděl slavu Božju i Jesusa stoječego po pravici Božjej.
-56 I rěkl: "Gledajte, vidžu nebesa otvorjene i Syna člověčskogo stoječego po pravici Božjej."
-57 A oni kriknuli glasnym glasom, držali uši svoje i kydnuli se na njego v jednosti.
-58 I gonili jego za grad, kamenovali; a svědki položili oděži svoje pri nogah junaka, ktorogo zvali Saulom.
-59 I kamenovali Stepana, ktory se molil i rěkl: "Gospodine Jesus, prijmi duha mojego!"
-60 A kleknul na kolěnah, kazal glasnym glasom: "Gospodine, ne sčisli jim togo za grěh!" A to rěkuči, zasnul.
+1 Togda rěkl najvysši kaplan: Či (~li) jest to tako?
+2 A on rěkl: Muži brati i otci, slušajte: Bog slavy javil se našemu otcu Abrahamu, kogda byl v Mesopotamiji, prěd tym, kako prěbyval v Haranu,
+3 i rěkl jemu: Izojdi iz tvojej zemje i od tvojego roda i prijdi v zemju, ktoru (~koju) ti pokažu.
+4 Togda izšel iz zemje Haldejcev i žil v Haranu. I odtud, poslě togo, kako umrl jego otec, Bog jego prěselil v tu zemju, v ktoroj (~kojoj) vy tutčas (~nyně) živete.
+5 I ne dal jemu v njej naslědstva, ni města, kde by postavil nogu; ale oběčal dati ju jemu v iměnje i jego potomstvu poslě njego, kogda ješče ne iměl syna.
+6 A Bog jemu rěkl tako: Jego potomstvo bude čudžincem (~tudžincem) v čudžej (~tudžej) zemji, i učinet jih rabami (~slugami) i budut zlo s njimi postupati četyrista lět (~godov).
+7 A narod, komu budut služiti, Ja budu suditi, rěkl Gospod, i potom (~poslě) izojdut i budut Mi služiti na tom městu.
+8 I dal jemu zavět obrězanja. I tako rodil Isaaka i obrězal jego v osmy denj, i Isaak Jakoba, i Jakob dvanadset patriarhov.
+9 I patriarhi iz zavisti prodali Josefa v Egipt. Ale Bog byl s njim
+10 i izbavil (~spasl) jego od vsih jego stradanij, i dal jemu milost (~łaskę[pl]) i mudrost prěd faraonom, kraljem Egipta, i on jego postavil upraviteljem (~zarządcą[pl]) nad Egiptom i nad vsim svojim domom.
+11 Togda prišel glad na cělu zemju Egipta i Kanaana i velika běda, i naši otci ne nahodili jedla.
+12 A kogda Jakob uslyšal, da (~že) v Egiptu jest žito, poslal tam naših otcev prvy raz.
+13 I v drugy raz Josef dal se poznati svojim bratam, i faraon uznal o jego rodu.
+14 Togda Josef poslal i prizval svojego otca Jakoba i ves (~cěly) svoj rod, sedmdeset pet duš.
+15 I Jakob sošel v Egipt, i umrl on i naši otci.
+16 I byli prěneseni v Sihem i položeni v grob, ktory (~koj) Abraham kupil za srěbro od synov Hemora, syna Sihema.
+17 A kogda se približalo vrěme oběčanja, ktoro (~koje) Bog dal Abrahamu, narod rastl i množil se v Egiptu,
+18 až vstal v Egiptu drugy kralj, ktory (~koj) ne znal Josefa.
+19 On hytro (~lukavo) postupal s našim rodom i mučil naših otcev, daby izkydali (~izmetali[bg],izbacivali[srbcr], wyrzucali[pl]) svoje děti, daby ne ostali živi.
+20 V to vrěme se narodil Mojzes i byl ugodny Bogu. On byl tri měsece hranjeny v domu svojego otca.
+21 A kogda byl izkydnuty (~izmetnat[bg],izbačen[srbcr], wyrzucony[pl]), vzela jego dočera faraona i vozpitala (~wychowała[pl]) jego sobě kako syna.
+22 I Mojzes byl naučeny vsej mudrosti Egipčanov i byl silny v slovah i v svojih dělah.
+23 A kogda jemu izpolnilo se četyrideset lět (~godov), prišlo mu na srdce, daby posětil (~odwiedził[pl],navštívil[cs]) svojih bratov, synov Izraela.
+24 I kogda uviděl jednogo, komu se dějala krivda (~nespravědlivost), zaščitil (~obronił[pl]) jego i odmstil (~osvetil se[sr]) za togo, kto (~koj) trpěl krivdu (~nespravědlivost), i ubil Egipčanina.
+25 I myslil, da (~že) brati razuměli, da (~že) jim Bog črěz (~prěz) jego ruku davaje spasenje; ale oni ne razuměli.
+26 A na drugy denj javil se jim, kogda se sporili, i htěl (~iskal[bg]) jih pomiriti, govoreči: Muži, vy jeste brati; čemu činite krivdu (~nespravědlivost) jedin drugomu?
+27 Ale toj, ktory (~koj) činil krivdu (~nespravědlivost) bližnjemu, odkydnul (~odmetnul[bg],odbacil[srbcr], odrzucil[pl]) jego, govoreči: Kto (~koj) tebe postavil knezem i sudjeju nad nami?
+28 Či (~li) hčeš (~iskaš[bg]) i mene ubiti, kako jesi včera (~juče[srbcr]) ubil Egipčanina?
+29 Pri tom slovu Mojzes utekl i stal se čudžincem (~tudžincem) v zemji Madian, kde se jemu narodili dva syni.
+30 I kogda se izpolnilo četyrideset lět (~godov), javil se jemu na pustynji gory Sinaj angel v ognjenom plamenju kusta.
+31 A Mojzes, kogda to uviděl, divil se viděnju. I kogda se približil, daby pogledal, prišel k njemu glas Gospodnji, govoreči:
+32 Ja jesm Bog tvojih otcev, Bog Abrahama i Bog Isaaka i Bog Jakoba. A Mojzes se zatresl i ne směl pogledati.
+33 I rěkl jemu Gospod: Razvezi obuv (~sandaly) na tvojih nogah, ibo (~zatože) město, na ktorom (~kojem) stojiš, jest sveta zemja.
+34 Viděl jesm, viděl jesm stradanje Mojego naroda, ktory (~koj) jest v Egiptu, i slyšal jesm jih vozdyhanje, i sošel jesm, dabyh jih osvobodil. I tutčas (~nyně) prijdi, pošlju tebe v Egipt.
+35 Togo Mojzesa, ktorogo (~kojego) se odrěkli, govoreči: Kto (~koj) tebe postavil knezem i sudjeju? togo Bog poslal kako kneza i izbavitelja (~vysvoboditele[cs]) rukoju angela, ktory (~koj) se jemu javil v kustu.
+36 On jih izvedl i tvoril čudesa i znamenja v zemji Egipta i na Črvenom morju i na pustynji četyrideset lět (~godov).
+37 To jest toj Mojzes, ktory (~koj) rěkl synam Izraela: Proroka vam vozdvigne (~podnime) Bog iz vaših bratov, kako mene; Jego budete slušati.
+38 To jest toj, ktory (~koj) byl v sobranju na pustynji s angelom, ktory (~koj) jemu govoril na gorě Sinaj, i s našimi otcami; ktory (~koj) prijel slova života (~žitja), daby je nam dal.
+39 Jemu ne htěli (~iskali[bg]) byti poslušni naši otci, ale jego odkydnuli (~odmetnuli[bg],odbacili[srbcr], odrzucili[pl]) i obratili se svojimi srdcami k Egiptu,
+40 govoreči k Aaronu: Učini nam bogov, ktori (~koji) by šli prěd nami; ibo (~zatože) ne znajemo, čto se stalo s tym Mojzesom, ktory (~koj) nas izvedl iz zemje Egipta.
+41 I v te dni učinili tele (~telec[ru]) i prinesli žrtvu idolu i radovali se dělam svojih ruk.
+42 Ale Bog se odvratil i prědal jih, daby služili vojsku nebeskomu, kako jest napisano v knigě prorokov: Či (~li) jeste Mi prinosili žrtvy i dary četyrideset lět (~godov) na pustynji, dome Izraela?
+43 I jeste nosili šator Moloha i zvězdu vašego boga Remfana, obrazy, ktore (~koje) jeste učinili, dabyste se jim klanjali. I prěselju vas za Babylon.
+44 Šator svědočstva byl s našimi otcami na pustynji, kako jim ustanovil Bog, govoreči k Mojzesu, daby jego učinil po obrazu, ktory (~koj) viděl.
+45 I naši otci jego prijeli i vnesli (~uneli[sr]) s Jozuem v zemju poganov, ktoryh (~kojih) Bog izgnal prěd licem naših otcev, až do dnjev Davida,
+46 ktory (~koj) našel milost (~łaskę[pl]) prěd Bogom i prosil, daby mogl najdti žilišče za Boga Jakoba.
+47 A Salomon postavil Jemu dom.
+48 Ale Najvysši ne žive v hramah, učinjenyh rukami, kako govori prorok:
+49 Nebo jest Moj tron, a zemja podnožje (~opora) Mojih nog. Kaky dom Mi postavite, govori Gospod, ili (~abo) kako jest město Mojego odpočinka (~otdyha[ru])?
+50 Či (~li) ne Moja ruka učinila vse to?
+51 Ljudi tvrdoj šije i neobrězani v srdcah i ušah, vy se vsegda (~vždy[zap]) protivite Duhu Svetomu; kako vaši otci, tako i vy.
+52 Kogo (~kojego) iz prorokov ne prěslědovali vaši otci? I ubili tyh, ktori (~koji) prědpovědali (~prorokovali) prihod (~dolazak[sr]) Pravednogo, ktorogo (~kojego) vy tutčas (~nyně) jeste prědali i ubili,
+53 vy, ktori (~koji) jeste prijeli zakon (~prawo[pl]) po ustanovjenju angelov, a ne jeste jego shranili.
+54 A kogda to uslyšali, razgněvali se v svojih srdcah i skripěli na njego zubami.
+55 Ale on, polny Duha Svetogo, gleděl na nebo i uviděl slavu Božju i Jesusa stoječego po pravici (~desnici) Božjej,
+56 i rěkl: Gledajte, vidžu odkryte nebesa i Syna Člověčskogo stoječego po pravici (~desnici) Božjej.
+57 Togda oni kriknuli silnym glasom, zakryli svoje uši i soglasno kydnuli se (~metnuli se[bg],bacili se[srbcr], rzucili się[pl]) na njego.
+58 I izkydnuli (~izmetnuli[bg],izbacili[srbcr], wyrzucili[pl]) jego von iz grada (~města[cs,sk]) i kamenovali (~ubivali kamenjem). A svědki položili svoje odědže (~oblekla[bg]) pri nogah mladogo člověka (~junaka), ktory (~koj) se nazyval Saul.
+59 I kamenovali (~ubivali kamenjem) Stefana, ktory (~koj) prizyval Boga i govoril: Gospodine Jesuse, prijmi moj duh.
+60 I kleknul na kolěna i kriknul silnym glasom: Gospodine, ne sčitaj (~ne pripisuj) jim togo grěha. I kogda to rěkl, zasnul (~usnul) v Gospodu.
 
 ## Razděl 8
 
-1 A Saul dopustil ubitje jego. I vozneslo se ovogo dnja veliko gonjenje na crkov, ktora byla v Jerusalemu, i razběgli se vsi po krajah zemje Judejskoj i Samarije, kromě Apostolov.
-2 I pogrebli Stepana muži nabožnu i učinili nad njim veliky plač.
-3 A Saul niščil crkov, vhodeči v domy i iztegnul mužev i žen, podaval jih do vezenja.
-4 A ti, ktori razběgli, hodili i govorili slovo Božje.
-5 No Filip pošel do grada glavnogo Samarije i govoril jim o Hristosu.
-6 A narod iměl jednodušny respekt do togo, čto Filip govoril, slušajuči i videči čudesa, ktore dělal.
-7 Zato duhy nečiste od mnogyh tyh, ktori je iměli, glasnym glasom izhodili. A mnogo vozduhom porušenyh i hromyh byli uzdravjeni.
-8 I stala se radost velika v ovom gradu.
-9 A něktory muž, imenem Simon, ktory prěd tym v ovom gradu čaroval i narod Samarije provedl v blud, povědajuči, da jest někym velikym.
-10 Jego považali vsi od najmenšego až do največšego i rěkli: To jest ova velika moč Božja.
-11 A považali jego, da od nemalogo časa jih mamil (~obmanyval) čarami svojimi.
-12 A kogda pověrili Filipu, ktory glasil Kraljevstvo Božje i ime Jesusa Hristosa, krestili se muži i ženy.
-13 Togdy i sam Simon pověril, a pokrestivši se, ne odhodil od Filipa. Videči čudesa i moči velike, ktore se děli, divil se.
-14 A kogda Apostoli, ktori byli v Jerusalemu, uslyšali, da Samarija prijela slovo Božje, poslali do njih Petra i Joana.
-15 Kogda prišli, molili se za njimi, aby prijeli Duha Svetogo.
-16 (Duh ješče na nijednogo iz njih ne stupil; toliko kreščeni byli v ime Gospodina Jesusa.)
-17 Togda vkladali na njih ruky, i oni prijeli Duha Svetogo.
-18 A kogdy Simon viděl, da črěz vkladanje ruk Apostolov možna polučiti Duha Svetogo, prinesl jim pěnezy.
-19 Kazal: Dajte i mně tu moč, daby jestli na kogo-nebud vložu ruky, prijel Duha Svetogo.
-20 I rěkl jemu Petr: Pěneze tvoje nehaj s toboju pogynut, da mysliš, da dar božji može byti kupjeny za pěnezy.
-21 Ne imaješ v toj věči česti, ibo srdce tvoje ne jest prosto prěd licem Božjim.
-22 Itak pokajaj se iz svojej zlosti, i prosi Boga; može byti odpuščeny tvoj zamysl srdca.
-23 Ibo vidžu, čto ty jesi v gorkosti i v zlosti.
-24 Odgovoril togda Simon: Molite se vy za mnoju prěd Gospodinom, daby na mene ničto ne prišlo iz tyh věčij, ktore jeste rěkli.
-25 A tako oni objavivši i pověděvši slovo Gospodina, vratili do Jerusalema i v mnogyh selah Samaritanskyh Evangelje objavili.
-26 No Angel Gospodina rěkl Filipu: Vstani, i idi k poldnju na stežku, ktora od Jerusalema ide k Gazě, ktora jest pusta.
-27 A on vstal i pošel. A gledaj, muž iz Etiopiji, upravitelj kralice Kandaces, ktory rukovodi vse jej skarby, prišel do Jerusalema, daby se molil;
-28 I vračal, sědeči na vozu svojem, i čital proroka Izaju.
-29 I rěkl Duh Filipu: Pristupi, i podključaj se tomu vozu.
-30 A priběgl Filip, uslyšal jego čitajučego proroka Izaju i rěkl: Razuměješ li, čto čitaš?
-31 I on rěkl: "Kako že mogu razuměti, jestli by mně nikto ne objasnil?" I prosil Filipa, daby vzel i sěděl s njim.
-32 A město ovogo Pisma, ktoro čital, bylo: "Kako ovca do ubitja byl On vedeny, i kako baranok němy jest prěd tym, ktory jego striže, tako On ne otvoril ust Svojih;
-33 V uniženju Jego sud Jego sovršil se. A rod Jego kto opiše? Ibo zabirany byl iz zemje život Jego."
-34 A odgovoril muž Filipu: "Prošu tebe, o kom to Prorok govori? Sam o sobě, ili o kom inom?"
-35 Togda otvorivši Filip usta svoje, a počevši od togo Pisma, pověděl jemu o Jesusu.
-36 A kako jehali po stežkě, prijehali k jednoj vodě. Togda rěkl muž: "Gledaj, voda! Čto na prěponě (~ prěškodě), daby ja ne iměl byti kreščeny?"
-37 I rěkl Filip: "Jestli věriš iz cělogo srdca, volno tobě." A on odgovoril: "Věrju, da Jesus Hristos jest Syn Božji."
-38 I kazal stanuti vozu; i vstupili oba v vodu, Filip i muž, i pokrestil jego.
-39 A kako izstupili iz vody, shvatil Filipa Duh Gospodnji, i ne viděl jego veče muž, no jehal po svojej stežkě, radujuči se.
-40 A Filip byl najdeny v Azotu, a hodeči kazal Evangelje po vsih gradah, poka prišel do Kesarije.
+1 A Saul byl soglasny s jego ubijstvom. I v toj denj nastalo veliko prěslědovanje crkvy v Jerusalemu, i vsi se razsějali po krajinah Judeje i Samarije, kromě apostolov.
+2 A nabožni (~pobožni) muži pogrebli Stefana i učinili nad njim veliky plač.
+3 A Saul niščil crkvu, vhodeči v domy, tegnul mužev i žen i prědaval jih v vezenje (~tjurmu[ru],zatvor[sr]).
+4 Togda ti, ktori (~koji) byli razsějani, prohodili krajinu i propovědali (~glasili) slovo Božje.
+5 A Filip sošel v grad (~město[cs,sk]) Samarije i propovědal (~glasil) jim Hristosa.
+6 I tolpy (~množstva ljudij) soglasno slušali to, čto Filip govoril, kogda slyšali i viděli znamenja, ktore (~koje) tvoril.
+7 Ibo (~zatože) iz mnogyh, ktori (~koji) iměli nečistyh duhov, oni izhodili s velikym krikom (~vikom[bg]), i mnogi paralizovani i hromi byli uzdravjeni.
+8 Togda nastala velika radost v tom gradu (~městu[cs,sk]).
+9 A byl jedin muž, imenem Simon, ktory (~koj) prvo v tom gradu (~městu[cs,sk]) tvoril čary (~magiju) i obmanyval narod Samarije, govoreči, da (~že) jest někto veliky.
+10 Jego slušali vsi od najmenšego až do največšego, govoreči: To jest sila Božja, ktora (~koja) se nazyvaje velika.
+11 I slušali jego, ibo (~zatože) jih dolgo vrěme obmanyval svojimi čarami (~magijeju).
+12 Ale kogda uvěrili Filipu, ktory (~koj) propovědal (~glasil) Evangelje o Kraljevstvu Božjem i o imenu Jesusa Hristosa, krestili se muži i ženy.
+13 Togda i sam Simon uvěril, i kogda byl kreščeny, držal se Filipa. I kogda viděl znamenja i velike čudesa, ktore (~koje) se dějali, udivjal se i čudil se.
+14 A kogda apostoli, ktori (~koji) byli v Jerusalemu, uslyšali, da (~že) Samarija prijela slovo Božje, poslali k njim Petra i Joana.
+15 Oni, kogda prišli, pomolili se za njih, daby prijeli Duha Svetogo,
+16 ibo (~zatože) ješče ne sošel na nikogo iz njih, ale byli jedino (~toliko) kreščeni v imenu Gospoda Jesusa.
+17 Togda kladli ruky na njih, i oni prijmali Duha Svetogo.
+18 A kogda Simon uviděl, da (~že) se črěz (~prěz) položenje ruk apostolov davaje Duh Svety, prinesl jim pěnezy (~monety)
+19 i rěkl: Dajte i mně tu vlast, daby každy (~vsaky), na kogo (~kojego) položu ruky, prijel Duha Svetogo. A Petr jemu rěkl:
+20 Tvoje pěnezy (~monety) nehaj pogynut s toboju, ibo (~zatože) jesi myslil, da (~že) dar Božji možno kupiti za pěnezy (~monety).
+21 Ne imaš česti ni žrěbija (~losu[pl],žreba[bg]) v toj věči, ibo (~zatože) tvoje srdce ne jest pravo prěd Bogom.
+22 Togda se pokajaj iz toj tvojej zlosti i moli Boga, može byti, bude tobě odpuščena ta myslj tvojego srdca.
+23 Ibo (~zatože) vidžu, da (~že) jesi v žolči gorkosti i v okovah nepravdy.
+24 A Simon odgovoril (~odpověděl) i rěkl: Molite se vy za mene k Gospodu, daby ničto iz togo, čto jeste rěkli, ne prišlo na mene.
+25 A oni, kogda svědčili i govorili slovo Gospodnje, vratili se do Jerusalema i v mnogyh krajinah Samaritanov propovědali (~glasili) Evangelje.
+26 A angel Gospodnji rěkl Filipu: Vstani i idi okolo poludnja (~podne[sr]), na put (~stežku), ktora (~koja) shodi od Jerusalema do Gazy; ta jest pusta.
+27 I on vstal i odšel. I gledaj, jedin muž iz Etiopije, eunuh, velmoža Kandaky, carice Etiopije, ktory (~koj) byl nad vsimi jej skarbami, prišel v Jerusalem pokloniti se Bogu.
+28 I vračal (~vraćal[sr],vozvraščal[ru]) se, sědeči na svojem vozu (~kolesnicě), i čital proroka Izaju.
+29 A Duh rěkl Filipu: Idi i približi se k tomu vozu (~kolesnicě).
+30 I Filip priběgl i slyšal jego, kako čita proroka Izaju, i rěkl: Či (~li) razuměješ, čto čitaješ?
+31 A on rěkl: Kako mogu, jestli mi někto ne objasni? I prosil Filipa, daby vstupil na voz (~kolesnicu) i sěděl s njim.
+32 A město Pisma, ktoro (~koje) čital, bylo to: Kako ovca na smrt byl vedeny (~vodženy), i kako baranok (~jagnje) prěd tym, kto (~koj) jego striže, molči, tako On ne otvoril Svojih ust.
+33 V Jego uniženju (~poniženju) Jego sud byl vzety. Jego rod kto (~koj) razkaže? Ibo (~zatože) Jego život (~žitje) bude vzety od zemje.
+34 A eunuh odgovoril (~odpověděl) Filipu i rěkl: Prošu tebe, o kom (~kojem) to govori prorok? O sobě ili (~abo) o někom drugom?
+35 A Filip otvoril svoje usta i, počinajuči (~načinajuči) od togo Pisma, propovědal (~glasil) jemu Evangelje o Jesusu.
+36 I kogda šli po puti (~stežkě), prišli k někakoj vodě, i eunuh rěkl: Gledaj, voda; čto mi zabranjaje byti kreščenym?
+37 A Filip rěkl: Jestli věriš iz cělogo srdca, možno. A on odgovoril (~odpověděl) i rěkl: Věrju, da (~že) Jesus Hristos jest Syn Božji.
+38 I prikazal zastaviti (~ostanoviti[ru],zaustaviti[sr]) voz (~kolesnicu), i oba sošli v vodu, Filip i eunuh, i on jego krestil.
+39 A kogda vyšli (~izšli) iz vody, Duh Gospodnji vzel Filipa, i eunuh jego uže (~veče) ne viděl. A šel svojim putem (~svojeju stežkoju) i radoval se.
+40 A Filip byl najdeny v Azotu i, prohodeči, propovědal (~glasil) Evangelje vsim gradam (~městam[cs,sk]), poka (~dok[jug],dokato[bg]) ne prišel do Cezarije.
 
 ## Razděl 9
 
-1 A Saul, dyhaje grozboju i ubijstvom protiv učenikov Gospodina, prišel do najvysšego kaplana.
-2 I prosil jego o pisma do Damaska do synagog, daby jestli tam našel tyh privržencev novoj stežky, mužev ili žen, daby jih svezanyh privedl do Jerusalema.
-3 I kogdy jehal, stalo se, kogda se približal do Damaska, da skoro osvětilo jego světlo s neba.
-4 I padl na zemju, uslyšal glas do njego govoreči: Saule! Saule! čemu Mně goniš?
-5 Togdy rěkl: Kto Ty jesi, Gospodine? A Gospod rěkl: Ja Jesm Jesus, kogo ty goniš.
-6 A Saul držeči bojal se, rěkl: Gospodine! čto hčeš, dabyh ja učinil? A Gospodin odgovoril jemu: Vstani, a idi do grada, a tam tobě kažut, čto bys iměl činiti.
-7 A muži, ktori s njim byli na putovanju, stali, divili se; glas toliko slyšali, no nikogo ne viděli.
-8 I vstal Saul iz zemje, a otvorivši oči svoje, nikogo ne viděl. Togdy vzeli jego za ruku; vedli go do Damaska,
-9 Črěz tri dni ne viděl, i ne jel i ne pil.
-10 A byl něktory učenik v Damasku, imenem Ananijas; i rěkl Gospodin jemu v viděnju: Ananijase! A on rěkl: Tu jesm, Gospodine!
-11 A Gospod rěkl jemu: Vstani, i idi na ulicu, ktoru zovut prostu, a zapytaj v domu Judy o Saulě imenem iz Tasa; ibo on se moli.
-12 I viděl v viděnju muža, imenem Ananijas, vhodečego i ruku na njego kladučego, daby snova viděl.
-13 I odpověděl Ananijas: Gospodine! Jesm slyšal od mnogyh o tom mužu, kako mnogo zlogo činil svetym tvojim v Jerusalemu.
-14 I tu ima možnost od najvysših kaplanov, daby vezal vsih pozyvajučih ime tvoje.
-15 I rěkl jemu Gospodin: Idi, ibo on jest mně izbranym instrumentom, daby nosil ime moje prěd poganami i kraljami, i prěd synami Izraelskymi.
-16 Ibo Ja jemu pokažu, koliko jemu bude trěba stradati za Moje ime.
-17 Pošel Ananijas i vstupil do ovogo doma, i kladl na njego ruky, rěkl: Saule, brate! Gospodin poslal mene, Jesus, ktory se tobě pokazal na stežkě, po ktoroj jedeš, daby jesi snova viděl, i byl napolnjeny Svetym Duhom.
-18 I naglo spadli s očij jego kako lusky i skoro snova viděl, i vstal, i stal kreščeny.
-19 I vzel jedenje, silil se. I byl Saul s učenikami, ktori byli v Damasku, několiko dnjev.
-20 I skoro glasil v synagogah o Hristosu, da On Jest Synom Božjim.
-21 I divili se vsi, ktori jego slyšali, i govorili: Či to ne jest on, ktory prěslědoval v Jerusalemu tyh, ktori pozyvali ime Togo? I tu prišel, daby jih svezal i vedl do vysokyh svečennikov?
-22 A Saul tym veče izstupil i zaměšal Židov, ktori žili v Damasku, dokazyvajuči, da Toj Jest Hristos.
-23 A kogda prěšlo nemalo dnjev, izdumali Židi medžu soboju, daby jego ubili.
-24 No se osvědomil Saul o planah jih. čuvali tož pri vratah vo dnje i v noči, daby jego ubili.
-25 A učeniki vzeli jego v noči, spustili jego po šnuru na stěnah grada v košu.
-26 A kogda prišel Saul do Jerusalema, htěl podključati se učenikam; no se jego vsi bojali, ne věreči, daby byl tož učenikom Jesusa.
-27 No Barnabas vzel jego, privedl jego Apostolam i pověděl jim, kako na stežkě viděl Gospodina, da govoril jemu, i kako v Damasku bezstrašno govoril vo imenu Jesusa.
-28 I žil s njimi v Jerusalemu.
-29 A bezstrašno govoril vo imenu Gospoda Jesusa, govoril i prěpiral (~ sporil)se s Grkami; a oni se starali, kako by jego ubili.
-30 O čem osvědomili se brati, provodili jego do Cezarije i odslali jego do Tarsa.
-31 I tako crkvi po vsej Judejskoj zemji i Galileji i Samariji iměli pokoj, budovali se i hodili v strahu Gospodina, i črěz utěšenje Svetogo Duha razmnožili se.
-32 I stalo se, da kogda Petr navědžal (~posěčal) vsih, prišel tož do svetyh, ktori žili v Liddě.
-33 Tam že našel člověka něktorogo, imenom Eneas, od osm let na ložu ležečego, ktory byl vozduhom poraženy.
-34 I rěkl jemu Petr: Enease, uzdravja tebe Jesus Hristos; vstani že i posteli sobě. I skoro vstal.
-35 I viděli jego vsi, ktori žili v Liddě i v Saroně, ktori se odvratili k Gospodinu.
-36 A byla v Joppu něktora učenica imenom Tabita, čto znači po grečsku Dorkas; ta byla polna dobryh dělov i milostynej, ktore činila.
-37 I stalo se da v ove dni, ona hvorěla (~ bolěla) i umrla; Umyli ju i položili na salě.
-38 A ibo Lidda byla blizko Joppy, učeniki uslyšali, da tam jest Petr, poslali k njemu dvoh mužev, proseči jego, aby se ne kolěbal prijdti do njih.
-39 Togdy vstal Petr, šel s njimi; a ibo prišel, provodili jego do saly i obstupili jego vse vdovy, plačuče i ukazyvajuče suknje i plašče, ktore jim Dorkas dělala, kogda byla s njimi.
-40 A Petr iyslal vsih von, kleknul na kolěnah i molil se, a obrativši se k ovomu tělu, rěkl: Tabito, vstani! a ona otvorila oči svoje i uzrěvša Petra, usědla.
-41 A on podavši jej ruku, vozdvignul ju, a kazal do sebe svetyh i vdov, postavil ju prěd njimi živoju.
-42 I proslavilo se to po vsej Joppě, i mnogo jih uvěrilo v Gospodina.
-43 I stalo se, da črěz mnogo dnjev ostal Petr v Joppě u někakogo Simona, kožuhara.
+1 A Saul, ješče dyšuči grozboju (~pretnjom[sr]) i ubijstvom protiv učenikov Gospodnjih, prišel k najvysšemu kaplanu
+2 i prosil od njego pisma do Damaska k synagogam, daby, jestli tam najde někogo togo puti (~stežky), mužev ili (~abo) žen, privedl jih svezanyh do Jerusalema.
+3 I kogda šel i približal se k Damasku, stalo se, da (~že) jego naglo (~iznenada[sr],vnezapno[ru]) osvětilo (~obasjalo[sr]) světlo iz neba.
+4 I upadl na zemju i uslyšal glas, ktory (~koj) jemu govoril: Saule, Saule, čemu Mene prěslěduješ?
+5 A on rěkl: Kto (~koj) jesi, Gospodine? A On: Ja jesm Jesus, ktorogo (~kojego) ty prěslěduješ. Trudno jest tobě kopati protiv bodca (~ostrja).
+6 I tresuči se i v užasu (~przerażeniu[pl]) rěkl: Gospodine, čto hčeš (~iskaš[bg]), dabyh učinil? I Gospod jemu rěkl: Vstani i vojdi v grad (~město[cs,sk]), i tam tobě bude rěčeno, čto ti trěba činiti.
+7 A muži, ktori (~koji) s njim šli, stojali zaměšani, slyšeči glas, ale nikogo ne videči.
+8 A Saul vstal od zemje i otvoril oči, ale ničego ne viděl. Togda jego vzeli za ruku i privedli do Damaska.
+9 I tri dni tam byl, ne viděl i ne jedl ni pil.
+10 A v Damasku byl jedin učenik, imenem Ananijas. I Gospod jemu rěkl v viděnju: Ananijase! A on rěkl: Gledaj, ja jesm tut, Gospodine.
+11 I Gospod jemu rěkl: Vstani i idi na ulicu, ktora (~koja) se nazyvaje Prava, i najdi v domu Judy Saula iz Tarsa, ibo (~zatože) gledaj, on se moli.
+12 (I viděl muža, imenem Ananijas, kako vhodi i kladl na njego ruky, daby snova viděl.)
+13 A Ananijas odgovoril (~odpověděl): Gospodine, slyšal jesm od mnogyh o tom mužu, koliko zla učinil Tvojim svetym v Jerusalemu.
+14 I tut ima vlast od najvysših kaplanov svezati vsih, ktori (~koji) prizyvajut Tvoje ime.
+15 A Gospod jemu rěkl: Idi, ibo (~zatože) toj jest Mně izbrana posuda, daby nosil Moje ime prěd poganami i kraljami i synami Izraela.
+16 Ibo (~zatože) Ja jemu pokažu, koliko mu trěba trpěti za Moje ime.
+17 I Ananijas odšel i vstupil v dom, i položil na njego ruky i rěkl: Saule, brate, Gospod Jesus, ktory (~koj) se tobě javil na puti (~stežkě), po ktoroj (~kojej) jesi šel, poslal mene, dabys snova viděl i byl napolnjeny Duhom Svetym.
+18 I momentalno spadlo s jego očij něčto kako lusky (~šupiny), i snova viděl; i vstal i byl kreščeny.
+19 I kogda prijel jedlo, vratila se jemu sila. I byl několiko dnjev s učenikami, ktori (~koji) byli v Damasku.
+20 I momentalno propovědal (~glasil) v synagogah Jesusa, da (~že) On jest Syn Božji.
+21 A vsi, ktori (~koji) slyšali, čudili se i govorili: Či (~li) to ne jest toj, ktory (~koj) v Jerusalemu prěslědoval tyh, ktori (~koji) prizyvali to ime, i tut prišel na to, daby jih svezanyh vedl (~vodil) k najvysšim kaplanam?
+22 A Saul ješče veče rastl v silě i zaměšal Židov (~Jevrejev), ktori (~koji) žili v Damasku, dokazyvajuči, da (~že) On jest Hristos.
+23 A kogda minulo mnogo dnjev, Židi (~Jevreji) se dogovorili, daby jego ubili.
+24 Ale Saul uznal o jih zasadah. A oni strěgli i vrata dnjem i nočju, daby jego ubili.
+25 Togda učeniki vzeli jego v noči i spustili jego črěz (~prěz) stěnu (~zid[sr]) v košu.
+26 A kogda prišel do Jerusalema, staral se prilučiti se k učenikam, a vsi se jego bojali, ne věreči, da (~že) jest učenik.
+27 Ale Barnabas vzel jego i privedl k apostolam i pověděl (~govoril) jim, kako na puti (~stežkě) viděl Gospoda i da (~že) Gospod govoril s njim, i kako v Damasku smělo govoril v imenu Jesusa.
+28 I byl s njimi, vhodil i izhodil v Jerusalemu i smělo govoril v imenu Gospoda.
+29 Govoril takože s poganami i sporil s Grekami; a oni iskali jego ubiti.
+30 Kogda to uznali brati, provedli jego do Cezarije i poslali jego do Tarsa.
+31 Togda crkva po vsej Judeji i Galileji i Samariji iměla mir i budovala se, hodeči v strahu Gospodnjem, i napolnjala se utěšenjem Duha Svetogo.
+32 I stalo se, kogda Petr obhodil vsih, da (~že) prišel i k svetym, ktori (~koji) žili v Liddě.
+33 I našel tam jednogo člověka, imenem Eneas, ktory (~koj) osm lět (~godov) ležal na ložu (~posteli), ibo (~zatože) byl paralizovany.
+34 I rěkl jemu Petr: Eneas, Gospod Jesus Hristos tebe uzdravjaje; vstani i prigotovi sobě lože. I momentalno vstal.
+35 I viděli jego vsi, ktori (~koji) žili v Liddě i Saroně, i obratili se k Gospodu.
+36 A v Joppe byla jedna učenica, imenem Tabita, to jest, prěvodženo: Dorkas. Ona byla polna dobryh děl i milostynj, ktore (~koje) činila.
+37 I stalo se v te dni, da (~že) byla boljna (~hvora) i umrla. I kogda ju umyli, položili ju v gornjoj (~vyšnjej) komnatě.
+38 A ibo (~zatože) Lidda byla blizko Joppe, učeniki uslyšali, da (~že) jest tam Petr, i poslali k njemu dvoh mužev s prosboju (~molboju[bg,sr]): Ne medli (~zwlekaj[pl],oklevaj[sr]) prijdti k nam.
+39 Togda Petr vstal i šel s njimi. I kogda prišel, provedli jego v gornju (~vyšnju) komnatu, i obstupili (~okružili) jego vse vdovy, plačuči i pokazyvajuči jemu košulje i odědže (~oblekla[bg]), ktore (~koje) jim Dorkas činila.
+40 A Petr izgnal vsih von, kleknul i molil se; i obratil se k tělu i rěkl: Tabito, vstani. A ona otvorila svoje oči i, kogda uviděla Petra, sědnula.
+41 A on jej podal ruku i voznesl ju. I kogda prizval svetyh i vdovy, postavil ju prěd njimi živu.
+42 I to stalo se znano po vsej Joppe, i mnogi uvěrili v Gospoda.
+43 I stalo se, da (~že) Petr ostal mnogo dnjev v Joppe u jednogo Simona, kožuhara (~garbarza[pl],koželuha[cs],koževnika[ru]).
 
 ## Razděl 10
 
-1 A v Cezariji byl muž něktory, imenom Kornelijus, kapitan, iz armije, ktoru zvali Italijskoju;
-2 nabožny i bojal se Boga s vsim domom svojim, i čineči milostynje velike ljudu.
-3 A on se vsegda Bogu moleči, viděl jasno v viděnju, o devetoj časině v dnju, Angela Božjego, da vstupil do njego i jemu rěkl: Kornelije!
-4 A on spěšno na njego žreci, zastrašeny byvši, rěkl: Čto jest, Gospodine? I rěkl jemu: Molitvy tvoje i milostynje tvoje vstupili na pamet prěd obličjem Božjem.
-5 I tutčas izšlji mužev do Joppy, i prizovi Simona, kogo zovut Petrom.
-6 On ima gostinnost u někakogo Simona, kožuhara, ktory ima dom nad morjem; on tobě pově, čto bys iměl činiti.
-7 A kogda odšel Angel, ktory govoril s Kornelijem, kazal do sebe dvoh slugov svojih i vojaka nabožnogo iz tyh, ktori pri njem byli;
-8 a govorivši jim vse, poslal jih do Joppy.
-9 A zautra, kogda byli na stežkě, a približali se do grada, vstupil Petr na strěhu, by se molil okolo časiny šestoj.
-10 A byvši gladny htěl jesti; a kogda jemu oni gotovili, pripadl na njego zahvat (~ radost).
-11 I uzrěl nebo otvorjeno i stupajuči se někaky sodržnik, podobny do velikogo platna, za četyri rogy vezano i spuščeno na zemju;
-12 v ktorom byli vse zemne zvěri s četyrěmi nogami, i gadi i ptaki nebeske.
-13 I stal se glas k njemu: Vstani Petre! rěži, i jedi.
-14 A Petr rěkl: Nikako že, Gospodine! ibo jesm nikogda ne jedl ničto obyčnogo ili nečistogo.
-15 Togdy se snova povtorno stal glas k njemu: Čto Bog očistil, ty ne iměj za nečisto.
-16 To se stalo po trikratno. I vzeto směsta sodržnik do neba.
-17 A kogda Petr sam v sobě mněval, čto to bylo za viděnje, ktoro viděl, to už byli tu ti muži, ktori byli poslani do Kornelija, pytajuči o domě Simona, stali prěd dverami;
-18 I kriknuli, i pytali, li tam Simona, kogo zovut Petrom, tu gostil.
-19 A kogda Petr myslil o ovom viděnju, rěkl jemu Duh: Vot, tebe tri muži iščut.
-20 Itak vstani, a idi s njimi, ničego ne sumněvajuči se, ibo Ja jih poslal.
-21 Tože Petr pošel do ovyh mužev, ktori od Kornelija do njego poslani byli, rěkl: Vot ja jesm, kogo iščete. Čto za pričina, za ktoru jeste prišli?
-22 A oni rěkli: Kornelijus kapitan, muž pravy i boječi se Boga i imajuči dobro svědočstvo od vsego židovskogo naroda, v viděnju jest od Angela svetogo napomněny, aby tebe pozval v svoj dom i slušal sloves od tebe.
-23 Tože kazal jih do doma, prijel jih v gostah. A drugogo dnja Petr šel s njimi i něktori iz bratov iz Joppy šli s njimi.
-24 A zautra vošli do Kesarije. A Kornelijus čekal na njih, pozvavši svojih rodin i blizkyh prijateljev.
-25 I stalo se, kogda vhodil Petr, prišel jemu Kornelijus, pripadl do nog jego i poklonil se.
-26 No jego Petr vozdvignul, govoreči: Vstani! I ja tož jesm člověkom.
-27 A razgovarjajuči s njim, vstupil i našel mnogo tyh, ktori byli sobrani.
-28 I rěkl do njih: Vy znate, da ne naleži mužu Židovskomu besědovati s poganom ili posěčati pogana; no mene Bog ukazal, daby ja nikogo člověka ne nazyval čudžim ili nečistym.
-29 Zato jesm tož ne sumněvajuči prišel, pozvany buduči; pytaju togdy, za čego jeste mene pozvali?
-30 A Kornelijus rěkl: Od četvrtogo dnja až do togo časa jesm postil, a o devetoj časině jesm molil se v domu mojem, a vot muž něktory stal prěd mnoju v oděži jasnoj,
-31 I rěkl: Kornelije! Izslušana jest molitva tvoja, a milostynja tvoja došla na pamet prěd lice Božje.
-32 Zato izšlji do Joppy, a prizovi Simona, ktorogo nazyvajut Petra; on imaje gostinnost v domu Simona, kožuhara, pri morju, ktory prijde, i bude govoriti s toboju.
-33 Segda jesm poslal k tobě, a ty jesi dobro učinil, da jesi prišel. Nyně jesmo vsi prěd licem Božjim svědomi, daby jesmo slyšali vse, čto tobě bylo prikazano od Boga.
-34 Togda Petr otvorivši usta, rěkl: Istinno poznaju, da Bog ne gleda na osoby;
-35 No v každom narodu, ktory se Jego boji i čini spravědlivost, jest Jemu prijemno.
-36 To jest slovo, ktoro Bog poslal synom Izraelskym, oglasil pokoj črěz Jesusa Hristosa, ktory jest Gospodinom vsih,
-37 Vy znate, čto se stalo po vsej Judeji, počevši od Galileji, poslě kreščenja, ktoro Joan prědpověděl;
-38 Kako Jesusa iz Nazareta pomazal Bog Svetym Duhom i močju; on hodil, čineči dobro i ozdravil vsih ovladnutyh od běsa; ibo Bog byl s Njim.
-39 A my jesmo svědkami vsego togo, čto On činil v judejskoj zemji i v Jerusalemu, ktorogo ubili, pověsivši na drěvu.
-40 Ovogo Bog vozkresil tretjego dnja i učinil, daby byl objavjeny;
-41 Ne vsemu narodu, no svědkam prěd tym izbranym od Boga, nam, ktori s njim jedli i pili poslě jego vozkrešenja.
-42 I prikazal nam, daby jesmo glasili narodu i svědčili, da On jest ovym postavjenym od Boga sudjeju živyh i mrtvyh.
-43 Jemu vsi Proroki svědočstvo davajut, da črěz Jego ime odpuščenje grěhov prijme každy, ktory v Njego věri.
-44 A kogda Petr ješče govoril te slovesa, sošel Svety Duh na vsih slyšečih sloves.
-45 I divili se ti, ktori s Petrom prišli i byli iz obrězanja věrečimi, da i na pogani dar Duha Svetogo se lije.
-46 Ibo slyšali jih govoreči raznymi jezykami i hvaleči Boga. Togda kazal Petr:
-47 Či može kto zabraniti, daby se ne pokrestili voduju ti, ktori prijeli Svetogo Duha tako, kako i my?
-48 I kazal jih pokrestiti v ime Gospodina. I prosili jego, daby u njih ostal na několiko dnjev.
+1 A v Cezariji byl jedin muž, imenem Kornelij, sotnik iz kohorty, ktora (~koja) se nazyvaje Italijska,
+2 nabožny (~pobožny) i boječi se Boga so vsim svojim domom; on daval mnogo milostynj narodu i vsegda (~vždy[zap]) molil se Bogu.
+3 On viděl v viděnju jasno, okolo devetoj časiny dnja, angela Božjego, ktory (~koj) k njemu vstupil i rěkl jemu: Kornelije!
+4 A on pogledal na njego i, zahvačeny strahom, rěkl: Čto jest, gospodine? A on jemu rěkl: Tvoje molitvy i tvoje milostynje vstupili na pamet prěd Bogom.
+5 I tutčas (~nyně) pošlji mužev do Joppe i prizovi jednogo Simona, ktory (~koj) se nazyvaje Petr.
+6 On jest gostem u jednogo Simona, kožuhara (~garbarza[pl],koželuha[cs],koževnika[ru]), ktorogo (~kojego) dom jest pri morju. On ti rěče, čto ti trěba činiti.
+7 I kogda angel, ktory (~koj) jemu govoril, odšel, prizval dvoh svojih domašnjih slugov i jednogo nabožnogo (~pobožnogo) vojaka iz tyh, ktori (~koji) jemu služili,
+8 i kogda jim vse pověděl (~govoril), poslal jih do Joppe.
+9 A na drugy denj, kogda oni byli na puti (~stežkě) i približali se k gradu (~městu[cs,sk]), Petr vstupil na strěhu, daby se molil, okolo šestoj časiny.
+10 I kogda byl gladny, htěl (~iskal[bg]) jesti. A kogda jemu gotovili jedlo, prišel na njego zahvat (~ekstaza) duha,
+11 i viděl nebo odkryto i něčto kako posudu, podobnu velikomu platnu, ktora (~koja) shodila i byla spuščena za četyri konce iz neba na zemju.
+12 V njej byli vse zvěri s četyrěmi nogami i gadi (~zmije) zemje i ptice nebeske.
+13 I prišel k njemu glas: Vstani, Petre, zakolji (~ubij) i jedi.
+14 A Petr rěkl: Nikako, Gospodine, ibo (~zatože) nikogda jesm ne jedl ničego oskvrnjenogo (~obyčnogo) ni nečistogo.
+15 I glas snova, vtory raz, k njemu: Čto Bog očistil, ty ne nazyvaj oskvrnjenym (~obyčnym).
+16 A to se stalo tri razy, i momentalno posuda byla vzeta na nebo.
+17 I kogda Petr v sobě ne znal, čto by bylo to viděnje, ktoro (~koje) viděl, gledaj, muži, ktori (~koji) byli poslani od Kornelija, pytali (~sprosili[ru]) o domu Simona i stali pri dverah (~vratah).
+18 I zvali i pytali (~sprosili[ru]), či (~li) jest tam gostem Simon, ktory (~koj) se nazyvaje Petr.
+19 A kogda Petr myslil o viděnju, Duh jemu rěkl: Gledaj, tri muži tebe iščut (~probujut najdti).
+20 Togda vstani, sojdi i idi s njimi bez sumněnja (~wątpliwości[pl],pochybností[cs]), ibo (~zatože) Ja jesm jih poslal.
+21 Togda Petr sošel k mužam i rěkl: Gledajte, ja jesm toj, kogo (~kojego) iščete (~probujete najdti). Kaka jest pričina, iz ktoroj (~kojej) jeste prišli?
+22 A oni rěkli: Kornelij, sotnik, muž pravedny i boječi se Boga, ktory (~koj) ima dobro svědočstvo od vsego naroda Židov (~Jevrejev), dostal od svetogo angela prikaz, daby tebe prizval v svoj dom i slušal tvoje slova.
+23 Togda jih vvedl (~vodil vnutri) i prijel v svoj dom. A na drugy denj vstal i šel s njimi, i něktori iz bratov iz Joppe šli s njim.
+24 A na drugy denj vstupil v Cezariju. A Kornelij jih čekal i sozval svojih rodnyh i blizkyh prijateljev.
+25 I stalo se, kogda Petr vstupil, da (~že) Kornelij vyšel (~izšel) jemu naprotiv, padl pri jego nogah i poklonil se.
+26 Ale Petr jego voznesl, govoreči: Vstani, i ja sam jesm člověk.
+27 I govoreči s njim vstupil i našel mnogyh, ktori (~koji) se sobrali,
+28 i rěkl k njim: Vy znajete, da (~že) jest Židu (~Jevreju) zabranjeno družiti se s čudžincem (~tudžincem) ili (~abo) k njemu prihoditi; ale mně Bog pokazal, da (~že) ne imam nijednogo člověka nazyvati oskvrnjenym (~obyčnym) ili (~abo) nečistym.
+29 Zato jesm bez sumněnja (~wątpliwości[pl],pochybností[cs]) prišel, kogda jesm byl prizvany. Togda pytaju: Iz kakoj pričiny jeste mene prizvali?
+30 A Kornelij rěkl: Prěd četyrěmi dnjami, v toj časině, molil jesm se v devetu časinu v mojem domu, i gledaj, jedin muž stal prěd mnoju v světloj odědži (~obleklu[bg]) i rěkl:
+31 Kornelije, tvoja molitva jest uslyšana, i tvoje milostynje sut spomněne prěd Bogom.
+32 Togda pošlji do Joppe i prizovi Simona, ktory (~koj) se nazyvaje Petr; on jest gostem v domu Simona, kožuhara (~garbarza[pl],koželuha[cs],koževnika[ru]), pri morju.
+33 Togda jesm momentalno poslal k tobě, i ty jesi dobro učinil, da (~že) jesi prišel. Togda tutčas (~nyně) vsi jesmo tut prěd toboju, daby slyšali vse, čto tobě prikazal Gospod.
+34 A Petr otvoril svoje usta i rěkl: Istinno jesm poznal, da (~že) Bog ne gledi na lice člověka,
+35 ale v každom (~vsakom) narodu, kto (~koj) se Jego boji i čini spravědlivost, jest Jemu ugodny.
+36 Slovo poslal Bog synam Izraela, glaseči mir črěz (~prěz) Jesusa Hristosa (On jest Gospod vsih).
+37 Vy znajete, čto se stalo po vsej Judeji, počinajuči (~načinajuči) od Galileje, poslě kreščenja, ktoro (~koje) propovědal (~glasil) Joan:
+38 kako Bog pomazal Jesusa iz Nazareta Duhom Svetym i siloju, i On hodil i činil dobro i uzdravjal vsih, ktori (~koji) byli pod vlastju djabla, ibo (~zatože) Bog byl s Njim.
+39 I my jesmo svědki vsego, čto učinil v zemji Židov (~Jevrejev) i v Jerusalemu; i Jego ubili, pověsivši (~obesivši[sr]) na drěvo.
+40 Togo Bog vozkresil v tretji denj i dal Jemu javiti se,
+41 ne vsemu narodu, ale svědkam, prvo izbranym od Boga, nam, ktori (~koji) jesmo s Njim jedli i pili, poslě togo kako vstal iz mrtvyh.
+42 I prikazal nam propovědati (~glasiti) narodu i svědčiti, da (~že) On jest Toj, ktory (~koj) byl od Boga postavjeny za sudju živyh i mrtvyh.
+43 O Njem vsi proroki svědčet, da (~že) črěz (~prěz) Jego ime prijmut odpuščenje grěhov vsi, ktori (~koji) věret v Njego.
+44 Kogda Petr ješče govoril te slova, sošel Duh Svety na vsih, ktori (~koji) slyšali slovo.
+45 I udivili se věreči iz obrězanja, ktori (~koji) prišli s Petrom, da (~že) i na poganov byla izlita milost (~łaska[pl]) Duha Svetogo.
+46 Ibo (~zatože) slyšali jih, kako govoret jezykami i slavet Boga.
+47 Togda odgovoril (~odpověděl) Petr: Či (~li) može někto zabraniti vodu, daby ne byli kreščeni ti, ktori (~koji) prijeli Duha Svetogo kako i my?
+48 I prikazal jih krestiti v imenu Gospoda Jesusa Hristosa. Togda prosili jego, daby ostal u njih několiko dnjev.
 
 ## Razděl 11
 
-1 I uslyšali apostoli i brati, ktori byli na Judejskoj zemji, da i pogani prijeli slovo Božje.
-2 A kogda Petr prišel do Jerusalema, sporili s njim ti, ktori byli iz obrězanja,
-3 govoreči: Jesi izšel do mužev neobrězanyh, i jesi jel s njimi.
-4 Togda načevši Petr, pověděl jim redom:
-5 Jesm byl v gradu Joppe, molil se; i jesm viděl v zahvatu viděnje, sodržnik někaky stupajuči se kako platno veliko, za četyri rogy vezano, i spuščeno s neba, i prišlo až do mene.
-6 V ktore spěšno pogledavši, jesm viděl četveronogo zemne zvěri, i gadi, i ptaki nebeske;
-7 I jesm uslyšal glas govoreči do mene: Vstani, Petre; gledaj, a jedi.
-8 I jesm rěkl: Nikako, Gospodine! ibo nikogda ničto obyčnogo ili nečistogo ne vhodilo v usta moje.
-9 Togda mi odgovoril snova glas s neba: Čto Bog očistil, ty ne iměj to za nečisto.
-10 A to se stalo po tretje i to vse vozdvignulo do neba.
-11 A vot naglo tri muži stanuli prěd domom, v ktorom jesm byl, poslani byli do mene iz Cezariji.
-12 I rěkl mi Duh, aby jesm s njimi šel, ničto ne sumněvajuči. Šli tož so mnoju i ti šest brati, I jesm vstupili do doma ovogo muža;
-13 On nam oglasil, kako viděl Angela v domu svojem govorečego do njego: Pošli mužev do Joppy, a prizovi Simona, kogo zovut Petrom.
-14 On ti pově slova, črěz ktore spaseny budeš i cěly dom tvoj.
-15 A kogda jesm počel govoriti, pripadl Duh Svety na nje, kako i na nas na početku.
-16 I jesm spomněl slovo Gospodina, kako On rěkl: Joan krestil vodoju, a vy budete pokreščeni Svetym Duhom.
-17 Kako že jim Bog dal jednakovy dar, kako že i nam, věrečim v Gospodina Jesusa Hristosa, i kto jesm ja, da byh mogl zabraniti Bogu?
-18 Slyšavši to, utišili i hvalili Boga, rěkli: Tož i poganam Bog dal pokajanje k životu.
-19 Ti že, ktori byli razsypani črěz ogorčenje, ktoro se stalo radi Stepana, došli až do Feničije i Kypra, i do Antiohije, nikomu ne povědajuči slova Božjego, než samym Židam.
-20 A byli něktori muži iz Kypra i iz Kireny, ktori prišli do Antiohije, govorili Grekam, povědajuči o Gospodinu Jesusu.
-21 I byla s njimi ruka Gospodina, i veliko čislo uvěrilo, obratilo se k Gospodinu.
-22 I došla o njih věst do ušij svetilišča, ktoro bylo v Jerusalemu, i poslali Barnabasa, aby pošel až do Antiohije.
-23 Ktory tam prišel i uzrěvši milosrdje Božje, obradoval se i napominal vsih, aby v prědprijemstvu srdca trvali pri Gospodinu.
-24 A byl muž dobry i polny Svetogo Duha i věry. I pribylo veliko množstvo k Gospodinu.
-25 Potom odšel Barnabas do Tarsa, by iskal Saula, a našel jego, privedl jego do Antiohije.
-26 I byli tam cěly rok pri toj crkvi, i učili veliko množstvo; a najprvo v Antiohiji učeniki nazvani sut Hristijanami.
-27 V ti dni prišli proroki iz Jerusalema do Antiohije.
-28 A vstavši jedin iz njih imenem Agabus, oglasil Duhom, že iměl byti glad veliky po vsem zemnym okrugu, ktory byl za rimskogo cěsara Klavdijusa.
-29 Togda učeniki, každomu iz njih po silě svojej, postanovili poslati na pomoč bratam, ktori žili v Judejskoj zemji.
-30 Tože učinili, poslavši k načelnikam črěz ruky Barnabasa i Saula.
+1 I apostoli i brati, ktori (~koji) byli v Judeji, uslyšali, da (~že) i pogani prijeli slovo Božje.
+2 A kogda Petr vstupil do Jerusalema, sporili s njim ti, ktori (~koji) byli iz obrězanja,
+3 govoreči: Čemu jesi vstupil k neobrězanym mužam i jedl s njimi?
+4 A Petr počel (~načel) jim objasnjati po poredku (~redu), govoreči:
+5 Ja jesm byl v gradu (~městu[cs,sk]) Joppe i molil se, i viděl jesm v zahvatu (~ekstazě) duha viděnje: shodilo něčto kako posuda, kako veliko platno, spuščeno za četyri konce iz neba, i prišlo až do mene.
+6 I kogda jesm na nje pogledal, gleděl jesm i viděl zemne zvěri s četyrěmi nogami, i ine zvěri, i gadov (~zmij), i ptice nebeske.
+7 I uslyšal jesm i glas, ktory (~koj) mi govoril: Vstani, Petre, zakolji (~ubij) i jedi.
+8 A ja jesm rěkl: Nikako, Gospodine, ibo (~zatože) ničto oskvrnjeno (~obyčno) ili (~abo) nečisto nikogda ne vošlo v moje usta.
+9 A glas iz neba odgovoril (~odpověděl) vtory raz: Čto Bog očistil, ty ne nazyvaj oskvrnjenym (~obyčnym).
+10 A to se stalo tri razy, i vse bylo snova vzeto na nebo.
+11 I gledaj, momentalno tri muži stali pri domu, v ktorom (~kojem) jesm byl, poslani ko mně iz Cezarije.
+12 A Duh mi rěkl, dabyh šel s njimi bez sumněnja (~wątpliwości[pl],pochybností[cs]). I šli so mnoju i tyh šest bratov, i vošli jesmo v dom togo muža.
+13 I on nam pověděl (~govoril), kako viděl v svojem domu angela, ktory (~koj) stojal i jemu rěkl: Pošlji do Joppe i prizovi Simona, ktory (~koj) se nazyvaje Petr;
+14 on ti rěče slova, črěz (~prěz) ktore (~koje) budeš spaseny ty i ves (~cěly) tvoj dom.
+15 A kogda jesm počel (~načel) govoriti, sošel na njih Duh Svety, kako i na nas na početku (~načalu).
+16 I spomněl jesm sobě slovo Gospoda, kako govoril: Joan krestil vodoju, a vy budete kreščeni Duhom Svetym.
+17 Togda, jestli jim Bog dal tu samu milost (~łaskę[pl]) kako i nam, ktori (~koji) jesmo uvěrili v Gospoda Jesusa Hristosa, kto (~koj) jesm byl ja, dabyh mogl zabraniti Bogu?
+18 Kogda to uslyšali, molčali i slavili Boga, govoreči: Togda i poganam Bog dal pokajanje k životu (~žitju).
+19 A ti, ktori (~koji) byli razsějani iz povoda prěslědovanja, ktoro (~koje) se stalo za Stefana, došli až do Fenicije i Cipra i Antiohije i nikomu ne govorili slova, jedino (~toliko) samym Židam (~Jevrejam).
+20 Ale byli medžu njimi něktori muži iz Cipra i Kireny, ktori (~koji), kogda prišli do Antiohije, govorili i Grekam i propovědali (~glasili) Gospoda Jesusa.
+21 I ruka Gospodnja byla s njimi, i veliko čislo uvěrilo i obratilo se k Gospodu.
+22 A věst o tom došla do ušij crkvy v Jerusalemu, i poslali Barnabasa až do Antiohije.
+23 On, kogda prišel i uviděl milost (~łaskę[pl]) Božju, obradoval se i napominal vsih, daby s tvrdym srdcem ostali v Gospodu,
+24 ibo (~zatože) byl muž dobry i polny Duha Svetogo i věry. I veliko množstvo se prilučilo k Gospodu.
+25 Togda Barnabas odšel do Tarsa, daby našel Saula. I kogda jego našel, privedl jego do Antiohije.
+26 I cělo lěto (~god) byli tam v crkvě i učili veliko množstvo, tako da (~že) učeniki v Antiohiji najprvo byli nazvani hristijani.
+27 V te dni prišli proroki iz Jerusalema do Antiohije.
+28 I vstal jedin iz njih, imenem Agab, i objavil črěz (~prěz) Duha, da (~že) prijde veliky glad na cěly svět; i to se stalo za Klavdija.
+29 Togda učeniki rěšili (~postanowili[pl],rozhodli[cs],odlučili[sr]), každy (~vsaky) po tom, čto iměl, poslati pomoč bratam, ktori (~koji) žili v Judeji.
+30 I to učinili i poslali to k starějšim črěz (~prěz) ruky Barnabasa i Saula.
 
 ## Razděl 12
 
-1 I v tutom času poslal kralj Herod, daby mučili něktoryh iz crkvi.
-2 I ubil Jakoba, brata Joana, mečem.
-3 I viděvši, že to godi Židam, htěl pojmati i Petra: (a byli dni kyslyh hlěbov).
-4 Jogo pojmavši, poslal do vezenja, prědal jego šestnadset stražam, daby jego strěgli, ibo htěl jego po Velikonoči izsmějati prěd ljudom.
-5 Togdy strěgli Petra v vezenju, a molitva neprěstanno dějala se v crkvi do Boga za njego.
-6 A kogdy jego už iměl izsmějati Herod, v ovoj noči spal Petr medžu dvoma stražami, svezany dvoma lancuhami, a straže prěd dverami strěgli vezenje.
-7 A vot Angel Gospodnji pristupil, a světlo se razsvětlilo v gradu; a državši v bok Petra, sbudil jego, govoril: Vstani skoro! I opadli lancuhy iz ruk jego.
-8 I rěkl Angel jemu: Oděvaj se. I učinil tak. I rěkl mu: Oděvaj se v plašč tvoj, i pojdi za mnoju.
-9 Togdy izšel Petr, šel za njim, a ne věděl, že to dějalo se po pravdě, čto dějalo se črěz Angela; no mněl, že viděnje viděl.
-10 A kogdy minuli prvu i vtoru stražu, prišli do vrat želěznyh, ktora vede do grada; a ta se jim sama črěz sebe otvorila. A izšli, prěšli jednu ulicu, a už odstupil Angel od njego.
-11 Togdy Petr prišel, rěkl: Nyně znam pravdivo, že poslal Gospodin Angela svojego i izrval mene iz ruky Heroda i iz vsego očekyvanja naroda židovskogo.
-12 A pametal se, prišel do doma Marije, matere Joana, kogo nazyvali Markom, kde mnogo jih se sobralo i molilo se.
-13 A kogdy Petr stukal pri dverah, vyšla žena, imenom Rode, daby poslušala:
-14 A poznavši glas Petra, od radosti ne otvorila dveri, no oglasila, da Petr stoji pri dverah.
-15 A oni rěkli jej: Gluposti govoriš! No ona tvrdila, da tako jest. A oni rěkli: Angel jego jest.
-16 No Petr ne prěstaval stukati; i kogda otvorili, uviděli jego i divili se.
-17 A mahajuči na njih rukoju, aby molknuli, pověděl jim, kako jego Gospodin izvedl go iz vezenja i rěkl: Kažite to Jakobu i bratam. A izšel, šel na ino město.
-18 A kogda byl den, stal se nemaly nepokoj medžu vojevnikami o to, čto se s Petrom stalo.
-19 No Herod, kogda se o njem izpytyval, a ne našel, učinivši sud o stražah, kazal jih ubiti; Potom izšel iz Judejskoj zemji do Cezarii, žil tam.
-20 A Herod srdil se o Tyrijcah i Sidoncah; no oni jedinosmyslno prišli do njego, a dobyli Blasta, upravitelja kraljevskogo, prosili o mir, ibo krajina jih iměla jedenje iz državy kraljevskoj.
-21 A jedinogo dnja Herod v paljtu kraljevskom i sěděl na tronu, i učinil rěč jim.
-22 A ljudi kazal: Glas Božji, a ne člověčski!
-23 A v tutom momentu udaril go Angel Gospodnji, ibo ne dal hvaly Bogu, a byvši sjedeny od črvov, umrl.
-24 A slovo Gospodina razrastalo se i razmnožilo se.
-25 A Barnabas i Saul vratili iz Jerusalema, izpolnivši slugu, vzevši s soboju Joana, kogo nazyvali Markom.
+1 V to samo vrěme kralj Herod položil ruky na něktoryh iz crkvy, daby jih mučil.
+2 I ubil mečem Jakoba, brata Joana.
+3 I kogda uviděl, da (~že) to jest ugodno Židam (~Jevrejam), dal shvatiti i Petra. A byli dni Mac (~hlěba bez kvasa).
+4 I kogda jego shvatil, dal jego v vezenje (~tjurmu[ru],zatvor[sr]) i prědal jego četyrěm stražam, po četyri vojaki v každoj (~vsakoj), daby jego strěgli, ibo (~zatože) htěl (~iskal[bg]) jego poslě Pashy izvesti prěd narod.
+5 I Petra strěgli v vezenju (~tjurmě[ru],zatvoru[sr]); a crkva neprěstanno molila se k Bogu za njego.
+6 A kogda Herod iměl jego izvesti, v tu samu noč Petr spal medžu dvoma vojakami, svezany dvoma lancuhami, i straža prěd dverami (~vratami) strěgla vezenje (~tjurmu[ru],zatvor[sr]).
+7 I gledaj, angel Gospodnji stal tam, i světlo zasvětilo v komnatě. I udaril Petra v bok, probudil jego i rěkl: Vstani bystro (~brzo). I spadli lancuhy iz jego ruk.
+8 I angel jemu rěkl: Obveži se i obuj svoje sandaly. I on tako učinil. I rěkl jemu: Vozmi na sebe svoju odědžu (~obleklo[bg]) i pojdi za mnoju.
+9 I izšel i šel za njim, i ne znal, da (~že) jest istinno to, čto se dějalo črěz (~prěz) angela, ale myslil, da (~že) vidi viděnje.
+10 I prěšli prvu i drugu stražu i prišli k želěznym vratam, ktore (~koje) vedut (~vodet) v grad (~město[cs,sk]); te vrata se jim otvorili same. I vyšli (~izšli) i prošli jednu ulicu, i momentalno angel odšel od njego.
+11 I Petr, kogda prišel k sobě, rěkl: Tutčas (~nyně) istinno znaju, da (~že) Gospod poslal Svojego angela i izbavil (~spasl) mene iz ruky Heroda i od vsego, čto čekal narod Židov (~Jevrejev).
+12 I kogda to razuměl, prišel k domu Marije, matere (~majky) Joana, ktory (~koj) se nazyval Marko, kde mnogi byli sobrani i molili se.
+13 A kogda stukal na dveri (~vrata), vyšla děvčina, imenem Rode, daby poslušala.
+14 I kogda poznala glas Petra, od radosti ne otvorila dveri (~vrata), ale běgla vnutri i pověděla (~govorila), da (~že) Petr stoji prěd dverami (~vratami).
+15 A oni jej rěkli: Odšla jesi od smyslov. Ale ona tvrdila, da (~že) jest tako. A oni govorili: To jest jego angel.
+16 A Petr dalje stukal. I kogda otvorili, uviděli jego i udivili se.
+17 A on jim dal znak rukoju, daby molčali, i pověděl (~govoril) jim, kako jego Gospod izvedl iz vezenja (~tjurmy[ru],zatvora[sr]), i rěkl: Povědte (~govorite) to Jakobu i bratam. I izšel i odšel na drugo město.
+18 A kogda nastal denj, bylo ne malo zaměšanje medžu vojakami, čto se stalo s Petrom.
+19 A Herod, kogda jego iskal i ne našel, izpytal (~izslědoval) stražu i prikazal jih odvesti na smrt. I sošel iz Judeje v Cezariju i tam ostal.
+20 A Herod se gněval na žiteljev Tira i Sidona. Ale oni soglasno prišli k njemu, podgovorili Blasta, ktory (~koj) byl nad kraljevskoju komnatoju, i prosili o mir, ibo (~zatože) jih krajina dostavala jedlo od kraljevskoj zemje.
+21 A v ustanovjeny denj Herod, oděty v kraljevsku odědžu (~obleklo[bg]), sědl na sudno krěslo i govoril k njim rěč.
+22 A narod kričal: To jest glas boga, a ne člověka!
+23 I momentalno jego udaril angel Gospodnji, ibo (~zatože) ne dal slavy Bogu; i byl sjedeny od črvov i oddal duha.
+24 A slovo Gospodnje rastlo i množilo se.
+25 A Barnabas i Saul vratili se iz Jerusalema, kogda izpolnili službu, i vzeli so soboju Joana, ktory (~koj) se nazyval Marko.
 
 ## Razděl 13
 
-1 A byli v Antiohiji v crkvi, ktora tam byla, něktori proroki i učitelji kako Barnabas i Simon, ktory nazyvano Nigerom, i Lucijus Kirěnejski, i Manahen, ktory byl vozpityvani s Herodem Tetrarhom, i Saul.
-2 A kako oni službu Gospodina javno odpravjali i postili, rěkl jim Duh Svety: Odděljajte mně Barnabasa i Saula do togo děla, do ktorogo jesm jih pozval.
-3 Togdy postili i molili se, i vkladajuči na njih ruky, odpravili jih.
-4 Oni togdy poslani byvši od Duha Svetogo, prišli do Seleuciji, a odtud pluli do Kipra.
-5 A kako byli v Salamisu, povědali slovo Božje v židovskyh synagogah, a iměli so soboju Joana do služby.
-6 A prěsedši ov ostrov až do Pafa, našli tam někakogo čaroděja, falšivogo proroka, Žida, komu ime bylo BarJesus.
-7 On byl pri naměstniku, Sergiju Pavlu, mužu razumnym. Toj prizvavši Barnabasa i Saula, želal slyšati slovo Božje.
-8 No jim se protivil Elymas, čaroděj, (abo se tako izkladaje ime jego), starajuči se, kako by naměstnika od věry odvratil:
-9 Togdy Saul, (ktorogo zovut Pavlom) napolnjeny byvši Duhom Svetym, a spěšno na njego zrěl,
-10 Rěkl: O obmanniče hytry i nebogy, synu djabelsky, vragi vsakoj spravědlivosti! ne prěstaneš li bezpokojiti prostyh drag Gospodina?
-11 A vot ruka Gospodina prijde nad toboju: i budeš slěpym, ne uzriš solnca až do vrěmene. A v tutom momentu pripadla na njego oblaka i tma, a bludeči išče, kto by jego vodil za ruku.
-12 Togdy viděl naměstnik, čto se stalo, uvěril I divil se nad naukoju Gospodina.
-13 A odšel Pavel iz Pafa i ti, ktori s njim byli, prišli do Pergi. A Joan odševši od njih, vratil do Jerusalema.
-14 A oni odševši iz Pergi, prišli do Antiohiji Pisidijskoj, a vševši do synagogy v subotu, sědli.
-15 A po pročitanju zakona i prorokov, poslali do njih starših synagogy, govoreči: Brati! jestli imate slovo do utěšenja naroda, govorite.
-16 Togdy vstavši Pavel i mahnuvši rukoju rěkl: Muži izraelski i vy, ktori se bojite Boga, slušajte!
-17 Bog naroda sego izraelskogo izbral otcev naših i vozdvignul narod, no byli čudžincami v zemji egiptskoj, i izvedl jih iz njej.
-18 I v vrěmeni četyrideseti lět trpěl obyčaje jih v pustynji.
-19 I zatopivši sedm narodov v zemji hananojskoj, razdělil medžu njimi zemju jih.
-20 A potom okolo četyristo i petdeset lět daval jim sudjev až do Samuela proroka.
-21 A od ovogo vrěmene prosili o kralja. I dal jim Bog Saula, syna Kisa, muža iz kolěna Benjamina, črěz četyrideset lět.
-22 A kogda jego odvrgnul, vozdvignul jim Davida za kralja, komu tož svědočstvo davajuči rěkl: Našel Davida, syna Jesse, muža po srdcu mojemu, ktory bude tvoriti volju moju vo vsim.
-23 Iz jego potomkov Bog po oběčanju dal Izraelju spasitelja Jesusa.
-24 Prěd prihodom kogo Joan kazal kreščenje na pokajanje vsakomu narodu izraelskomu.
-25 A kogda Joan dokončil běg svoj, rěkl: Za kogo mně imate? Ne jesm tym, za ktorogo vy mene imate, no ide za mnoju, u kogo nog obuvky ne jesm dostojny razvezati.
-26 Brati, syni naroda Abrahama i vy, ktori medžu vami se Boga bojite, vam slovo spasenja poslano jest.
-27 Ibo ti, ktori živut v Jerusalemu i jih načelniki, ne znajuči sego Jesusa i glasov prorokov, ktore črěz každu subotu byvajut čitane, izpolnili jih, osudivši jego.
-28 A nikakoj pričiny do smrti v njem ne najduči, prosili Pilata, aby go ubiti.
-29 A kogda izpolnili vse, čto o njem bylo napisano, vzeli jego s drěva, položili jego do groba.
-30 No jego Bog vozdvignul iz mrtvyh.
-31 I viděli Go črěz mnogo dnev ti, ktori s njim razom prišli iz Galileje do Jerusalema i sut svědkami jego prěd ljudom.
-32 I my vam povědajemo to oběčanje, ktoro se otcam stalo, že jego Bog izpolnil nam, dětam jih, vozbudivši Jesusa.
-33 Kako tož v psalmu vtorom napisano jest: Syn moj jesi ty, ja tebe dnes splodil.
-34 A že jego vozbudil od mrtvyh, aby više ne vratil do gnitja, to rěkl: Dam vam svete dobrodějanja Davida.
-35 Itak pověděl: Ne daš Svetomu tvojemu viděti gnitja.
-36 Ibo David za věky svojej služby voli božjej, zasnul i podključeny jest do otcev svojih, a viděl gintje.
-37 A toj, ktorogo Bog vozbudil, ne viděl gnitja.
-38 Nehaj že vam togdy bude vědomo, brati, že se vam črěz togo povědaje odpuščanje grěhov:
-39 I od vsego od čego jeste ne mogli byti črěz zakon Mojzesa opravdani, črěz togo každy věreči opravdany bude.
-40 Vot uvažate, aby na vas ne prišlo to, čto pověděno v prorokah:
-41 Vidite vy prězirajuči. Divite se, a v kompletno obratite se; ibo ja dělam dělo v dni vaših, dělo, ktoromu ne věrite, kak by vam kto o njem pověděl.
-42 A kogda oni izhodili iz synagogy židovskoj, prosili jih pogani, aby i v drugu subotu govorili do njih tož ti slova.
-43 A po razpuščenju sobranja, pošlo mnogo Židov i nabožnyh novověrnikov za Pavlom i Barnabasom, ktori govorili s njimi, radili jim, aby trvali v laskě božjej.
-44 A v drugu subotu nemalo cěly grad se sobral na slušanje slova božjego.
-45 Togdy Židi videči ljud, napolnjeni byli zavistju i sprotivili se tomu, čto Pavel povědal, govoreči protiv tomu i ogovoreči o tom.
-46 A Pavel i Barnabas, smělo rěkli: Vam najprvo imělo byti povědano slovo Božje; no ibo jego odvrgajete, a sudite sebe byti nedostojnymi věčnogo života, to vračamo se k poganam.
-47 Ibo nam tako prikazal Pan, govoreči: Jesm sdělal tebe světlom poganov, daby jesi tvoril spasenje až do granice zemji.
-48 A slušajuči to pogani, radovali se i hvalili slovo Gospodina, i uvěrili, koliko jih bylo prigotovjenyh do věčnogo života.
-49 I raznosilo se slovo Gospodina po vsej ovoj krajině.
-50 A Židi podstrěknuli ženy nabožne i dvorjanske, i prvyh v gradu; a vozbudili gonjenje protiv Pavlu i protiv Barnabasu, i izgnali jih iz zemej svojih.
-51 A oni drli prah iz nog svojih i došli do Ikonija.
-52 A učeniki byli napolnjeni radostju i Svetym Duhom.
+1 A v crkvě, ktora (~koja) byla v Antiohiji, byli proroki i učitelji: medžu njimi Barnabas i Simon, ktory (~koj) se nazyval Niger, i Lucij iz Kireny, i Manahen, ktory (~koj) byl vozpitany (~wychowany[pl]) s tetrarhom (~vladarem četvrti) Herodom, i Saul.
+2 A kogda služili Gospodu i postili, Duh Svety jim rěkl: Oddělite Mi Saula i Barnabasa na dělo, na ktoro (~koje) jesm jih pozval.
+3 Togda postili i molili se, položili na njih ruky i odpustili jih.
+4 I oni, poslani od Duha Svetogo, odšli do Seleucije i odtud odplyvli do Cipra.
+5 I kogda prišli do Salamina, propovědali (~glasili) slovo Božje v synagogah Židov (~Jevrejev). I iměli so soboju i Joana kako pomočnika.
+6 I kogda prošli cěly ostrov (~wyspa[pl]) až do Pafa, našli jednogo muža, čaroděja, lživogo (~ložnogo[ru]) proroka, Žida (~Jevreja), ktoromu (~kojemu) bylo ime Barjesus.
+7 On byl s naměstnikom Sergijem Pavlom, mudrym mužem. Toj prizval Barnabasa i Saula i želal (~hotěl) slyšati slovo Božje.
+8 Ale protivil se jim Elimas, čaroděj (ibo (~zatože) tako se prěvodi jego ime), i iskal, kako by odvratil naměstnika od věry.
+9 A Saul, ktory (~koj) se nazyvaje i Pavel, napolnjeny Duhom Svetym, pogledal na njego
+10 i rěkl: O polny vsakogo obmana i vsakoj hytrosti, syne djabla, neprijatelju vsakoj spravědlivosti, ne prěstavaješ izměnjati prave puti (~stežky) Gospodnje?
+11 I tutčas (~nyně), gledaj, ruka Gospodnja jest na tobě, i budeš slěpy i ne budeš viděti solnca do někogo vrěmena. I momentalno padla na njego mgla i mrak, i hodil okolo i iskal, kto (~koj) by jemu dal ruku.
+12 Togda naměstnik, kogda uviděl, čto se stalo, uvěril i divil se naukě Gospodnjej.
+13 I Pavel i ti, ktori (~koji) byli s njim, odplyvli iz Pafa i prišli do Perge v Pamfiliji. A Joan odšel od njih i vratil se do Jerusalema.
+14 A oni prošli od Perge i prišli do Antiohije v Pisidiji, i v denj suboty vstupili v synagogu i sědli.
+15 I poslě čitanja zakona (~prawa[pl]) i prorokov, načelniki synagogy poslali k njim, govoreči: Muži brati, jestli imate někako slovo napominanja k narodu, govorite.
+16 Togda Pavel vstal, dal rukoju znak, daby molčali, i rěkl: Muži Izraelci i vy, ktori (~koji) se bojite Boga, slušajte.
+17 Bog naroda Izraela izbral naših otcev i voznesl narod, kogda byli čudžinci (~tudžinci) v zemji Egipta, i silnoju rukoju jih izvedl iz njej,
+18 i četyrideset lět (~godov) trpěl jih obyčaje na pustynji.
+19 I kogda uniščil sedm narodov v zemji Kanaan, razdělil jim jih zemju po žrěbiju (~losu[pl],žrebu[bg])
+20 okolo četyrista petdeset lět (~godov) poslě togo. I potom (~poslě) dal jim sudjev až do proroka Samuela.
+21 I potom (~poslě) prosili kralja, i Bog jim dal Saula, syna Kisa, muža iz plemena Benjamina, na četyrideset lět (~godov).
+22 I kogda jego odstranil (~odsunul), vozdvignul (~podnjal) jim kraljem Davida, o ktorom (~kojem) svědčil i rěkl: Našel jesm Davida, syna Jesse, muža po Mojemu srdcu, ktory (~koj) bude tvoriti vsu Moju volju.
+23 Iz jego potomstva Bog po oběčanju dal Izraelu Spasitelja (~Zbawiciela[pl]) Jesusa,
+24 kogda Joan prěd Jego prihodom (~dolaskom[sr]) propovědal (~glasil) kreščenje pokajanja vsemu narodu Izraela.
+25 A kogda Joan dokončil svoj put (~stežku), govoril: Ja ne jesm toj, za kogo (~kojego) mene imate; ale gledajte, za mnoju ide Toj, ktoromu (~kojemu) ne jesm dostojen razvezati obuv (~sandaly) na nogah.
+26 Muži brati, syni roda Abrahama, i vy, ktori (~koji) se medžu vami bojite Boga, vam jest poslano slovo togo spasenja.
+27 Ibo (~zatože) ti, ktori (~koji) žili v Jerusalemu, i jih načelniki ne poznali Jego ni glasov prorokov, ktore (~koje) se čitajut každu (~vsaku) subotu, i, kogda Jego osudili, izpolnili je.
+28 I ne naševši v Njem nijednoj viny k smrti, prosili Pilata, daby Jego ubil.
+29 I kogda izpolnili vse, čto bylo o Njem napisano, sjeli (~vzeli) Jego iz drěva i položili v grob.
+30 Ale Bog Jego vozkresil iz mrtvyh v tretji denj.
+31 I On se mnogo dnjev javjal tym, ktori (~koji) s Njim vstupili iz Galileje do Jerusalema; oni sut až do tutčas (~nyně) Jego svědki prěd narodom.
+32 I my vam propovědajemo (~glasimo) oběčanje, ktoro (~koje) bylo dano našim otcam,
+33 da (~že) Bog to izpolnil našim dětam, vozkresivši Jesusa, kako jest i napisano v vtorom psalmu: Ty jesi Moj Syn, Ja jesm tebe dnes rodil.
+34 A da (~že) Jego vozkresil iz mrtvyh, daby uže (~veče) ne vratil se v gnitje, rěkl tako: Dam vam svete věrne milosti, ktore (~koje) jesm oběčal Davidu.
+35 Zato i na drugom městu govori: Ne daš Tvojemu Svetomu viděti gnitja.
+36 Ibo (~zatože) David, kogda v svojem pokoljenju služil volji Božjej, zasnul (~usnul) i byl položeny k svojim otcam i viděl gnitje.
+37 Ale Toj, ktorogo (~kojego) Bog vozkresil iz mrtvyh, ne viděl gnitja.
+38 Togda nehaj vam bude znano, muži brati, da (~že) črěz (~prěz) Njego vam se propovědaje (~glasi) odpuščenje grěhov, i od vsego, od čego jeste ne mogli byti opravdani (~usprawiedliwieni[pl]) v zakonu (~prawie[pl]) Mojzesa,
+39 v Njem jest opravdany (~usprawiedliwiony[pl]) vsaky, kto (~koj) věri.
+40 Togda budte ostražni, daby na vas ne prišlo to, čto jest rěčeno u prorokov:
+41 Gledajte, vy, ktori (~koji) prězirate, i divite se i pogynite, ibo (~zatože) Ja tvorju dělo v vaše dni, dělo, ktoromu (~kojemu) ne uvěrite, jestli vam kto (~koj) bude o njem govoriti.
+42 A kogda izhodili, prosili jih, daby jim v drugu subotu govorili te slova.
+43 I kogda synagoga byla razpuščena (~rozwiązana[pl],raspuštena[sr]), mnogi iz Židov (~Jevrejev) i iz nabožnyh (~pobožnyh) prozelitov (~obraćenyh k židovskoj věrě) šli za Pavlom i Barnabasom, ktori (~koji) govorili s njimi i napominali jih, daby ostali v milosti (~łasce[pl]) Božjej.
+44 A v drugu subotu sobral se malo ne cěly grad (~město[cs,sk]) slušati slovo Božje.
+45 Ale kogda Židi (~Jevreji) uviděli tolpy (~množstva ljudij), napolnili se zavistju i protivili se tomu, čto Pavel govoril, i bogohulili.
+46 Togda Pavel i Barnabas smělo rěkli: Vam trěba bylo najprvo govoriti slovo Božje; ale ibo (~zatože) jego odkydajete (~odmetate[bg],odbacujete[srbcr], odrzucacie[pl]) i sudite sebe nedostojnymi věčnogo života (~žitja), gledajte, obračamo (~obraćamo[sr]) se k poganam.
+47 Ibo (~zatože) tako nam prikazal Gospod: Postavil jesm tebe za světlo poganov, dabys byl na spasenje až do kraja zemje.
+48 Kogda to uslyšali pogani, radovali se i slavili slovo Gospodnje, i uvěrili vsi, koliko jih bylo prigotovjenyh k věčnomu životu (~žitju).
+49 I slovo Gospodnje se razširjalo po vsej krajině.
+50 Ale Židi (~Jevreji) podgovorili nabožne (~pobožne) i uvažane ženy i prvyh ljudij grada (~města[cs,sk]), i vozbudili prěslědovanje protiv Pavla i Barnabasa, i izgnali jih iz svojih granic.
+51 A oni otresli na njih prah od svojih nog i prišli do Ikonije.
+52 A učeniki byli napolnjeni radostju i Duhom Svetym.
 
 ## Razděl 14
 
-1 I stalo se v Ikoniji, da razom pošli do židovskoj synagogy, i tako govorili, da uvěrilo jim mnogo Židov i Grekov.
-2 No Židi, ktori ne uvěrili, srdili se črěz srdca poganov protiv brati.
-3 I byli tam dolgo vrěme, bezpečno govorili v Panu, ktory daval svědočstvo slovu milosrdja svojego i tvoril to, da se děli znamena i čudesa črěz ruky jih.
-4 I razdělila tolpa grada, jedni byli s Židami a drugi s Apostolami.
-5 A kogda buntovali se pogani i Židi s načelnikami svojimi, aby jih maltretovati i kamenovali:
-6 Razuměvši to, utekli do grada Likaonskogo, do Listry i do Derby, i do okoličnyh zemej,
-7 A tam pověděli Evangelje.
-8 A muž něktory v Listrě boljny na nogah sěděl, byvši hromy od života materi svojej i nikogda ne hodil.
-9 Toj slušal Pavla govorečego; ktory na njego spěšno zrěl i viděl, da iměl věru, aby mogl byti uzdravjeny,
-10 Rěkl velikym glasom: Stani prosto na nogy tvoje; i skočil i hodil.
-11 A narod viděl, čto Pavel učinil, vozdvignuli glas svoj, govoreči po likaonsku: Bogi stali se podobni ljudam, stupili do nas.
-12 I nazvali Barnabasa Jupiterom, a Pavla Merkurijusom, ibo vedl rěč.
-13 Togdy kaplan Jupitera, ktory byl prěd gradom jih, voli s věncami do vrat privedl, htěl žrtvu s narodom dělati.
-14 Koda uslyšali Apostoli Barnabas i Pavel, razdirati oděž svoju, vpadli medžu narod I kazali,
-15 I govoreče: Muži! Čto vy tvorite? I my jesmo ljudami, imajemo za vas Evangelje. Povědamo vam, byste se od tyh falšivyh bogov odvratili do Boga živučego, ktory učinil nebo i zemju i morje, i vse čto v njih jest.
-16 Bog v poslědnyh věkah dopustil vsim poganam hoditi po svojih dragah.
-17 Jednako ostavil samogo sebe bez svědočstva, čini dobro, davaje nam s neba děla dobre i dožd, napolnjaje krmoju i radostju srdca naše.
-18 I to govoreče uspokojili ljud, da ne požrtvovali jim.
-19 A prišli iz Antiohiji i iz Ikonija Židi, ktori podgovorili ljud i kamenovali Pavla, izvlěkali za město, mysleče, daby umrl.
-20 No sobrali se u njego učeniki, vstal všel v grad, a zautra odšel s Barnabasom do Derbije.
-21 I povědavše Evangelje tomu gradu, mnogo ljudij učil, vratil se do Listry, do Ikonija i do Antiohiji;
-22 Utvrdil duše učenikov i napominal, daby ostali v věrě, i govoreči: Črěz mnogo trudov nam trěba vhoditi do kraljevstva Božjego.
-23 I kako jih pozvali starši v každoj crkvi molili se s postami, prěporučali jih Gospodinu, v ktorogo uvěrili.
-24 I prěsedši Pisidiju, prišli do Pamfiliji.
-25 I povědavši slovo Božje v Pergě, pošli do Ataliji.
-26 I odtud pluli do Antiohiji, odkud byli oddani milosrdju Božjem k tomu dělu, ktoro završili.
-27 I kako tam prišli sobrali parafiju, oglasili, čto Bog črěz njih učinil, da poganam dveri věry otvoril.
-28 I žili tam nemalo vrěme s učenikami.
+1 I stalo se v Ikoniji, da (~že) zajedno vošli v synagogu Židov (~Jevrejev) i tako govorili, da (~že) uvěrilo veliko množstvo Židov (~Jevrejev) i Grekov.
+2 Ale Židi (~Jevreji), ktori (~koji) ne uvěrili, podgovorili i razgněvali duše poganov protiv bratov.
+3 Togda dolgo vrěme tam ostali i smělo govorili v Gospodu, ktory (~koj) svědčil o slovu Svojej milosti (~łaski[pl]) i davaje, da (~že) se dějali znamenja i čudesa črěz (~prěz) jih ruky.
+4 A množstvo grada (~města[cs,sk]) bylo razděljeno: jedni byli s Židami (~Jevrejami), a drugi s apostolami.
+5 A kogda pogani i Židi (~Jevreji) so svojimi načelnikami htěli (~iskali[bg]) napasti (~napadnut[ru]) na njih, daby jih sramotili i kamenovali (~ubili kamenjem),
+6 oni to uznali i utekli v grady (~města[cs,sk]) Likaonije, Listru i Derbu, i v vsu okolnu krajinu,
+7 i tam propovědali (~glasili) Evangelje.
+8 A v Listrě sěděl jedin muž, boljny (~hvory) na nogah, hromy od lona svojej matere (~majky), ktory (~koj) nikogda ne hodil.
+9 On slušal Pavla, kako govoril. I Pavel pogledal na njego i uviděl, da (~že) ima věru, da (~že) bude uzdravjeny,
+10 i rěkl silnym glasom: Vstani prosto na svoje nogy. I on vskočil i hodil.
+11 A kogda tolpy (~množstva ljudij) uviděli, čto Pavel učinil, voznesli svoj glas i govorili po likaonsky: Bogi stali se podobni ljudam i sošli k nam.
+12 I nazyvali Barnabasa Jupiter, a Pavla Merkurij, ibo (~zatože) on vodil slovo.
+13 I kaplan Jupitera, ktory (~koj) byl prěd gradom (~městom[cs,sk]), privedl byki i věnce k vratam i htěl (~iskal[bg]) s narodom prinesti žrtvu.
+14 Kogda to uslyšali apostoli Barnabas i Pavel, razdrli svoje odědže (~oblekla[bg]) i vskočili v tolpu (~množstvo ljudij), kričeči
+15 i govoreči: Muži, čemu to činite? I my jesmo smrtni ljudi, podobni vam, i propovědajemo (~glasimo) vam, dabyste se od tyh prazdnyh věčij (~stvar) obratili k živomu Bogu, ktory (~koj) učinil nebo i zemju i morje i vse, čto v njih jest.
+16 On v minulyh pokoljenjah dopustil vsim narodam hoditi po svojih putah (~stežkah).
+17 I ne ostavil samogo Sebe bez svědočstva, ibo (~zatože) činil dobro, davaje iz neba dožd i plodne vrěmena i napolnjajuči naše srdca jedlom i radostju.
+18 I to govoreči, jedva (~ledva) uspokojili tolpy (~množstva ljudij), daby jim ne prinosili žrtvy.
+19 Ale prišli něktori Židi (~Jevreji) iz Antiohije i Ikonije, podgovorili tolpy (~množstva ljudij), kamenovali (~ubivali kamenjem) Pavla i vlěkli jego von iz grada (~města[cs,sk]), mysleči, da (~že) jest mrtvy.
+20 Ale kogda učeniki jego obstupili (~okružili), vstal i vstupil v grad (~město[cs,sk]), i na drugy denj odšel s Barnabasom do Derby.
+21 I kogda propovědali (~glasili) Evangelje tomu gradu (~městu[cs,sk]) i naučili mnogyh, vratili se do Listry i Ikonije i Antiohije,
+22 i utvrdžali duše učenikov i napominali jih, daby ostali v věrě, i govorili, da (~že) nam trěba črěz (~prěz) mnoge bědy vojdti v Kraljevstvo Božje.
+23 I kogda jim postavili starějših v každoj (~vsakoj) crkvě i pomolili se s postom, poručili jih Gospodu, v ktorogo (~kojego) uvěrili.
+24 I prošli Pisidiju i prišli v Pamfiliju.
+25 I kogda govorili slovo Gospodnje v Perge, sošli v Ataliju.
+26 I odtud odplyvli do Antiohije, odkud byli poručeni (~prědani) milosti (~łasce[pl]) Božjej za dělo, ktoro (~koje) izpolnili.
+27 A kogda prišli i sobrali crkvu, pověděli (~govorili), koliko Bog s njimi učinil i da (~že) otvoril poganam dveri (~vrata) věry.
+28 I ostali ne malo vrěmena s učenikami.
 
 ## Razděl 15
 
-1 I něktori prišli iz Judejskoj zemje naučiti bratov: Kak ne obrěžete se po obyčaju Mojzesa, ne možete byti spaseni.
-2 Črěz to iměli Pavel i Barnabas nemaly spor s njimi, postanovili, aby Pavel i Barnabas i něktori drugi iz njih šli do Apostolov i do starših do Jerusalema, s radi togo spora.
-3 Oni togdy byli proščani od parafiji, šli črěz Feniciju i Samariju, povědajuči o odvračenju poganov i učinili veliku radost vsim bratam.
-4 A kogda prišli do Jerusalema, byli prijeti od parafiji i od Apostolov, i starših, i pověděli, čto Bog črěz njih činil.
-5 No vstali něktori iz sekty Farizejev, ktori uvěrili, govoreči: Da jih trěba obrězati i prikazati jim, aby hovali zakon Mojzesa.
-6 Sobrali se togdy Apostoli i starši, aby mysliti o tom dělu.
-7 A kogda byl veliki spor o tom, vstal Petr, rěkl jim: Brati! vy věte, da od davnyh dni Bog mene izbral medžu vami, aby črěz usta moje pogani slušali slovo Evangelja i uvěrili.
-8 A Bog, ktory zna srdca, izdal jim svědočstvo, davši jim Duha Svetogo, kako i nam.
-9 I ne učinil nikakoj raznici medžu nami a njimi, kak věroju očistil srdca jih.
-10 I tak v tutom momentu, za čto pokušate Boga, kladuči jarmo na šiju učenikov, ktorogo ni otci naši, ni jesmo smogli nesti?
-11 No črěz milosrdje Gospodina Jesusa Hristosa věrimo, da budemo spaseni tym sposobom, kako i oni.
-12 I molčala cěla tolpa, a slušali Barnabasa i Pavla, ktori pověděli, kako veliki znamena i čudesa činil Bog črěz njih medžu poganami.
-13 A kogda oni molčali, odgovoril Jakob, govoreči: Brati! slušajte mene.
-14 Simon pověděl, kako Bog najprvo prišel do poganov, aby iz njih sdělal narod imena svojego.
-15 A s tym soglaset se slova prorokov, kako jest napisano:
-16 Potom vrnu, i postavju palatku zgubjenu Davida postaviti.
-17 Daby ti, ktori ostali iz ljudij, iskali Gospodina, i vse narody, nad ktorymi prizyvano ime moje, govori Gospodin, ktory to vse čini.
-18 Znane sut od věka vse jego děla Bogu.
-19 Zato moje mněnje jest, daby ne trevožiti tyh, ktori se iz poganov k Bogu odvračajut.
-20 No povinno pisati jim, daby se strimali od molitvy do falšivyh bogov i od bluda, i od věčij udušenyh, i od krvi.
-21 Ibo Mojzes od davnyh věkov ima v každom gradu tyh, ktori jego povědajut i jego v synagogah na každu subotu čitajut.
-22 Togda se podobalo Apostolam i staršim i cěloj parafiji, daby izbrani byli muži, i poslati jih do Antiohiji s Pavlom i s Barnabasom, to jest Judasa, ktorogo zvali Barnabasom, i Silasa. Muži znamenitymi medžu bratami.
-23 I dali jim pismo do ruky: Apostoli i starši bratam, ktori sut iz poganov I sut v Antiohiji i v Syrii, i v Kiliciji, zdravja želajemo;
-24 ibo jesmo čuli, da něktori izševše od nas, trevožili vas slovami svojimi, oslabjajuči duši vaše, a govoreči, že trěbujete se obrězati i zakon hovati, čego jesmo jim ne kazali sdělati.
-25 Stalo se nam jedinosmyslno sobranym, poslati do vas mužev izbranyh s milymi našimi, Barnabasom i s Pavlom,
-26 S ljudami, ktori izdali duše svoje za imene Gospodina našego, Jesusa Hristosa.
-27 Ibo posljemo Judasa i Silasa, ktori vam to ustami tože povědut.
-28 Stalo se Duhu Svetomu i nam, daby ne kladli na vas nikakogo brěmena, kromě tyh věčij potrěbnyh;
-29 Da byste se strimati od žrtv za falšivyh bogov, i od krvi, i od věčij udušenyh, i od bluda. Jestli togo ježe se strimate, dobro učinite. Imějte se dobro.
-30 A tako oni byli odpravjeni, prihodiši do Antiohiji, a kak sobrali parafiju, oddali list.
-31 I kogda pročitali to, radovali se.
-32 A Judas i Silas, buduči takože prorokami, dolgymi slovami napominali bratov i utvrdžali jih.
-33 A živši tam nemalo vrěme, byli odpravjeni s želanjem mira od bratov k Apostolam.
-34 No Silas htěl tam ostati.
-35 Takože Pavel i Barnabas žili v Antiohiji, učeči i povědajuči s mnogymi inymi ljudami slovo Gospodina.
-36 A po několiko dnjah rěkl Pavel Barnabasu: Vrnimo se, navědimo bratov naših po vsih gradah, v ktoryh jesmo pověděli slovo Gospodina, kak jim se vede.
-37 Togdy Barnabas radil, daby s soboju vzeli i Joana, ktory byl zvany Marko.
-38 No Pavel ne htěl vzeti s soboju togo, ktory odšel od njih iz Pamfilije, a ne htěl jim pomogti s trudom.
-39 I medžu njimi byl veliky spor i odšel jedin od drugogo, a Barnabas vzel s soboju Marka, plul do Cypry.
-40 No Pavel izbravši sebe Silasa, izšel, buduči poručeny milosrdju Božjej od bratov:
-41 I prěhodil črěz Siriju i Ciliciju, utvrdžajuči parafije.
+1 I něktori, ktori (~koji) sošli iz Judeje, učili bratov: Jestli se ne obrěžete po obyčaju Mojzesa, ne možete byti spaseni.
+2 Kogda togda nastal ne maly spor Pavla i Barnabasa protiv njih, rěšili (~postanowili[pl],rozhodli[cs],odlučili[sr]), da (~že) Pavel i Barnabas i něktori drugi iz njih pojdut k apostolam i starějšim v Jerusalem iz povoda togo pytanja (~voprosa[ru]).
+3 Togda oni, provodženi od crkvy, prohodili črěz (~prěz) Feniciju i Samariju i pověděli (~govorili), kako se pogani obratili; i činili veliku radost vsim bratam.
+4 A kogda prišli do Jerusalema, byli prijeti od crkvy i od apostolov i starějših, i pověděli (~govorili), koliko Bog s njimi učinil.
+5 Ale vstali něktori iz sekty farisejev, ktori (~koji) uvěrili, i govorili, da (~že) jih trěba obrězati i prikazati jim shranjati zakon (~prawo[pl]) Mojzesa.
+6 I sobrali se apostoli i starějši, daby razsudili o toj věči.
+7 A kogda byl veliky spor, vstal Petr i rěkl jim: Muži brati, vy znajete, da (~že) od davnyh dnjev Bog izbral medžu nami, daby pogani črěz (~prěz) moje usta uslyšali slovo Evangelja i uvěrili.
+8 I Bog, ktory (~koj) znaje srdca, svědčil jim, kogda jim dal Duha Svetogo kako i nam,
+9 i ne učinil nijednoj razliky (~różnicy[pl]) medžu nami i njimi, kogda věroju očistil jih srdca.
+10 Togda tutčas (~nyně) čemu pokušajete Boga, kladuči jarmo na šije učenikov, ktorogo (~kojego) ni naši otci, ni my ne mogli nesti?
+11 Ale věrimo, da (~že) budemo spaseni črěz (~prěz) milost (~łaskę[pl]) Gospoda Jesusa Hristosa, kako i oni.
+12 I vse množstvo molčalo i slušalo Barnabasa i Pavla, ktori (~koji) pověděli (~govorili), kake velike znamenja i čudesa Bog učinil črěz (~prěz) njih medžu poganami.
+13 I kogda prěstali govoriti, odgovoril (~odpověděl) Jakob, govoreči: Muži brati, slušajte mene.
+14 Simon pověděl (~govoril), kako Bog najprvo posětil (~odwiedził[pl],navštívil[cs]) pogan, daby iz njih vzel narod za Svoje ime.
+15 I s tym sut soglasne slova prorokov, kako jest napisano:
+16 Poslě togo se vratim i snova postavju šator (~namiot[pl]) Davida, ktory (~koj) padl, i jego razvaliny snova postavju i vozdvignu (~podnimu) jego,
+17 daby ostali ljudi iskali (~probovali najdti) Gospoda, i vsi narody, nad ktorymi (~kojimi) jest prizvano Moje ime, govori Gospod, ktory (~koj) to čini.
+18 Od věka jest Gospodu znano Jego dělo.
+19 Zato ja sudžu, da (~že) ne trěba trevožiti tyh, ktori (~koji) se iz poganov obračajut (~obraćaju[sr]) k Bogu,
+20 ale napisati jim, daby se hranili od nečistoty idolov i od bluda i od udušenogo i od krvi.
+21 Ibo (~zatože) Mojzes od davnyh vrěmen ima v každom (~vsakom) gradu (~městu[cs,sk]) tyh, ktori (~koji) jego propovědajut (~glasijut) v synagogah, kde se čita každu (~vsaku) subotu.
+22 Togda se spodobalo apostolam i starějšim so vseju crkvoju izbrati iz sebe mužev i poslati jih do Antiohije s Pavlom i Barnabasom: Judasa, ktory (~koj) se nazyval Barsabas, i Silasa, prvyh mužev medžu bratami.
+23 I napisali črěz (~prěz) jih ruky: Apostoli i starějši brati bratam iz poganov, ktori (~koji) sut v Antiohiji i Siriji i Kilikiji: pozdrav (~zdravje).
+24 Ibo (~zatože) jesmo slyšali, da (~že) něktori, ktori (~koji) izšli od nas, smutili vas slovami i potresli vaše duše, a my jim to ne prikazali,
+25 spodobalo se nam, sobranym zajedno, izbrati mužev i poslati jih k vam s našimi najmilějšimi Barnabasom i Pavlom,
+26 ljudami, ktori (~koji) dali svoje duše (~svoj život (~žitje)) za ime našego Gospoda Jesusa Hristosa.
+27 Togda jesmo poslali Judasa i Silasa, ktori (~koji) vam i sami ustno povědut to samo.
+28 Ibo (~zatože) spodobalo se Duhu Svetomu i nam ne klasti na vas nijednogo brěmena veče od togo, čto jest potrěbno:
+29 dabyste se hranili od žrtv idolam i od krvi i od udušenogo i od bluda; jestli se toj budete hraniti, dobro učinite. Budte zdravi.
+30 Togda oni byli odpuščeni i sošli do Antiohije, i sobrali množstvo i prědali pismo.
+31 I kogda jego pročitali, radovali se utěšenju.
+32 A Judas i Silas, ibo (~zatože) i sami byli proroki, mnogymi slovami utěšili bratov i utvrdili jih.
+33 I kogda tam ostali něktoro vrěme, byli odpuščeni s mirom od bratov k tym, ktori (~koji) jih poslali.
+34 Ale Silasu spodobalo se tam ostati, a Judas odšel sam do Jerusalema.
+35 A Pavel i Barnabas ostali v Antiohiji, učili i s mnogymi drugymi propovědali (~glasili) slovo Gospodnje.
+36 A poslě několiko dnjev rěkl Pavel Barnabasu: Vratimo se i posětimo (~odwiedzimy[pl]) bratov po vsih gradah (~městah[cs,sk]), v ktoryh (~kojih) jesmo propovědali (~glasili) slovo Gospodnje, kako se imajut.
+37 A Barnabas htěl (~iskal[bg]) vzeti so soboju i Joana, ktory (~koj) se nazyval Marko.
+38 Ale Pavel sudil, da (~že) ne trěba vzeti togo, ktory (~koj) odšel od njih iz Pamfilije i ne šel s njimi na dělo.
+39 I nastal spor, tako da (~že) se razdělili jedin od drugogo; i Barnabas vzel Marka i odplyvl do Cipra.
+40 A Pavel izbral Silasa i odšel, poručeny (~prědany) od bratov milosti (~łasce[pl]) Božjej.
+41 I prohodil Siriju i Kilikiju i utvrdžal crkvy, i prikazyval shranjati zapovědi apostolov i starějših.
 
 ## Razděl 16
 
-1 I prišel do Derby i do Lystry, I vot, byl učenik někaky, imenom Timoteus, syn někakoj ženy židovkoj věrnoj i otca Greka.
-2 O njem svědčili brati, ktori byli v Lystrě i v Ikoniji.
-3 Htel že Pavel, aby on šel s njim, i vzel jego, obrězal jego radi Židov, ktori sut v ovom městu; ibo vsi věděli, že jego otec byl Grekom.
-4 I kako hodili po gradah, prědavali jim do hranjenja rěšenja, ktore byly ustanovjene od Apostolov i starših iz Jerusalema.
-5 I tak crkvi utvrdžali v věrě i uveličali jih v čislom každom dnjem.
-6 Kogda prěšli Frygiju i Galatsku krajinu, kazal jim Duha Svety, aby ne pověděli slova Božjego v Aziji,
-7 prišli do Miziji, probovali pojdti do Bitiniji, no jim Duh Jesusa ne dopustil.
-8 I prěševši Miziju, se spustili do Troady.
-9 I ukazalo se Pavlu v noči viděnje: muž někaky Makedonec stoječi, proseči jego i govoreči: Prijdi do Makedoniji i pomoži nam.
-10 I viděvši to viděnje, jesmo se starali o to, kako by my mogli pojdti do Makedoniji, buduči uvěrjeni, da nas Gospodin pozval, aby my jim kazali Evangelje.
-11 Odplyvši iz Troady, pravo běgali do Samotraciji, i zautra do Neapoli.
-12 I odtud do Filipi, do grada v prvom dělu Makedoniji v novom poseljenju; I jesmo ostali v tom gradu několiko dni.
-13 I v den suboty jesmo izšli prěd grad k rěkě, kde obyčajno byvajut molitvy, i seduči my govorili k ženam, ktore tam byli sobrane.
-14 I něktora žena, imenom Lidija, ktora purpur prodavala v gradu Tjatirskom, Boga boječa se, poslušala; I Gospod otvoril jej srdce, aby spěšno poslušala to, čto Pavel govoril.
-15 I kako se pokrestila ona i dom jej, prosila, govoreči: Kak mně jeste posudili věrnoju byti Gospodinu. Prijdite do doma mojego žiti; i prinudžala nas.
-16 I stalo se, kogdy jesmo pošli na molitvu, da něktora děvka, ktora iměla duha jasnovidca i svojim gospodinam prinosila veliku lihvu, běgala nam.
-17 Ta hodeči za Pavlom i za nami, kazala, govoreči: Ti ljudi sut slugami Boga Najvysšego, ktori nam povědajut put izbavjenja.
-18 A to činila črěz mnogo dni; no Pavel srdil se nad tym i rěkl ovomu duhu: Prikažu ti v imeni Jesusa Hristosa, aby ty izšel iz nje. I izšel v ovoj že časině.
-19 A viděli gospodini jej, da izgynula naděja lihvy jih, pojmavši Pavla i Silasa, tegnuli jih na trg prěd ured,
-20 A postavivši jih prěd uredom, rěkli: Ti ljudi činet zaměšanje v našem gradu, buduči Židami:
-21 I povědajut obyčaje, ktoryh se nam ne godi prijmati i ne zahovati, ibo jesmo Rimjanami.
-22 I vstal narod protiv njim, a ured kazali jim razdrti oděž jih, bičevati rozgami.
-23 A kogdy jim mnogo ran zadali, kydnuli jih do vezenja, kazali vezenskoj straži, aby jih dobro strěgl.
-24 Ibo prijel taky razkaz, vsadil jih do najglubšego vezenja, a nogy jih zaključil v kladě.
-25 A o polnoči Pavel i Silas molili se, hvalili Boga pěsnjami, tako že jih slyšali vezni.
-26 I stalo bystro veliki zemjetresenje, da se porušili zemja vezenja, i v tutom momentu se otvorili vse dveri, i vsih byli voljni.
-27 A probudivša se vezenska straža i uzrěvša otvorjene dveri u vezenja, iztegnul meč, I htěl sam sebe ubiti, mněvajuči, da vezni utekli.
-28 No Pavel kriknul glasom velikym, govoreči: Ne čini sobě ničego zlogo: ibo jesmo tu.
-29 A prikazavši zasvětiti, vpadl tam, a držeči se pripadl k nogam Pavla i Silasa:
-30 A izvedši jih iz vezenja, rěkl: Gospodine! Čto imam činiti, byh byl izbavjeny?
-31 A oni rěkli: Věri v Gospodina Jesusa Hristosa, i budeš spaseny, ty i tvoj dom.
-32 I pověděli jemu slovo Gospodina i vsim, ktori byli v domu jego.
-33 A vzel jih v ovoj časině v noči do sebe, omyl rany jih i dal sebe pokrestiti i cěly dom jego.
-34 A vvedši jih do domu svojego, gotovil jim jedu i veselil se so vsim domom svojim, uvěrivši Bogu.
-35 A kogdy byl den, poslal načelnik grada slugi suda, govoreči: Izpustite ovyh ljudij.
-36 I oglasila straža te slova Pavlu, da načelnik grada poslal, aby byli izpuščeni: izojdite, idite v pokoju.
-37 No jim Pavel rěkl: bičevali nas javno rozgami ne osudženyh, hot jesmo Rimjanami, kydnuli do temnice; a tutčas nas tiho izganjajut? Ničto iz togo; no sami nehaj prijdut i izvedut nas.
-38 Togdy pověděli načelniku grada slugi suda te slova. I bojali se, uslyšavši, da byli Rimjanami.
-39 A prišli, poprosili jih, a izvedši jih, prosili jih, aby izšli iz grada.
-40 Izševši že iz temnice, pošli do doma Lidiji. Posěčajuči bratov, utěšili jih i odšli.
+1 I prišel do Derby i Listry. I gledaj, tam byl jedin učenik, imenem Timotej, syn věrnoj ženy Židovky (~Jevrejky), a jego otec byl pogan.
+2 O njem dobro svědčili brati, ktori (~koji) byli v Listrě i Ikoniji.
+3 Pavel htěl (~iskal[bg]), daby šel s njim, i vzel jego i obrězal jego iz povoda Židov (~Jevrejev), ktori (~koji) byli v tyh městah, ibo (~zatože) vsi znali, da (~že) jego otec byl pogan.
+4 A kogda prohodili grady (~města[cs,sk]), prědavali jim, daby shranjali rěšenja (~postanowienia[pl],rozhodnutí[cs],odluke[sr]), ktore (~koje) byli ustanovjene od apostolov i starějših v Jerusalemu.
+5 I crkvy se utvrdžali v věrě i každy (~vsaky) denj rastli v čislu.
+6 I prošli Frigiju i krajinu Galatije, ibo (~zatože) jim Duh Svety zabranil govoriti slovo Božje v Aziji.
+7 A kogda prišli v Miziju, probovali idti v Bitiniju, ale Duh Jesusa jim ne dopustil.
+8 I kogda prošli Miziju, sošli do Troady.
+9 I v noči se Pavlu javilo viděnje: jedin muž Makedonec stojal i prosil jego, govoreči: Prijdi v Makedoniju i pomoži nam.
+10 A kogda uviděl to viděnje, momentalno jesmo iskali, kako pojdti v Makedoniju, znajuči, da (~že) nas Bog pozval propovědati (~glasiti) jim Evangelje.
+11 Togda jesmo odplyvli iz Troady i pravo prišli do Samotrakije i na drugy denj do Neapolja,
+12 i odtud do Filipi, ktory (~koj) jest prvy grad (~město[cs,sk]) toj česti Makedonije, kolonija. I byli jesmo v tom gradu (~městu[cs,sk]) několiko dnjev i razgovarjali.
+13 A v denj suboty jesmo izšli von iz vrat k rěkě, kde, kako jesmo myslili, bylo město molitvy. I sědli jesmo i govorili ženam, ktore (~koje) se tam sobrali.
+14 I jedna žena, imenem Lidija, ktora (~koja) prodavala purpur, iz grada (~města[cs,sk]) Tijatiry, ktora (~koja) čtila Boga, slušala; i Gospod otvoril jej srdce, daby slušala to, čto Pavel govoril.
+15 A kogda byla kreščena i jej dom, prosila nas, govoreči: Jestli jeste mene sudili věrnu Gospodu, vojdite v moj dom i ostanite. I prinudila nas.
+16 I stalo se, kogda jesmo šli na molitvu, da (~že) nam vyšla naprotiv jedna děvčina, ktora (~koja) iměla duha gadanja (~prorokovanja) i ktora (~koja) prinosila svojim gospodaram veliky dohod (~zysk[pl],zisk[cs],dobit[sr]) gadanjem (~prorokovanjem).
+17 Ona šla za Pavlom i za nami i kričala, govoreči: Ti ljudi sut slugy Boga Najvysšego, ktori (~koji) vam govoret o puti (~stežkě) spasenja.
+18 I to činila mnogo dnjev. Ale Pavel byl smutny, obratil se i rěkl duhu: Prikazyvaju ti v imenu Jesusa Hristosa: Izojdi iz njej. I izšel v tu samu časinu.
+19 A kogda jej gospodari uviděli, da (~že) izšla jih naděja na dohod (~zysk[pl],zisk[cs],dobit[sr]), shvatili Pavla i Silasa i vlěkli jih na trg k načelnikam.
+20 I privedli jih k načelnikam grada (~města[cs,sk]) i rěkli: Ti ljudi smučajut (~uznemiravaju[sr]) naš grad (~město[cs,sk]), ibo (~zatože) sut Židi (~Jevreji),
+21 i učet obyčaje, ktoryh (~kojih) nam ne jest dozvoljeno prijmati ni činiti, ibo (~zatože) jesmo Rimjani.
+22 I narod vstal protiv njih, i načelniki razdrli jim odědže (~oblekla[bg]) i prikazali jih biti prutami.
+23 I kogda jim dali mnogo udarov, dali jih v vezenje (~tjurmu[ru],zatvor[sr]) i prikazali straži vezenja (~tjurmy[ru],zatvora[sr]), daby jih dobro strěgla.
+24 On, kogda prijel taky prikaz, dal jih v najglubšu čest vezenja (~tjurmy[ru],zatvora[sr]) i zatvoril (~zamknął[pl]) jih nogy v kladu.
+25 A o polnoči Pavel i Silas molili se i hvalili Boga, i slyšali jih ti, ktori (~koji) byli v vezenju (~tjurmě[ru],zatvoru[sr]).
+26 I naglo (~iznenada[sr],vnezapno[ru]) stalo se veliko tresenje zemje, tako da (~že) se zatresli osnovy (~temelji) vezenja (~tjurmy[ru],zatvora[sr]); i momentalno otvorili se vse dveri (~vrata), i vsim spadli okovy.
+27 A straž vezenja (~tjurmy[ru],zatvora[sr]) probudil se, i kogda uviděl otvorjene dveri (~vrata) vezenja (~tjurmy[ru],zatvora[sr]), iztegnul (~vytegnul) meč i htěl (~iskal[bg]) se ubiti, mysleči, da (~že) svezani utekli.
+28 Ale Pavel kriknul silnym glasom, govoreči: Ne čini sobě ničego zlogo, ibo (~zatože) vsi jesmo tut.
+29 Togda poprosil světlo, vstupil vnutri i, tresuči se, padl k nogam Pavla i Silasa,
+30 i izvedl jih von i rěkl: Gospodari, čto mi trěba činiti, dabyh byl spaseny?
+31 A oni rěkli: Věri v Gospoda Jesusa, i budeš spaseny ty i tvoj dom.
+32 I govorili jemu slovo Gospodnje i vsim, ktori (~koji) byli v jego domu.
+33 I vzel jih v tu časinu noči i umyl jih rany, i momentalno byl kreščeny on i ves (~cěly) jego dom.
+34 I kogda jih privedl v svoj dom, postavil jim stol, i radoval se so vsim svojim domom, ibo (~zatože) uvěril v Boga.
+35 A kogda nastal denj, načelniki poslali služebnikov, govoreči: Pusti tyh ljudij.
+36 I straž vezenja (~tjurmy[ru],zatvora[sr]) pověděl (~govoril) te slova Pavlu: Načelniki poslali, daby vas pustili; togda tutčas (~nyně) izojdite i idite s mirom.
+37 Ale Pavel jim rěkl: Bili nas javno, ne osudženyh, ljudij Rimjanov, i dali nas v vezenje (~tjurmu[ru],zatvor[sr]), i tutčas (~nyně) nas tajno izganjajut? Ne tako; ale nehaj prijdut i sami nas izvedut.
+38 I služebniki pověděli (~govorili) te slova načelnikam. I oni se prěstrašili, kogda uslyšali, da (~že) sut Rimjani.
+39 I prišli i prosili jih, i izvedli jih i prosili, daby odšli iz grada (~města[cs,sk]).
+40 I kogda izšli iz vezenja (~tjurmy[ru],zatvora[sr]), vstupili k Lidiji, i kogda uviděli bratov, utěšili jih i odšli.
 
 ## Razděl 17
 
-1 A prěševši Amfipol i Apoloniju, prišli do Fesaloniki, kde byla židovska synagoga.
-2 Togda Pavel po svojemu obyčaju všel do njih, i črěz tri suboty kazal jim iz Pisma.
-3 Pokazal to, da Hristos iměl stradati i vstati od mrtvyh, i da Jesus jest Hristosom, o ktorom ja vam povědam.
-4 I uvěrili něktori iz njih, podključili se Pavlu i Silasu, i tož velika tolpa nabožnyh Grekov, i žen dvorjanskyh nemalo.
-5 No Židi, ktori ne uvěrili, iměli zavist, vzeli k sobě něktoryh legkomyslnyh i zlyh mužev, a sobravši gromadu učinili razdor v gradu. Prišli do doma Jazona, iskali jih, aby jih izvedli prěd ljud.
-6 A ne našli jih, tegnuli Jazona i něktoryh bratov do starših grada, kriknuli: "Vot ti, ktori cěly grad razčulili, i tu tož prišli;
-7 I tyh prijel Jazon; a ti vsi činet protiv carskyh dekretov, povědajuči, da jest iny car, Jesus."
-8 A tako razčulili prosty ljud i starših grada, ktori to slyšali.
-9 No kogdy prijeli dostatočne zaručenje od Jazona i od inyh, pustili jih.
-10 A brati skoro v noči poslali Pavla i Silasa do Berei; Kogdy oni tam prišli, vošli do židovskoj synagogy.
-11 A oni byli bolje dvorjanski než ti, ktori byli v Fesaloniki, ktori prijeli slovo Božje s vsimi radostami, v každy den čitali Pismo, či ono tož tak mysli.
-12 Zato mnogo jih iz njih uvěrilo, i tož greckyh žen dvorjanskyh i mužev nemalo.
-13 A kogda Židi iz Fesaloniki se dověděli, čto v Berei povědano bylo slovo Božje od Pavla, prišli tudy, podstrěknuli prosty ljud.
-14 No brati skoro poslali Pavla, aby šel do morja; a Silas i Timoteus tam ostali.
-15 A ti, ktori vodili Pavla, provodili go až do Atena, a cělo prikazanje do Sila i do Timoteusa, aby čim skorěje prišli do njego, odšli.
-16 I poka Pavel čekal na njih v Atenah, jego duh v njim se porušil, ibo viděl ov grad oddany osvečanju falšivyh bogov.
-17 I tako on iměl razgovory s Židami i s nabožnymi ljudami, v synagogě i na trgu v každy den.
-18 Togda něktori iz epikurejcev i stoikov sporili se s njim, a něktori govorili: Čto že tut toj donositelj hče govoriti? A drugi: On oglasiteljem novyh bogov; ibo jim o Jesusu i vozkrešenju pověděl.
-19 I hvatili jego, vedli do Areopaga, govoreči: Možemo li věděti, čto to jest za nova nauka, ktoru ty povědaš?
-20 Ibo někake čudže věči prinosiš do ušij naših; hčemo tako věděti, čto že iz togo imaje byti?
-21 (A vsi Atenjani i čudži gosti ničim inym se ne bavili, toliko povědanjem abo slušanjem novin.)
-22 Togda Pavel, stanuvši v srědě Areopaga, rěkl: Muži Atenjski! Iz každoj měri vas vidžu nadměrno nabožnyh.
-23 Ibo prěhodeči se i zirknuči na vaši obrazy bogov, jesm našel oltar, na ktorom napisano: Neznajemomu Bogu. Ktorogo tako ne znajuči hvalite, togo ja vam povědam.
-24 Ibo Bog, ktory učinil svět i vse, čto na njem, toj byvši Gospodinom neba i zemji, ne žive v crkvah rukami činjenyh.
-25 Ni rukami ljudskymi hvaleny byvaje, kakoby čego potrěboval. On da vsim život i dyh, i vse.
-26 I učinil iz jednoj krvi cěly narod ljudski, aby žil po vsem licu zemji, razlagal prěd tym časy i razlagal granice žitja na njih;
-27 Aby iskali Gospodina, aby jego čuli i našli, hot od každogo iz nas ne jest daleko.
-28 Ibo v njem živemo i divimo se, i jesmo, kako i něktori iz vaših poetov pověděli: Jesmo i jesmo rodinoju jego.
-29 Byvši takoju rodinoju Božja, ne imamo mysliti, aby on byl podobny zlatu abo srěbru, abo hudožstvo ljudskomu, abo izmyslu člověčskomu.
-30 Tako prěgledal Bog časy toj nevědomosti, no tutčas oglasi ljudam vsim vesde, aby pokajali se;
-31 Iže on ustanovil den, v ktorom on bude sudil cěly svět v spravědlivosti po mužu, kogo on naznačil na to. Aby každy o tom uvěril, vozkresil jego od mrtvyh.
-32 A uslyšavši o vozkrešenju, jedni se zasmějali, a drugi govorili: Budemo te snova o tom slušati.
-33 I tako Pavel izšel iz srědišča jih.
-34 A něktori muži podključali se jemu i uvěrili, medžu ktorymi byl Dionizijus Areopagit i žena imenom Damara i drugi s njimi.
+1 A kogda prošli Amfipol i Apoloniju, prišli do Tesaloniki, kde byla synagoga Židov (~Jevrejev).
+2 I Pavel po svojemu obyčaju vstupil k njim i tri suboty razgovarjal s njimi o Pismah,
+3 objasnjajuči i pokazyvajuči, da (~že) Hristos iměl stradati i vstati iz mrtvyh, i da (~že) toj jest Hristos, Jesus, ktorogo (~kojego) vam ja glašu.
+4 I něktori iz njih uvěrili i podključili se k Pavlu i Silasu, i takože veliko množstvo nabožnyh (~pobožnyh) Grekov i ne malo znamenityh žen.
+5 Ale Židi (~Jevreji), polni zavisti, vzeli k sobě něktoryh zlyh mužev iz prostogo naroda, sobrali tolpu (~množstvo ljudij) i pobudili grad (~město[cs,sk]); i stali pri domu Jasona i iskali jih, daby jih izvedli prěd narod.
+6 I kogda jih ne našli, vlěkli Jasona i něktoryh bratov k načelnikam grada (~města[cs,sk]), kričeči: Ti, ktori (~koji) buntujut ves (~cěly) svět, prišli i sem,
+7 i Jason jih prijel; i vsi oni dělajut protiv prikazov cěsara, govoreči, da (~že) jest iny kralj, Jesus.
+8 I pobudili narod i načelnikov grada (~města[cs,sk]), ktori (~koji) to slyšali.
+9 I kogda prijeli poručenje (~zalog,gvarancija) od Jasona i od drugyh, pustili jih.
+10 A brati momentalno v noči poslali Pavla i Silasa v Bereju. Kogda tam prišli, vstupili v synagogu Židov (~Jevrejev).
+11 Ti byli blagorodnějši (~plemenitiji[sr]) od tyh, ktori (~koji) byli v Tesaloniki; prijeli slovo so vseju ohotoju (~gotovnostju) i každy (~vsaky) denj izslědovali Pisma, či (~li) se to tako imaje.
+12 I mnogi iz njih uvěrili, i takože ne malo uvažanyh poganskyh žen i mužev.
+13 A kogda Židi (~Jevreji) v Tesaloniki uznali, da (~že) i v Berejě Pavel propovědal (~glasil) slovo Božje, prišli i tam, pobudžajuči i smučajuči (~uznemiravajuči[sr]) narod.
+14 I togda brati momentalno poslali Pavla, daby šel až k morju; a Silas i Timotej tam ostali.
+15 A ti, ktori (~koji) provodili Pavla, privedli jego až do Aten; i kogda prijeli od njego prikaz za Silasa i Timoteja, daby čim skoro prišli k njemu, odšli.
+16 A kogda Pavel jih čekal v Atenah, jego duh v njem byl pobudženy, ibo (~zatože) viděl, da (~že) grad (~město[cs,sk]) jest prědany idolam.
+17 Togda razgovarjal v synagogě s Židami (~Jevrejami) i s nabožnymi (~pobožnymi), i na trgu každy (~vsaky) denj s tymi, ktori (~koji) tam byli.
+18 I něktori filozofi epikurejci i stoiki sporili s njim, i jedni govorili: Čto hče skazati (~povědati) toj bezumnik (~głupiec[pl],hlupák[cs])? A drugi: Kaže se, da (~že) glasi čudžih bogov; ibo (~zatože) jim glasil Jesusa i vozkrešenje.
+19 I vzeli jego i vedli (~vodili) do Areopaga, govoreči: Možemo li (~či) znati, čto jest to novo učenje, o ktorom (~kojem) ty govoriš?
+20 Ibo (~zatože) prinosiš někake nove věči v naše uši; togda hčemo znati, čto to imaje znači.
+21 (A vsi Atenjani i čudžinci, ktori (~koji) tam živut, ne iměli vrěmene ni na čto drugo, jedino (~toliko) govoriti ili (~abo) slušati něčto novo.)
+22 I Pavel stal posrěd Areopaga i rěkl: Muži Atenjani, vidžu, da (~že) jeste vo vsem kako by prěmnogo nabožni (~pobožni).
+23 Ibo (~zatože) kogda jesm prohodil i gledal na vaše obrazy bogov, našel jesm i oltar, na ktorom (~kojem) bylo napisano: Neznajemomu Bogu. Togo, kogo (~kojego) ne znajuči čtite, togo ja vam glašu.
+24 Bog, ktory (~koj) stvoril svět i vse, čto jest v njem, buduči Gospodom neba i zemje, ne žive v hramah, ktore (~koje) sut sdělane rukami,
+25 ni ne jest čtimy rukami ljudskymi, kako by čego potrěboval, ibo (~zatože) On sam davaje vsim život (~žitje), dyhanje i vse.
+26 I On sdělal iz jedinogo ves (~cěly) rod ljudij, daby žili na vsej zemji, i ustanovil vrěmena i granice jih žitja,
+27 daby iskali Boga, či (~li) by Jego mogli dotknuti ili (~abo) najdti, ale On ne jest daleko od každogo (~vsakogo) iz nas.
+28 Ibo (~zatože) v Njem živemo, dvigajemo se i jesmo, kako i něktori iz vaših poetov rěkli: Ibo (~zatože) i my jesmo Jego rod.
+29 Togda, buduči rodom Božjim, ne trěba nam mysliti, da (~že) božstvo jest podobno zlatu ili (~abo) srěbru ili (~abo) kamenju, izrězanomu umětnostju (~sztuką[pl],iskusstvom[ru]) i mysljenjem člověka.
+30 I Bog prěgledal vrěmena togo neznanja, ale tutčas (~nyně) prikazyvaje ljudam, daby vsi na vsakom městu se pokajali,
+31 zatože (~ibo) ustanovil denj, v ktory (~koj) bude suditi svět v pravdě (~istině) črěz (~prěz) muža, ktorogo (~kojego) ustanovil, davajuči vsim věru tym, da (~že) Jego vozkresil od mrtvyh.
+32 A kogda uslyšali o vozkrešenju mrtvyh, jedni se smějali, a drugi rěkli: Budemo te slušati o tom snova.
+33 Tako Pavel izšel iz srědiny jih.
+34 Ale něktori muži se k njemu podključili i uvěrili; medžu njimi byl i Dionisij Areopagit i žena, imenem Damaris, i drugi s njimi.
 
 ## Razděl 18
 
-1 Potom Pavel odšel iz Ateny i prišel do Korinta;
-2 i našel něktorogo žida, imenom Akvila, rodom iz Ponta, ktory nedavno prišel iz Italije s Priskilloju, ženoju svojeju (ibo Klavdijus htěl, aby vsi židi odšli iz Rima), i prišel do njego;
-3 Ibo byl on togo samogo remesla, žil pri njih i rabotal; ibo remeslo jih bylo dělati palatky.
-4 I iměl on besědu v synagogě na každu subotu i obratil židov, i grekov.
-5 A kogda prišli iz Makedonije Silas i Timoteus, Pavel byl gorlivy v duhu, oglasil židam, da Jesus jest Hristosom.
-6 A kogda oni protivrěkli i ogovorili, držal prah iz oděži, rěkl jim: Krov vaša prijde na glavu vašu; ja jesm čisty, od togo času pojdu k poganam.
-7 A odvedši odtud vstupil do doma někakogo člověka, imenom Justus, služečego Bogu, čijego dom byl blizko synagogy.
-8 A Krispus, starši synagogy, uvěril v Gospodina s cělym domom svojim, i mnogo iz Korinta slušajuči, uvěrili i byli pokreščeni.
-9 Potom Gospodin rěkl Pavlu v noči v viděnju: Ne boj se, no govori, i ne molči.
-10 Ibo ja jesm s toboju, i nikto ne bude tknuti tebe, aby ti zlo učiniti; ibo ja imam veliki narod v tom gradu.
-11 I žil tam god i šest měsecev, učil u njih slovo Božje.
-12 A kogda Galion byl načelnikom grada v Achaji, vstali jedinosmyslno židi protiv Pavlu i privedli jego k sudu, govoreči:
-13 On podgovori ljudij, aby protiv zakonam Boga hvalili.
-14 A kogda Pavel iměl usta otvoriti, rěkl Galion k židam: O židi! Kogdy by se vam  prěstupjenje stalo, abo krivda, pravedno by ja vas slušal;
-15 No jestli jest někaky spor o slovah i o imenah i o zakonu vašem, sami togo razrěšite; ibo ja ne hču byti sudjeju togo.
-16 I izgnal on jih od sudje trona.
-17 Togdy hvatili vsi Sostena, starějšego synagogy, bili jego prěd tronom sudje, a Galion ne dbal za ničto.
-18 A Pavel pobivši tam ješče několiko dnev, proščavši se s bratami, odplul do Syrije, a s njim Priskilla i Akvila, strigl svoju glavu v Kenchrejah, ibo učinil zarok.
-19 Potom prišel do Efeza i tam jih ostavil, a sam vhodil do synagogy, iměl razgovor s Židami.
-20 A kogda jego prosili, aby u njih na dolžejši čas pobyl, ne htěl;
-21 No proščavši se s njimi, rěkl: Vratim, jestli bude taka Božja volja. I odplul iz Efeza.
-22 A kogda prišel do Cesarije, vhodil do Jerusalema i pozdravivši crkvu, šel do Antiohije.
-23 I pobyvši tam něktory čas, izšel obhodivši Galatsku zemju i Frygiju, potvrdžajuči vsih učenikov.
-24 A Žid někaky imenom Apollos, rodom iz Aleksandrije, muž zlatousty, prišel do Efeza. Byl silny v Pismah.
-25 On byl poučeny v puti Gospodina, i goril v duhu, govoril i učil spěšno o Gospodinu, znajuči toliko o kreščenju Joana.
-26 On začel smělo govoriti v synagogě. Kogdy uslyšali Akvila i Priskilla go, prijeli jego do sebe i dostatočněje mu izložili put Božji.
-27 A kogda htěl idti do Ahaje, napominavši jego brati pišajuči do učenikov, aby jego prijeli; Kogda tam prišel, mnogo pomagal tym, ktori uvěrili v milost Božju.
-28 Ibo silno Židov svrgali argumentami, javno dokazyvajuči črěz Pismo, da Jesus jest Hristosom.
+1 Potom (~poslě) Pavel odšel iz Aten i prišel do Korinta.
+2 I našel jednogo Žida (~Jevreja), imenem Akvila, rodom iz Ponta, ktory (~koj) nedavno prišel iz Italije, i Priskilu, jego ženu (ibo (~zatože) Klavdij prikazal, daby vsi Židi (~Jevreji) odšli iz Rima), i prišel k njim.
+3 I ibo (~zatože) byl togo samogo remesla (~zanata[sr,bg]), ostaval pri njih i rabotal; a jih remeslo (~zanat[sr,bg]) bylo dělati stany.
+4 I razgovarjal v synagogě vsaku subotu, vkladajuči ime Gospoda Jesusa, i uvěrjal Židov (~Jevrejev) i Grekov.
+5 A kogda prišli iz Makedonije Silas i Timotej, Pavel se cěly prědal slovu, svědčeči Židam (~Jevrejam), da (~že) Jesus jest Hristos.
+6 Ale kogda oni se protivili i bogohulili, otrěsl (~strząsnął[pl],otresl[sr]) svoju odědžu (~obleklo[bg]) i rěkl jim: Vaša krov na vašu glavu; ja jesm čisty; od nyně pojdu k poganam.
+7 I odšel odtud i vstupil v dom jednogo, imenem Tit Just, ktory (~koj) čtil Boga; jego dom byl blizko synagogy.
+8 A Krisp, načelnik synagogy, uvěril v Gospoda so vsim svojim domom; i mnogi iz Korinta, ktori (~koji) slušali, věrili i byli kreščeni.
+9 I Gospod rěkl Pavlu v noči črěz (~prěz) viděnje: Ne boj se, ale govori i ne molči,
+10 zatože (~ibo) Ja jesm s toboju, i nikto ne vstane na tebe, daby ti učinil zlo; ibo (~zatože) imam mnogo naroda v tom gradu (~městu[cs,sk]).
+11 I ostal tam lěto (~god) i šest měsecev, učeči medžu njimi slovo Božje.
+12 A kogda Galion byl naměstnikom Ahaje, Židi (~Jevreji) jednym duhom vstali protiv Pavla i privedli jego prěd sud,
+13 govoreči: Toj uvěrjaje ljudij čtiti Boga protiv zakona (~prawa[pl]).
+14 A kogda Pavel htěl (~iskal[bg]) otvoriti usta, Galion rěkl Židam (~Jevrejam): Jestli by to bylo něčto nepravdivo ili (~abo) velmi (~mnogo) zlo dělo, o muži Židi (~Jevreji), pravo byh vas slušal.
+15 Ale jestli sut to spory o slovu, o imenah i o vašem zakonu (~prawu[pl]), vidite sami; ja ne hču byti sudjeju o tom.
+16 I izgnal jih od suda.
+17 Togda vsi shvatili Sostena, načelnika synagogy, i bili jego prěd sudom; a Galion se o ničto iz togo ne staral.
+18 A Pavel, kogda ješče ostal mnogo dnjev, proščal (~pożegnał[pl],oprostil[sr]) se s bratami i odplul (~odpłynął[pl],otplaval[bg]) v Siriju (i s njim Priskila i Akvila); v Kenhrejah ostrigl sobě glavu, ibo (~zatože) iměl zavět.
+19 I prišel do Efesa i tam jih ostavil; a sam vstupil v synagogu i razgovarjal s Židami (~Jevrejami).
+20 A kogda jego prosili, daby ostal dolže vrěme, ne soglasil (~zgodził[pl]) se,
+21 ale proščal (~pożegnał[pl],oprostil[sr]) se i rěkl: Snova se vratim k vam, jestli Bog hče. I odplul (~odpłynął[pl],otplaval[bg]) iz Efesa.
+22 I kogda sošel v Cezariju, izšel gor i pozdravil crkvu, i sošel v Antiohiju.
+23 I kogda tam byl něktory čas (~vrěme), odšel i prohodil po poredku (~redu) galatsku krajinu i Frigiju, utvrdžajuči vsih učenikov.
+24 A jedin Žid (~Jevrej), imenem Apollo, rodom iz Aleksandrije, muž krasnorěčivy (~elokventny), prišel do Efesa; byl silny v Pismah.
+25 On byl naučeny v puti Gospodnjem, i gorlivy (~revnostny) v duhu govoril i učil usrdno (~pilnie[pl],revnosno[sr]) to, čto se tyče Jesusa, znajuči jedino (~toliko) kreščenje Joana.
+26 On počel (~načel) smělo govoriti v synagogě. Kogda jego uslyšali Priskila i Akvila, vzeli jego k sobě i točněje (~dokładniej[pl],přesněji[cs]) jemu objasnili put (~stežku) Gospodnju.
+27 A kogda htěl (~iskal[bg]) idti v Ahaju, brati jego ukrěpili (~utvrdili) i pisali učenikam, daby jego prijeli. I kogda tamo (~tudy) prišel, mnogo pomogl tym, ktori (~koji) uvěrili.
+28 Ibo (~zatože) silno i javno pobědžal (~zwyciężył[pl]) Židov (~Jevrejev) v diskusijah, pokazyvajuči črěz (~prěz) Pisma, da (~že) Jesus jest Hristos.
 
 ## Razděl 19
 
-1 I stalo se, kogda Apollos byl v Korintě, da Pavel, obhodivši vrhne kraje, došel do Efeza; i našel tam něktoryh učenikov,
-2 rěkl jim: Či jeste prijeli Duha Svetogo, da jeste uvěrili? A oni mu rěkli: Ni jesmo slyšali, či jest Duh Svety.
-3 Togdy rěkl jim: V čto jeste kreščeni? A oni rěkli: V kreščenju Joana.
-4 Zato rěkl Pavel: Joan krestil kreščenjem pokajanja, govoreči narodu, aby v ovogo, ktory iměl prijdti po njem, uvěrili, to jest v Jesusa Hristosa.
-5 A uslyšavši to, dali se kresti v ime Gospodina Jesusa.
-6 A kogda na njih vložil Pavel ruky, stupil na njih Duh Svety i govorili jezykami i prorokovali.
-7 A bylo vsih mužev okolo dvanadset.
-8 A vhodili v synagogu, govorili bezpečno črěz tri měseče, učili i podgovarjali jih do kraljevstva Božjego.
-9 A kogda něktori zatvrdili se, ibo věriti ne hotěli, zlo govorili o toj dragě Božjej prěd tolpoju, odstupivši od njih, odpravil učenikov, v každy den učil jih v školě něktorogo Tyranna.
-10 A to se dějalo črěz dva lěta, tak da vsi, ktori žili v Aziji, slyšali slovo Gospodina Jesusa. Židi, tako i Greki.
-11 A nemale čuda činil Bog črěz ruky Pavla;
-12 Tak že horam prinosili tkaniny od těla jego, i odšli od njih hvoroby, i duhi zli izhodili iz njih.
-13 Togdy něktori iz čarodějev židovskyh, ktori bavili se zaklinanjem, važili se izzvati ime Gospodina Jesusa nad tymi, ktori iměli duhy zle, govoreči: Zaklinujem vas črěz Jesusa, ktorogo Pavel pověda.
-14 A bylo jih sedm synov, ovogo žida, imenem Skevas, največšego kaplana, ktori to činili.
-15 Togdy odgovoril duh zly: Znam Jesusa i znam Pavla; no vy kym jeste?
-16 I kydnul se na njih človek, v ktorom byl zly duh, i sovladyval njih, posilil se protiv njimi, tako že nagi i ranjeni izběgli iz ovogo domu.
-17 I bylo to vědomo vsim, i Židam i Grekam, ktori žili v Efezu; i pripadl strah na njih vsih, i bylo proslavjeno ime Gospodina Jesusa.
-18 I mnogo iz tyh, ktori uvěrili, prihodili, priznali i izvěstovali svoje děla.
-19 I mnogo iz tyh, ktori se nepotrěbnymi naukami bavili, iznesli knigy i spalili je prěd vsimi, a kogda izkalkulovati jih cěnu, našli petdeset tyseč dinarov.
-20 Tako moguči rastlo slovo Gospodina i krěpilo se.
-21 A kogda se to dokonalo, postanovil Pavel v duhu, da prěsedši Makedoniju i Ahaju, pojde do Jerusalema, govoreči: Iže potom, kogda tam budu, trěba mně i Rim uviděti.
-22 A poslavši do Makedonije dvoh iz tyh, ktori mu služili, Timoteja i Erasta, sam nemalo vrěmena ostal v Aziji.
-23 A v tutom času stalo se nemalo bunt okolo Božjej dragě.
-24 Ibo něktory koval zlata, imenem Demetrijus, ktory dělal srěbrne crkvi Dijany, nemalu lihvu privodil remeslnikam;
-25 On sobral jih i inyh, ktori takože remeslo dělali, rěkl: Muži! Věte, da iz togo remesla mamo naše lihvy.
-26 A vidite i slyšite, da ne toliko v Efezu, no malo ne po vsej Aziji toj Pavel podgovoril i odvratil velike ljudy, govoreči: To ne sut bogi, ktori sut rukami učinjeni.
-27 Ne toliko naše remeslo v legko uvažanje prijde, no da i crkva velikoj bogyni Dijany za ničto ne bude uvažany. Prijde do pogoršenja dostojenstvo jej, ktoru vsaka Azija i ves svět hvali.
-28 A slušate to i byvajuči polni gněva, kriknuli, govoreči: Velika jest Dijana Efeska!
-29 I bylo polno po vsem gradu zaměšanje, i vpadli jednoglasno na teatr, odnesli Gaja i Aristarha, Makedoncev, tovariši putovanja Pavla.
-30 A kogda Pavel htěl vstupiti do naroda, ne dopustili mu učeniki.
-31 I něktori tož od važnějših mužev Azijskyh, byli jego prijateljami, poslavši do njego. Prosili jego, daby ne vhodil do teatra.
-32 Togdy jedni tak, a drugi inače kriknuli; ibo to sobranje bylo zaměšano, a više jih ne vědělo, po čemu se sobrali.
-33 A od togo sbora iztegnuli Aleksandra, kogo phnuli Židi; a Aleksander mahnuvši rukoju, htěl dati odgovor ljudam.
-34 No kogda poznali, da byl Židom, počel se jednostajny glas od vsih. Kriknuli črěz dvě časiny: Velika jest Dijana Efeska!
-35 Togdy pisatelj grada uspokajal to sobranje i rěkl: Muži Efeski! I kde jest člověk, ktori by ne znal, da grad Efesky opekaje se o crkvi velike bogyni Dijany, ktora jest dočerju Jupitera?
-36 Tomu nikto se ne može protiviti. Trěba, da byste se uspokojili, a ničto naglo ne činili.
-37 Ibo jeste privedli tyh mužev, ktori ne sut ni světokradcami, ni bogohulnikami vašej bogynji.
-38 A jestli Demetrijus i ti, ktori s njim sut remeslnikami, imajut něčto protiv komu, byvajut prava. Sut teže načelniki grada, nehaj jedni drugyh obvinet.
-39 Jestli se tož o čem inom pytajete, to se može v zakonoměrnom sobranju odpraviti.
-40 Ibo trěba se bojati, da byhmo obvinjeni ne byli za narušenje prav, ibo ne jest ni jednoj pričiny, za ktoru byhmo mogli dati odgovor, da jesmo se tu sobrali. A to rěkši, razpustil to sobranje.
+1 I stalo se, kogda Apollo byl v Korintu, da (~že) Pavel prošel vysše krajiny i prišel do Efesa, i našel něktoryh učenikov,
+2 i rěkl jim: Či (~li) jeste prijeli Duha Svetogo, kogda jeste uvěrili? A oni jemu rěkli: Ni ne jesmo slyšali, či (~li) jest Duh Svety.
+3 A on rěkl: Togda v čto jeste kreščeni? Oni rěkli: V kreščenje Joana.
+4 I Pavel rěkl: Joan krestil narod kreščenjem pokajanja, govoreči, daby věrili v Togo, ktory (~koj) iměl prijdti po njem, to jest v Jesusa.
+5 Kogda to uslyšali, byli kreščeni v imenu Gospoda Jesusa.
+6 I kogda Pavel položil na njih ruky, prišel na njih Duh Svety, i govorili jezykami i prorokovali.
+7 A vsih mužev bylo okolo dvanadset.
+8 I vstupil v synagogu i govoril smělo tri měsece, razgovarjajuči i uvěrjajuči o Kraljevstvu Božjem.
+9 Ale kogda něktori byli zatvrdženi (~ožestočeni) i ne věrili, govoreči zlo o puti (~stežkě) Gospodnjej prěd množstvom, odšel od njih i oddělil učenikov, i každy (~vsaky) denj razgovarjal v školě jednogo Tyranna.
+10 I to bylo dva lěta (~goda), tako da (~že) vsi, ktori (~koji) žili v Aziji, slyšali slovo Gospodnje, Židi (~Jevreji) i pogani.
+11 I Bog činil ne obyčajne čudesa rukoju Pavla,
+12 tako da (~že) i k nemočnym (~boljnym) nosili od jego těla ručniky i pasy, i bolěznji odhodili od njih, i zli duhi izhodili.
+13 I něktori iz Židov (~Jevrejev), ktori (~koji) hodili okolo i izganjali demony (~črty), probovali izzyvati ime Gospoda Jesusa nad tymi, ktori (~koji) iměli zlyh duhov, govoreči: Zaklinaju vas Jesusom, ktorogo (~kojego) Pavel propovědaje (~glasi).
+14 A byli to něktori Židi (~Jevreji), sedmero synov Skeva, načelnika kaplanov, ktori (~koji) to dělali.
+15 Ale zly duh odgovoril (~odpověděl) i rěkl jim: Jesusa znaju i Pavla znaju; ale vy kto (~koj) jeste?
+16 I člověk, v ktorom (~kojem) byl najgorši demon (~črt), skočil na njih, vladal nad oboma i prěmogl jih, tako da (~že) nagi i ranjeni utekli iz togo doma.
+17 I to stalo znano vsim Židam (~Jevrejam) i poganam, ktori (~koji) žili v Efesu; i strah padl na vsih njih, i ime Gospoda Jesusa bylo proslavjeno.
+18 I mnogi iz věrnyh prihodili, izpovědajuči (~priznavajuči) i objavjajuči (~razkryvajuči) svoje děla.
+19 A mnogi iz tyh, ktori (~koji) se bavili (~zanimali) čarami (~magijeju), prinesli knigy i spalili jih prěd vsimi; i kogda sčitali (~policzyli[pl],izbrojali[sr]) jih cěnu, našli petdeset tysečij denarijev.
+20 Tako silno rastlo slovo Božje i utvrdžalo se.
+21 A kogda se to izpolnilo, Pavel rěšil (~postanowił[pl],rozhodl[cs],odlučil[sr]) v Duhu, kogda projde Makedoniju i Ahaju, idti v Jerusalem, govoreči: Poslě togo, kak tam budu, trěba mi viděti i Rim.
+22 I poslal v Makedoniju dvoh iz tyh, ktori (~koji) jemu služili, Timoteja i Erasta, a sam ostal několiko vrěmene v Aziji.
+23 A v to vrěme nastal ne maly bunt o puti (~stežkě) Gospodnjej.
+24 Ibo (~zatože) jedin zlatar (~srěbrnik), imenem Demetrij, ktory (~koj) dělal srěbrne hramy Diany, daval remeslnikam ne maly dohod (~zysk[pl],zisk[cs],dobit[sr]).
+25 Jih sozval i tyh, ktori (~koji) byli rabotniki takoj raboty, i rěkl: Muži, znajete, da (~že) iz toj raboty imamo naš dohod (~zysk[pl],zisk[cs],dobit[sr]);
+26 i vidite i slyšite, da (~že) ne jedino (~toliko) v Efesu, ale skoro po vsej Aziji toj Pavel uvěril i odvlěkl mnogo ljudij, govoreči: Ne sut bogi ti, ktori (~koji) sut sdělani rukami.
+27 I ne jedino (~toliko) ta naša rabota jest v opasnosti (~niebezpieczeństwie[pl],nebezpečí[cs]), da (~že) prijde v prězrěnje (~pogardę[pl]), ale i hram velikoj bogynje Diany bude uvažany za ničto, i počne (~načne) se rušiti jej veličje, ktoru (~koju) čti vsa Azija i ves (~cěly) svět.
+28 Kogda to uslyšali, byli polni gněva i kričali, govoreči: Velika Diana Efesjan!
+29 I grad (~město[cs,sk]) byl polny zaměšanja, i jednym duhom poběgli v teatr i shvatili Gaja i Aristarha, Makedoncev, tovarišev (~drugova[sr]) Pavla.
+30 A kogda Pavel htěl (~iskal[bg]) vstupiti k narodu, učeniki jemu ne dopustili.
+31 I něktori iz načelnikov Azije, ktori (~koji) byli jego prijateli, poslali k njemu i prosili, daby ne šel v teatr.
+32 A jedni kričali jedno, drugi drugo; ibo (~zatože) sobranje bylo zaměšano, i mnogi ne znali, začto se sobrali.
+33 I iz tolpy (~množstva ljudij) izvlěkli Aleksandra, ktorogo (~kojego) Židi (~Jevreji) tiskali naprěd. A Aleksandr dal znak rukoju, daby molčali, i htěl (~iskal[bg]) se obraniti (~zaščititi) prěd narodom.
+34 Ale kogda poznali, da (~že) jest Žid (~Jevrej), vsi jednym glasom kričali okolo dvoh časov (~časin): Velika Diana Efesjan!
+35 I kogda pisatelj grada (~města[cs,sk]) uspokojil tolpu (~množstvo ljudij), rěkl: Muži Efesjani, kto (~koj) jest iz ljudij, ktory (~koj) ne znaje, da (~že) grad (~město[cs,sk]) Efesjan jest hranitelj (hrama) velikoj Diany i dočery Jupitera?
+36 Togda, ibo (~zatože) se tomu ne možno protiviti, trěba vam byti spokojnymi i ničego ne činiti naglo (~brzopleto[sr],pochopnie[pl]).
+37 Ibo (~zatože) jeste privedli tyh mužev, ktori (~koji) ne sut ni oskvrnitelji (~bezcześciciele[pl]) hramov, ni ne bogohulili vašu bogynju.
+38 A jestli Demetrij i remeslniki, ktori (~koji) sut s njim, imajut protiv kogo (~kojego) něčto, sudy se dějut i sut naměstniki; nehaj se obvinjajut jedin drugogo.
+39 A jestli iščete (~probujete najdti) něčto drugo, to se može rěšiti (~rozstrzygnąć[pl],rozhodnout[cs]) v zakonnom (~prawnym[pl]) sobranju.
+40 Ibo (~zatože) i my jesmo v opasnosti (~niebezpieczeństwie[pl],nebezpečí[cs]), da (~že) nas obvinet o bunt za dnešnji (~dzisiejszy[pl],segodnjašnji[ru]) denj, ibo (~zatože) ne jest nikakoj pričiny, s ktoroju (~kojeju) mogli byhmo opravdati (~usprawiedliwić[pl]) toj sbor. I kogda to rěkl, razpustil (~rozwiązał[pl],raspustil[sr]) sobranje.
 
 ## Razděl 20
 
-1 I kogdy toj bunt skončil se, Pavel sobral učenikov, dal jim kazanja i proščal se s njimi, izšel odtud, aby pošel do Makedonije.
-2 A prěsedši ove kraje i napominavši učenikov širokymi slovami, prišel do Grecije.
-3 A tam byvši tri měseče, kogda iměl pluti do Sirije, Židi planovali jego ubiti. Itak postanovil vratiti črěz Makedoniju.
-4 I šel s njim až do Azije Sopater, Berejec, a iz Tesaloniky Aristarh i Sekund, i Gajus Derbe, i Timoteus;
-5 A iz Azije Tihik i Trofim, ktori naprěd poševši, čekali nas v Troasu.
-6 A po dnjah bezkyslnyh hlěbov jesmo odpluli iz Filipov i jesmo prišli do njih do Troas za pet dnev, kde my byvali sedm dnev.
-7 Togda v prvi den po subotě, kogda se učeniki sobrali na lomjenju hlěba, Pavel razgovarjal s njimi, imajuči idti zautra, i prodolžal besědu až do polnoči.
-8 A bylo mnogo světilnikov v ovoj komnatě, kde byli sobrani.
-9 Tam seduči něktory mlady muž, imenem Eutih, na oknu, byvši težkym snom objety, kogda tako Pavel dolgo govoril, snom nadigrany padl na dol iz tretjego etažu. Kogda go vozdvignuli, byl mrtvy.
-10 A Pavel izstupivši na dol, pripadl na njego, a uviděvši, rěkl: Ne bojite se; ibo v njem jest duša jego.
-11 A vozošel, lomil hlěb i jel, i kazal jim dolgo až do svitanja; potom odšel.
-12 I privedli ovogo mladogo muža živogo, i byli velmi radostni.
-13 A my priševši naprěd do koraba, jesmo pluli do Assona, byhmo odtud vzeli Pavla; ibo tako nam kazal, ibo htěl pěše pojdti.
-14 A kogda prišel do nas v Assoně, jesmo vzeli jego, jesmo prijehali do Mityleny.
-15 A odtud odpluvši, drugogo dnja jesmo prišli mimo Hijosa, a tretjego dnja jesmo pripluli do Samosa, a pobyvši v Trogille, utrom jesmo prišli do Mileta.
-16 Ibo Pavel htěl minuti Efes, da ne iměl by on časa tratiti v Aziji, ibo on spěšil. Jestli jemu bylo možno, da na svetočny den by byl v Jerusalemu.
-17 Togda iz Mileta poslavši do Efesa, prizval k sobě starših crkvi.
-18 Kogda k njemu prišli, rěkl jim: Vy znajete od prvogo dnja, kogda jesm prišel do Aziji, kako jesm s vami po cělom času byl,
-19 Služil Gospodinu s pokornostju i s mnogymi solzami i pokušenjami, ktore na mene prišli iz zasad židovskyh.
-20 Kako jesm se ne hranil ničego, čto by bylo koristno, da byh vam oglasil i učil vas javno i v domah.
-21 Svědočstvo davajuči i Židam, i Grekam o pokajanju k Bogu i o věrě v Gospodina našego Jesusa Hristosa.
-22 A nyně ja, buduči svezany duhom, idu do Jerusalema, ne věduči, čto tam na mene prijdti ima.
-23 Toliko čto Duh Svety po městah davaje mně svědočstvo, povědajuči, da mene vezenje i trud čekajut.
-24 Togo vsego ne boju se i ne domněvam žitja mojego za važno. Kogda toliko běg moj s radostju i službu slova izpolnju, ktoru jesm vzel od Gospodina Jesusa na oglašenje Evangelja milosti Božjej.
-25 A nyně ja věm, že už vy vsi, s ktorymi jesm hodil kažuči kraljevstvo Božje, više ne uzrite lica mojego.
-26 Ibo oglašu vam dnja dnešnjego, da jem jest čisty od krvi vsih.
-27 Ibo jesm ne hranil se, daby jesm vam oglasiti cěloj rady Božjej.
-28 Strěžite togdy samyh sebe i cělo stado, v ktorom vas Duh Svety postavil biskupami, da byste pasli crkvu Božju, ktorogo dobyl črěz vlastnu krov.
-29 Ibo ja to věm, da po odidenju mojem prijdut medžu vas volki okrutni, ktori stado poščediti ne budut.
-30 A iz vas samyh povstanut muži, govoreči věči falšive, daby tegnuli za soboju učenikov.
-31 Čujte, pametajuči, da jesm črěz tri leta v noči i v dnje ne prěstaval napominati so solzami každogo iz vas.
-32 A tutčas, brati! poručaju vas Bogu i slovu milosrdja jego, ktory može budovati i dati vam dětinstvo medžu vsimi posvečenymi.
-33 Srěbra i zlata, ili oděž jesm ne požedal od nikogo.
-34 Sami znate, da mojim potrěbam i tyh, ktori su s mnoju, služili te ruky.
-35 Vsem vam jesm pokazal, da tak dělajuči, trěba pomogti slabym, a pametati slova Gospodina Jesusa, da on rěkl: Jest bolje blagoslavjano davati, než brati.
-36 A to rěkši, kleknul na kolěna svoje i molil se s vsimi.
-37 I stal se veliki plač u vsih, a padajuči na šiju Pavla, cělovali jego;
-38 Žalujuči se silno, največšej tyh slov, ktore jim rěkl, da už ne budut viděti lica jego. I provodili jego do koraba.
+1 A kogda bunt prěstal, Pavel pozval učenikov, ukrěpil (~utvrdil) jih, proščal (~pożegnał[pl],oprostil[sr]) se s njimi i odšel, daby šel v Makedoniju.
+2 I kogda prošel te krajiny i ukrěpil (~utvrdil) jih mnogymi slovami, prišel v Greciju.
+3 Tam ostal tri měsece; i kogda htěl (~iskal[bg]) odpluti (~odpłynąć[pl],otplavam[bg]) v Siriju, Židi (~Jevreji) mu postavili zasadu; i rěšil (~postanowił[pl],rozhodl[cs],odlučil[sr]) se vratiti črěz (~prěz) Makedoniju.
+4 I provodil jego Sopater, syn Pira, iz Bereje, a iz Tesaloniki Aristarh i Sekund, i Gaj iz Derby, i Timotej, a iz Azije Tihik i Trofim.
+5 Oni šli naprěd i čekali nas v Troadě.
+6 A my jesmo odpluli (~odpłynęli[pl],otplavali[bg]) iz Filipi poslě dnjev Mac (~hlěba bez kvasa) i za pet dnjev prišli k njim v Troadu, kde jesmo ostali sedm dnjev.
+7 A v prvy denj tydnja (~sedmicy), kogda jesmo se sobrali, daby lomiti hlěb, Pavel razgovarjal s njimi, ibo (~zatože) iměl odidti na drugy denj, i prodolžil slovo až do polnoči.
+8 A bylo mnogo světilnikov (~lamp) v gornjoj (~vyšnjej) komnatě, kde jesmo byli sobrani.
+9 I jedin mlady člověk (~junak), imenem Eutih, sěděl na oknu (~prozorcu[bg]), i kogda jego zahvatil težky son, ibo (~zatože) Pavel dolgo govoril, zaspal i padl dolu iz tretjego etaža, i vzeli jego mrtvogo.
+10 Pavel sošel k njemu, legl na njego, objel jego i rěkl: Ne smučajte (~uznemiravajte[sr]) se, ibo (~zatože) jego duša jest v njem.
+11 Potom (~poslě) šel gor, lomil hlěb i jedl, i dolgo govoril až do svitanja (~rassveta[ru]), i tako odšel.
+12 I privedli mladogo člověka (~junaka) živogo, i byli ne malo utěšeni.
+13 A my jesmo vstupili na korab i odpluli (~odpłynęli[pl],otplavali[bg]) v Asson, daby tam vzeli Pavla; ibo (~zatože) tako sam ustanovil, ibo (~zatože) htěl (~iskal[bg]) idti pěše.
+14 A kogda nas našel v Assonu, vzeli jesmo jego i prišli v Mitilenu.
+15 I odtud jesmo odpluli (~odpłynęli[pl],otplavali[bg]) i na drugy denj prišli naprotiv Hiosa, i drugy denj prišli k Samosu, i na slědujuči denj prišli v Milet.
+16 Ibo (~zatože) Pavel rěšil (~postanowił[pl],rozhodl[cs],odlučil[sr]) prěpluti (~przepłynąć[pl]) mimo (~pokraj[bg]) Efesa, daby ne tratil vrěme v Aziji. Ibo (~zatože) spěšil, jestli by mu bylo možno, byti v denj Petdesetnice (~Pentekoste) v Jerusalemu.
+17 I iz Mileta poslal v Efes i pozval starějših crkvy.
+18 I kogda prišli k njemu i byli zajedno, rěkl jim: Vy znajete od prvogo dnja, kogda jesm vstupil v Aziju, kako jesm byl s vami vse vrěme,
+19 služeči Gospodu so vsej pokornostju i solzami i pokušenjami, ktore (~koje) prišli na mene od zasad Židov (~Jevrejev);
+20 kako jesm ničego koristnogo (~poleznogo[ru]) ne skryl, da (~že) byh vam ne glasil i ne učil vas javno i po domah,
+21 svědčeči Židam (~Jevrejam) i poganam o pokajanju k Bogu i o věrě v Gospoda našego Jesusa Hristosa.
+22 I nyně, gledajte, ja svezany v duhu idu v Jerusalem, ne znajuči, čto mene tam čekaje,
+23 jedino (~toliko) da (~že) mi Duh Svety v každom (~vsakom) gradu (~městu[cs,sk]) svědči, govoreči, da (~že) mene v Jerusalemu čekajut okovy i stradanja.
+24 Ale ničego togo se ne bojim, i ne cěnju svoj život (~žitje) bolje než (~nego[jug],otkolkoto[bg]) sebe, jedino (~toliko) daby dokončil svoj put (~stežku) i službu slova, ktoru (~koju) jesm prijel od Gospoda Jesusa, svědčiti Evangelje milosti (~łaski[pl]) Božjej.
+25 I nyně, gledajte, ja znaju, da (~že) vy vsi, medžu ktorymi (~kojimi) jesm prohodil, propovědajuči (~glaseči) Kraljevstvo Božje, uže (~veče) ne uvidite mojego lica.
+26 Zato vam svědču v dnešnji (~dzisiejszy[pl],segodnjašnji[ru]) denj, da (~že) jesm čisty od krvi vsih.
+27 Ibo (~zatože) jesm ne izběgal (~uniknął[pl],izbegaval[sr]) togo, daby vam glasil vsu volju Božju.
+28 Strěžite sebe i vse stado, v ktorom (~kojem) vas Duh Svety postavil za episkopov, daby pasli crkvu Božju, ktoru (~koju) On dobyl Svojeju krvju.
+29 Ja znaju, da (~že) poslě mojego odhoda (~odlaska[sr],uhoda[ru]) vojdut medžu vas žestoke (~okrutne[pl]) volki, ktori (~koji) ne budut ščediti stado.
+30 I iz vas samyh vstanut muži, ktori (~koji) budut govoriti prěvratne (~izvraščenne[ru]) věči, daby odvlěkli učenikov za soboju.
+31 Zato bdite, pametajuči, da (~že) jesm tri lěta (~goda) noč i denj ne prěstal so solzami napominati každogo (~vsakogo) iz vas.
+32 I nyně vas poručaju Bogu i slovu Jego milosti (~łaski[pl]), ktory (~koj) jest močny budovati (~sozdati) i dati naslědstvo medžu vsimi posvečenymi.
+33 Srěbra i zlata ili (~abo) odědže (~oblekla[bg]) jesm od nikogo ne htěl (~iskal[bg]), kako
+34 sami znajete: ibo (~zatože) to, čto bylo potrěbno mně i tym, ktori (~koji) sut so mnoju, služili te ruky.
+35 Vse jesm vam pokazal, da (~že) tako rabotajuči trěba pomagati slabym i pametati slovo Gospoda Jesusa, ibo (~zatože) On sam rěkl: Blaženějše (~bardziej błogo[pl]) jest davati než (~nego[jug],otkolkoto[bg]) prijmati.
+36 I kogda to rěkl, poklonil kolěna i molil se so vsimi njimi.
+37 I vsi velmi (~mnogo) plakali, i padali Pavlu na šiju i cělovali jego,
+38 žalostni najbolje o slovu, ktoro (~koje) rěkl, da (~že) uže (~veče) ne uvidet jego lica. I provodili jego k korabu.
 
 ## Razděl 21
 
-1 I kogda my odjezdili i razlučili se s njimi, prosto iduči, prijezdili do Kosa, a zautra do Rodosa, a odtud do Patary.
-2 I tam jesmo našli korab, ktory uměl pluti do Feničije, jesmo vstupili v njego, i izjezdili.
-3 I kogda se nam ukazal Cypr, togda ostavivši jego po lěvoj straně, jesmo pluli  do Syrije i pripluli do Tyra; ibo tam imělo se tovary koraba ostaviti.
-4 I našli učenikov, jesmo žili tam sedm dnev; Oni govorili Pavlu črěz duha, daby ne pošel do Jerusalema.
-5 I kogda skončili se te dni,jesmo pošli, i vsi nas provodili s ženami i s dětami až za město, i klenovši na kolěnah na brěgu, jesmo molili se.
-6 I proščavši se jedin k drugomu, jesmo vstupili v korab, a oni se vratili do domov.
-7 A jesmo postanovili pluti iz Tyra do Ptolemaidy, a pozdravivši bratov, jesmo žili u njih črěz jedin den.
-8 A zautra izševši Pavel i my, ktori s njim byli, jesmo prišli do Cesarije, a vševši v dom Filipa Evangelista, ktory byl jedin iz tyh sedm, jesmo ostali u njego.
-9 A toj iměl četyri dočery. Děvy, ktore prorokovali.
-10 I kogda jesmo tam črěz nemalo dnev žili, prišel iz Judejskoj zemje prorok něktory, imenom Agabuš.
-11 Toj priševši do nas i vzevši pas Pavla, i svezavši sobě ruky i nogy, rěkl: To govori Duh Svety: Muža, čijego jest toj pas, svežut v Jerusalemu Židi i podadut jego v ruky poganam.
-12 I kogda jesmo to uslyšali, jesmo prosili tyh, ktori na tom městu byli, aby on ne hodil do Jerusalema.
-13 Togda odgovoril Pavel: Čto tvorite plačuči i srdce mi kazeči? Ibo ja ne toliko gotovy svezany byti, no i umrti jesm gotovy v Jerusalemu za imene Gospodina Jesusa.
-14 I kogda on ne dal se podgovoriti, jesmo dali pokoj, govoreči: Nehaj se stane volja Gospodina.
-15 I po tyh dnjah, vzevši věči svoje, jesmo pošli do Jerusalema.
-16 I pošli s nami něktori učeniki iz Cezarije, veduči s soboju togo, u kogo jesmo iměli gostiti, někakogo Mnazona Ciprijca, starogo učenika.
-17 A kogda jesmo prišli do Jerusalema, brati nas srdečno prijeli.
-18 A zautra Pavel pošel s nami do Jakoba, kde sobrali se vsi starši.
-19 Jih pozdravivši, izpověděl jim vse, čto Bog učinil medžu poganami črěz službu jego.
-20 Čto oni slyšavši, hvalili Gospodina i rěkli jemu: Vidiš, brate! kako jest mnogo tyseč Židov, ktori uvěrili; a vsi ti gorlivi sut za zakon.
-21 No o tobě slušali, da odvodiš od Mojzesa vsih tyh Židov, ktori sut medžu poganami, govoreči, da ne imajut obrězati dětij, ni imajut hoditi po zakonnyh obyčajah.
-22 Čto jest? Nužno jest, da se sobral narod; ibo uslyšet, da jesi prišel.
-23 A itak čini to, čto ti govorimo; imajemo tu četyri mužev, ktori na sobě prisegu imajut;
-24 tyh vzevši do sebe, očisti se s njimi i učini naklad na njih, da ogolet glavy; a poznajut vsi, da to, čto o tobě slyšali, falšive jest, čto ty sam  zakon držiš.
-25 A o tyh, ktori uvěrili iz poganov, jesmo pisali, ustavjajuči, daby se strěgli togo, čto jest požrtvovanjem idolam i od krvi, i od dušenogo, i od bluda.
-26 Togda Pavel vzevši s soboju ovyh mužev, zautra očistil se s njimi, pošel do crkvi, povědajuči izpolnjenje dnev očiščenja, kogda za každogo iz njih oddana bude žrtva.
-27 A kogda imělo skončiti se sedm dnev, něktori Židi iz Azije, uviděvši jego v crkvi, vozbudili ves narod i kladli na njego ruky,
-28 kriknuli: Muži Israeliski, pomožite! To jest člověk, ktory protiv narodu i zakonu, i městu tomu na cělom světu uči. navet Greki vvedl v crkvu i oskvrnil to sveto město.
-29 Ibo prěd tym viděli s njim v gradu Trofima Efeskogo, o ktorom myslili, da jego Pavel vvedl v crkvu.
-30 I srdil se cěly grad, i sobral se narod; a pojevši Pavla, izvlěkli jego von iz crkve, a zato zaraz dveri zamknuli.
-31 A kako iskali, kako by jego ubili, pokazali hetmanu vojska, da se razčulil cěly Jerusalem.
-32 Toj tutčasno vzevši s soboju vojakov i kapitanov, priběgl k njim. A oni uzrěvši hetmana i vojakov, prěstali Pavla biti.
-33 Togdy hetman približivši se, pojmal jego i kazal jego dvoma lancuhami svezati, i zapytal go, kto by to byl i čto on učinil?
-34 A jedni tako, drugi inače medžu ljudami kriknuli; a kako se ničego istogo črěz golk dověděti ne mogl, razkazal jego vesti do tabora.
-35 A kogda byl pri stupenišču, pridalo se, da jego vojaki nesli iz povoda naplyva nasilnogo ovogo naroda.
-36 Ibo veliky narod šel za njim, kriknul: Von s njim.
-37 Ibo iměli Pavla vesti do tabora, rěkl hetmanu: Či godi mi se něčto rěkti k tobě? A on rěkl: Uměješ po grečsku govoriti?
-38 I ne jesi li toj Egipčanin, ktory prěd tymi dnjami učinil razdor i izvedl na pustynju četyri tyseč mužev razbojnikov?
-39 A Pavel rěkl: Jesm Žid iz Tarsus, gradžan, gradžanin iz slavnogo grada v Ciliciji: zato že prošu te, dopusti mi rěkti k ljudami.
-40 A kako on dopustil, Pavel stoječi na stupenišču, mahal rukoju narodu. A kako bylo veliko molčanje, učinil rěč k njim židovskym jezykom, rěkl:
+1 A kogda jesmo se oddělili od njih i odpluli (~odpłynęli[pl],otplavali[bg]), prišli jesmo pravo do Kosa, i na drugy denj do Rodosa, i odtud do Patary.
+2 I kogda jesmo našli korab, ktory (~koj) plul (~płynął[pl],plaval[bg]) v Feniciju, vstupili jesmo na njego i odpluli (~odpłynęli[pl],otplavali[bg]).
+3 A kogda se nam pokazal Cipr, ostavili jesmo jego na lěvoj straně i pluli (~płynęli[pl],plavali[bg]) v Siriju i prišli do Tira; ibo (~zatože) tam korab iměl složiti tovar.
+4 I kogda jesmo našli učenikov, ostali jesmo tam sedm dnjev. Oni govorili Pavlu črěz (~prěz) Duha, daby ne šel gor v Jerusalem.
+5 I kogda se te dni izpolnili, odšli jesmo i šli, i vsi nas provodili s ženami i dětmi až von iz grada (~města[cs,sk]); i poklonili jesmo kolěna na brěgu i molili se.
+6 I kogda jesmo se proščali (~pożegnali[pl],oprostili[sr]) jedin s drugym, vstupili jesmo na korab, a oni se vratili do svojih domov.
+7 A my, kogda jesmo dokončili plavanje od Tira, sošli jesmo v Ptolemaidu; i pozdravili jesmo bratov i ostali u njih jedin denj.
+8 A na drugy denj jesmo odšli i prišli v Cezariju. I vstupili jesmo v dom Filipa evangelista, ktory (~koj) byl jedin iz sedmi, i ostali jesmo u njego.
+9 A on iměl četyri dočery, děvy, ktore (~koje) prorokovali.
+10 I kogda jesmo tam ostali několiko dnjev, prišel iz Judeje jedin prorok, imenem Agab.
+11 On prišel k nam, vzel pas Pavla i svezal sobě nogy i ruky i rěkl: Tako govori Duh Svety: Muža, čij jest toj pas, tako svežut Židi (~Jevreji) v Jerusalemu i prědadut jego v ruky poganov.
+12 Kogda jesmo to uslyšali, prosili jesmo jego my i ti, ktori (~koji) byli iz togo města, daby ne šel gor v Jerusalem.
+13 Togda Pavel odgovoril (~odpověděl) i rěkl: Čto dělajete, plačuči i raneči moje srdce? Ibo (~zatože) ja jesm gotov ne jedino (~toliko) byti svezany, ale i umrěti v Jerusalemu za ime Gospoda Jesusa.
+14 I kogda jego ne mogli uvěriti, prěstali jesmo, govoreči: Nehaj se stane volja Gospodnja.
+15 A poslě tyh dnjev jesmo se prigotovili i šli gor v Jerusalem.
+16 I šli s nami i něktori učeniki iz Cezarije i privedli so soboju jednogo Mnasona iz Cipra, starogo učenika, u ktorogo (~kojego) jesmo iměli gostiti.
+17 I kogda jesmo prišli v Jerusalem, brati nas radostno prijeli.
+18 A na drugy denj Pavel šel s nami k Jakobu, i vsi starějši se sobrali.
+19 I kogda jih pozdravil, pověděl (~govoril) po poredku (~redu), čto Bog učinil medžu poganami črěz (~prěz) jego službu.
+20 A oni, kogda to uslyšali, slavili Boga i rěkli jemu: Vidiš, brate, koliko tysečij jest medžu Židami (~Jevrejami), ktori (~koji) uvěrili, i vsi sut gorlivi (~revnostni) za zakon (~prawa[pl]).
+21 A slyšali o tobě, da (~že) učiš vsih Židov (~Jevrejev), ktori (~koji) sut medžu poganami, odstupiti od Mojzesa, govoreči, da (~že) ne imajut obrězati svojih synov ni hoditi po obyčaju.
+22 Čto togda? Mnogo naroda istinno prijde, ibo (~zatože) uslyšet, da (~že) jesi prišel.
+23 Togda čini to, čto ti govorimo. Imamo četyri muži, ktori (~koji) imajut na sobě zavět.
+24 Vozmi jih k sobě, očisti se s njimi i plati za njih, daby ostrigli glavy; i vsi poznajut, da (~že) to, čto o tobě slyšali, jest lož, ale da (~že) i ty sam hodiš, hraneči zakon (~prawo[pl]).
+25 A o poganah, ktori (~koji) uvěrili, my jesmo pisali i rěšili (~postanowili[pl],rozhodli[cs],odlučili[sr]), daby se hranili od togo, čto jest žrtvovano idolam, i od krvi, i od udušenogo, i od bluda.
+26 Togda Pavel vzel tyh mužev, i na drugy denj se s njimi očistil i vstupil v hram, objavjajuči (~razkryvajuči) izpolnjenje dnjev očiščenja, poka (~dok[jug],dokato[bg]) ne bude prinesena žrtva za každogo (~vsakogo) iz njih.
+27 A kogda se sedm dnjev skončili, Židi (~Jevreji) iz Azije uviděli jego v hramu i pobudili ves (~cěly) narod i položili na njego ruky, kričeči:
+28 Muži Izraelci, pomagajte! Toj jest člověk, ktory (~koj) vsih na vsakom městu uči protiv naroda i zakona (~prawa[pl]) i protiv togo města; i k tomu vvedl (~vodil vnutri) i poganov v hram i oskvrnil (~skalał[pl]) to sveto město.
+29 Ibo (~zatože) prěd tym viděli s njim v gradu (~městu[cs,sk]) Trofima Efesjanina, i myslili, da (~že) Pavel jego vvedl (~vodil vnutri) v hram.
+30 I ves (~cěly) grad (~město[cs,sk]) byl pobudženy, i narod se sběgl. I shvatili Pavla i vlěkli jego von iz hrama, i momentalno byli zatvorjeni dveri (~vrata).
+31 A kogda jego iskali ubiti, prišla věst k tysečniku (~načelniku) kohorty, da (~že) ves (~cěly) Jerusalem jest v smučenju.
+32 On momentalno vzel vojakov i sotnikov i poběgl dolu k njim. A oni, kogda uviděli tysečnika (~načelnika) i vojakov, prěstali biti Pavla.
+33 Togda tysečnik (~načelnik) se približil, shvatil jego i prikazal svezati jego dvoma lancuhami; i pytal (~sprosil[ru]), kto (~koj) on jest i čto učinil.
+34 A v tolpě (~množstvě ljudij) jedni kričali jedno, drugi drugo. I kogda ne mogl za šum ničego istinnogo poznati, prikazal vesti (~voditi) jego v lager.
+35 I kogda prišel k stupnjam, stalo se, da (~že) jego nesli vojaki iz povoda sily naroda.
+36 Ibo (~zatože) množstvo naroda šlo za njim i kričalo: Vozmi jego!
+37 I kogda Pavla počeli (~načeli) vvoditi v lager, rěkl tysečniku (~načelniku): Či (~li) mi jest dozvoljeno něčto tobě rěkti? On rěkl: Znaješ po grečsky?
+38 Či (~li) ne jesi ty toj Egipčanin, ktory (~koj) prěd tymi dnjami učinil bunt i izvedl v pustynju četyri tyseči ubijcev?
+39 I Pavel jemu rěkl: Ja jesm člověk Žid (~Jevrej) iz Tarsa v Kilikiji, gradžanin (~občan[cs]) ne neznanogo grada (~města[cs,sk]). Ale prošu tebe, dozvoli mi govoriti k narodu.
+40 I kogda on dozvolil, Pavel stal na stupnjah i dal rukoju znak narodu; i kogda nastalo veliko molčanje, govoril k njim po jevrejsky, govoreči:
 
 ## Razděl 22
 
-1 Brati i otci! Slušajte moju obranu, ktoru ja nyně vam pověm.
-2 A kogdy uslyšali, da jim govoril židovskym jezykom, tym se ješče bolje utišali. I rěkl:
-3 Ja jesm muž Židom, rodženy v Tarsusě Cilickym, no vozpitany v tom gradu pri nogah Gamalijelovyh, učeny dostatočno v zakonu otcevskom. Jesm byl gorlivy za zakon, kako vy vsi dnes jeste.
-4 Jesm prěslědoval tu dragu až do smrti, vezal i prědaval do vezenja mužev i ženy,
-5 Mi najvysši kaplan jest svědkom i vsi starši, od ktoryh tož jesm listy polučil, jesm jehal do Damaska do bratov, da byh tyh, ktori tam byli, svezal i privedl do Jerusalema, daby byli karani.
-6 I stalo se, kogdy jesm jehal i se približal do Damaska okolo poludnja, da naglo obsegnula mene světlo veliko s neba.
-7 I jesm upadl na zemju, uslyšal glasa, ktory govoril k mně: Saule! Saule! Čemu mene prěslěduješ?
-8 A ja jesm odgovoril: Kto jesi, Gospodine? I rěkl k mně: Ja jesm Jesus Nazarejsky, ktorogo ty prěslěduješ.
-9 A ti, ktori byli s mnoju, viděli světlo i prěstrašili se, no glasa ne slyšali ovogo, ktory s mnoju govoril.
-10 I jesm rěkl: Čto imam učiniti, Gospodine? A Gospodin rěkl k mně: Vstani; idi do Damaska, a tam ti kažut o vsem, čto jest rěšeno, da bys ty učinil.
-11 A kogdy jesm byl slěpy iz povoda jasnosti světa ovogo, ti ktori byli s mnoju, vzeli mene za ruku i tak jesm prišel do Damaska.
-12 Tam někaki Ananijas, muž nabožny zakonu, imaje svědočstvo od vsih Židov tam živučih,
-13 On pristupil do mene, rěkl mi: Saule brate, vidi! A jesm v tutom momentu mogl jego viděti.
-14 A on rěkl: Bog otcev naših izbral tebe, da bys poznal volju jego i da bys ogledal ovogo spravědlivogo i slušal glasa iz ust jego.
-15 Ibo ti budeš jego svědkom u vsih ljudij togo i jim kažeš, čto jesi viděl i slyšal.
-16 Čto kolěbaš se? Vstani, i pokresti se, i izmyj grěhy tvoje, klicavši ime Gospodina.
-17 I stalo se potom, kogda jesm se vratil do Jerusalema, i molil se v crkvi, da jesm byl v zahvatu.
-18 I jesm viděl jego govorečego do mene: Spěši se; i izojdi skoro iz Jerusalema, ibo svědočstva tvojego ne prijmut o mně.
-19 A jesm rěkl: Gospodine! oni vědut, da jesm ja podaval do vezenja i bil v synagogah tyh, ktori dověrjali v tebe.
-20 I kogda izlivali krov Stepana, svědka tvojego, jesm tož pri tom stal i dopustil na ubitje jego, i strěgl šaty tyh, ktori jego ubivali.
-21 I rěkl do mene: Idi že, ibo tebe do poganov daleko poslju.
-22 A slušali jego až do togo slova; i vozdvignuli glas svoj, govoreče: Von iz zemji s takym; ibo ne pravo, aby iměl žiti.
-23 A kogda oni kričali i metali šaty i prah v vozduh,
-24 Razkazal general vesti jego do lagera i kazal jego bičevati, daby se dověděl za ktory povod na njego tako kričet.
-25 A kogda jego vezali, aby jego bičami bili, rěkl Pavel do generala, ktory tu stojal: Či vam se godi čelověka Rimjanina ne osudženogo bičami biti?
-26 Kogdy to uslyšal hetman, pristupivši do generala, pověděl jemu, govoreči: Posmotri, čto činiš; ibo sej čelověk jest Rimjaninom.
-27 A pristupivši hetman, rěkl jemu: Skaži mi, či ty jesi Rimjaninom? A on rěkl: Tako jest.
-28 I odgovoril hetman: Jesm za veliku sumu to pravo gradžansko dostal. A Pavel rěkl: A jesm Rimjaninom urodil se.
-29 I odstupili od njego ti, ktori jego iměli bičevati. Tož hetman se bojal, dovědavši se, da byl Rimjaninom, a jego kazal svezati.
-30 A tako zautra htěl se isto dověděti togo, o čto byl obvinjeny od Židov, osvobodil jego od okovov i razkazal kaplanam i vsej radě sobrati se izvedši Pavla i postavil jego prěd njimi.
+1 Muži brati i otci, slušajte, čto vam nyně govorim v svoju obranu (~zaščitu).
+2 A kogda uslyšali, da (~že) k njim govori po jevrejsky, ješče bolje molčali.
+3 I rěkl: Ja jesm muž Žid (~Jevrej), rodženy v Tarsu v Kilikiji, ale vozpitany (~wychowany[pl]) v tom gradu (~městu[cs,sk]), pri nogah Gamalijela naučeny po pravdě (~istině) otcevskogo zakona (~prawa[pl]), gorlivy (~revnostny) za zakon (~prawo[pl]), kako i vy vsi jeste dnes.
+4 Ja jesm prěslědoval toj put (~stežku) až do smrti, svezyvajuči i prědavajuči v vezenje (~tjurmu[ru],zatvor[sr]) mužev i ženy,
+5 kako mi svědči najvysši kaplan i vsi starějši; od njih jesm i prijel pisma k bratam i šel v Damask, daby i tyh, ktori (~koji) tam byli, privedl svezanyh v Jerusalem, daby byli kaznjeni (~karani).
+6 I stalo se, kogda jesm šel i približal se k Damasku okolo poludnja (~podne[sr]), naglo (~iznenada[sr],vnezapno[ru]) okolo mene osvětilo (~obasjalo[sr]) iz neba veliko světlo.
+7 I padl jesm na zemju i uslyšal glas, ktory (~koj) mi govoril: Saule, Saule, čemu Mene prěslěduješ?
+8 A ja jesm odgovoril (~odpověděl): Kto (~koj) jesi, Gospodine? I rěkl mi: Ja jesm Jesus Nazaretsky, ktorogo (~kojego) ty prěslěduješ.
+9 A ti, ktori (~koji) byli so mnoju, světlo viděli, ale glasa Togo, ktory (~koj) so mnoju govoril, ne slyšali.
+10 I rěkl jesm: Čto imam činiti, Gospodine? A Gospod mi rěkl: Vstani i idi v Damask, i tam ti bude skazano (~povědano) o vsem, čto ti trěba činiti.
+11 I kogda jesm ne viděl od jasnosti togo světla, moji tovariši (~drugovi[sr]) mene vedli (~vodili) za ruku, i prišel jesm v Damask.
+12 A jedin Ananijas, muž nabožny (~pobožny) po zakonu (~prawu[pl]), o ktorom (~kojem) dobro svědčili vsi Židi (~Jevreji), ktori (~koji) tam žili,
+13 prišel ko mně, stal pri mně i rěkl mi: Saule, brate, pogledaj. I ja v tu samu časinu jesm na njego pogledal.
+14 A on rěkl: Bog naših otcev tebe naprěd izbral, daby poznal Jego volju i viděl Pravednogo i slyšal glas iz Jego ust,
+15 ibo (~zatože) budeš Jemu svědkom prěd vsimi ljudami o tom, čto jesi viděl i slyšal.
+16 I nyně čemu se medliš (~zwlekasz[pl],oklevaš[sr])? Vstani i daj se krestiti i omyj (~operi[sr]) svoje grěhy, prizvavši Jego ime.
+17 I stalo se, kogda jesm se vratil v Jerusalem i molil se v hramu, da (~že) jesm byl zahvačeny v duhu
+18 i viděl jesm Jego, kako mi govori: Spěši i izojdi skoro iz Jerusalema, ibo (~zatože) ne prijmut tvojego svědočstva o Mně.
+19 I ja jesm rěkl: Gospodine, oni sami znajut, da (~že) jesm ja zatvarjal (~zamykał[pl]) v vezenje (~tjurmu[ru],zatvor[sr]) i bil po synagogah tyh, ktori (~koji) věrili v Tebe.
+20 I kogda se prolivala krov Stefana, Tvojego svědka, ja jesm stojal pri tom i soglasil (~zgodził[pl]) se i strěgl odědže (~oblekla[bg]) tyh, ktori (~koji) jego ubivali.
+21 I rěkl mi: Idi, ibo (~zatože) Ja tebe pošlju daleko k narodam.
+22 I slušali jego až do togo slova, i vozdvignuli (~podnjali) svoj glas, govoreči: Vozmi takogo od zemje, ibo (~zatože) ne jest pravo, daby žil.
+23 A kogda oni kričali i metali svoje odědže (~oblekla[bg]) i metali prah v vozduh,
+24 tysečnik (~načelnik) prikazal vvesti (~voditi vnutri) jego v lager i biti jego bičami i mučiti, daby uznal, iz kakoj pričiny tako na njego kričali.
+25 I kogda jego svezali remenjami, Pavel rěkl sotniku, ktory (~koj) stojal pri njem: Či (~li) vam jest dozvoljeno bičevati člověka Rimjanina, ne osudženogo?
+26 Kogda to sotnik uslyšal, prišel k tysečniku (~načelniku) i javil jemu, govoreči: Čto hčeš činiti? Ibo (~zatože) toj člověk jest rimsky gradžanin (~občan[cs]).
+27 I tysečnik (~načelnik) prišel i rěkl jemu: Skaži (~Povědaj) mi, či (~li) ty jesi Rimjanin? A on rěkl: Tak.
+28 I tysečnik (~načelnik) odgovoril (~odpověděl): Ja jesm za veliku sumu dobyl to gradžanstvo (~občanství[cs]). A Pavel rěkl: A ja jesm se v njem rodil.
+29 Togda momentalno odstupili od njego ti, ktori (~koji) jego iměli mučiti. I tysečnik (~načelnik) se prěstrašil, kogda uznal, da (~že) jest rimsky gradžanin (~občan[cs]) i da (~že) jego svezal.
+30 A na drugy denj, ibo (~zatože) htěl (~iskal[bg]) točněje (~dokładniej[pl],přesněji[cs]) znati, iz kakoj pričiny jego obvinjali Židi (~Jevreji), odvezal jego i prikazal sobrati se kaplanam i vsemu sobranju, i izvedl Pavla i postavil jego prěd njimi.
 
 ## Razděl 23
 
-1 A Pavel gleděl na radu i rěkl: Brati! Ja v dobroj sověsti hodil prěd Bogom do togo dnja.
-2 Togda Ananijas, vysši svečennik, povědal tym, ktori stojali blizko njego, biti jego po licu.
-3 Togda rěkl Pavel jemu: Udari te Bog, stěno běljena! I ty sědiš, sudiš mene po zakonu, a povědaš mene biti protiv zakonu?
-4 Zato ti, ktori tam stojali, rěkli: Vysšemu svečenniku Božjemu bogohuliš?
-5 A Pavel rěkl: Ne jesm věděl, brati! Da on jest vysšim svečennikom; ibo jest napisano: Zastupnika naroda tvojego ne budeš rušiti.
-6 A poznavši Pavel, da jedna čest iz njih byla Saducejami a druga Farizejami, kazal v toj radě: Brati! Ja jesm Farizejem, syn Farizeja: za naděju i  vozkrešenje mrtvyh tu dnes mene sudet.
-7 A kogda on to govoril, počel se spor medžu Farizejami i Saducejami, i razdělila se ta tolpa.
-8 Ibo Saduceji govoret, da ne jest vozkrešenja, ni Angela, ni duha; no Farizeji to oboje iznajmut.
-9 I počel se krik veliky. A povstali učitelji Pisma od strony Farizejev, sporili se, govoreči: Ničego zlogo ne jesmo našli v tom člověku; i jestli by mu to rěkl duh ili Angel, ne borimo se s Bogom.
-10 A kogda se počel veliky spor, boječi se hetman, aby Pavla medžu soboju ne razdrli, pověděl idti vojinam na dol, a hvatiti jego iz srědiny jih i odvesti do lagera.
-11 A v drugoj noči stanuvši pri njem Gospodin, rěkl: Budi dobrogo srdca, Pavle! Ibo kako ty o mně svědčil v Jerusalemu, tako trěba tobě svědčiti i v Rimu.
-12 A kogda byl den, sjedinivši se něktori iz Židov, prisegnuli, govoreči: Da ne imějut jesti ni piti, až by Pavla ubili.
-13 A bylo jih bolje než četyrideset, ktori to prisegu učinili.
-14 Ti priševši do prědnyh svečennikov i do starših, rěkli: Jesmo prisegnuli, da ničego ne sjesti I piti, až byhmo Pavla ubili.
-15 Zato nyně dajte znati hetmanu s pozvoljenjem vsej rady, aby jego zautra do vas izvedl, kako byste se htěli dostatočněje dověděti o dělah jego. A my, prědže než tu prijde, jesmo gotovi jego ubiti.
-16 A kogda Pavlovoho netij uslyšal o tom zamahu, prišel, i vstupivši do lagera, kazal to Pavlu.
-17 Togda Pavel pozvavši jednogo iz polkovnikov, rěkl: Vedi togo mladenca do hetmana, ibo on něčto imaje povědati.
-18 I tak on vzevši jego, vedl jego do hetmana i rěkl: Pavel, zaključilnik, prosil, byh ja togo mladenca privedl do tebe, ktory imaje něčto povědati.
-19 Togda hetman vzevši jego za ruku i ustupivši na stranu, pytal go: Čto to jest, čto mi imaš povědati?
-20 A on rěkl: Postanovili Židi prositi tebe, aby jesi zautra izvedl Pavla prěd radu, kako by oni htěli čego dostatočnějšego dovědati o njem.
-21 No ty ne dopusti jim togo; ibo tam čekajut bolje než četyrdeset mužev, ktori prisegnuli, da ne imajut ni jesti ni piti, až by jego ubili; i sut uže v gotovosti, čekajuči od tebe odpovědi.
-22 Togda hetman odpustil ovogo mladenca, prikazavši mu, aby togo prěd nikom ne pověděl, da on mu to skazal.
-23 A pozvavši dvoh něktoryh iz polkovnikov, rěkl: Prigotovite dvěstě vojakov, aby šli až do Cesarije; do togo sedmdeset jezdcev i dvěstě vojakov s kopijeju na tretju časinu v noči;
-24 Prigotovite tož govedo, aby vsadivši Pavla na nje, zdravo jego provedli do Feliksa naměstnika;
-25 Napisavši pismo takym sposobom:
-26 Klavdij Lizijas najmožnějšemu naměstniku Feliksu zdravja želaje.
-27 Togo muža, zahvačanego od Židov, oni už htěli ubiti. S vojskom jesm go izbavil, dovědavši se, da jest Rimjaninom.
-28 Ja htěl věděti povod, za ktory go htěli suditi, zato jesm privedl jego prěd jih radu;
-29 I jesm našel, da htěli go suditi s povoda spora iz strany zakona jih, a ne s povoda někakoj viny, za ktoru on by byl godny smrti abo vezenja.
-30 A ibo mi pověděno o zamahu, ktory iměli učiniti Židi na togo muža, už jesm jego poslal do tebe, povědavši tož tym, ktori žalet se na njego, aby prěd toboju govorili to, čto by protiv njemu imajut. Imaj se dobro.
-31 Vojaki tako, kako jim bylo razkazano, vzevši Pavla, vedli jego nočju do Antipatrisa.
-32 A na drugy den pustili jezdcev, aby s njim jehali i vratili do lagera.
-33 Kogdy prijehali do Kesariji, a oddavši pismo naměstniku, postavili prěd njim Pavla.
-34 A naměstnik pismo pročitavši, spytal jego, iz ktoroj by byl zemji, ibo razuměl, da byl iz Kilikiji,
-35 rěkl: Budu te slušati, kogda že pribudut ti, ktori na tebe žalet se. I razkazal jego strěgti v sudu Herodesa.
+1 A Pavel pogledal na sobranje i rěkl: Muži brati, ja jesm so vsej dobroj sověstju (~sumieniem[pl],svědomím[cs]) žil prěd Bogom až do dnešnjego (~dzisiejszego[pl],segodnjašnjego[ru]) dnja.
+2 A najvysši kaplan Ananijas prikazal tym, ktori (~koji) stojali pri njem, biti jego po ustam.
+3 Togda Pavel jemu rěkl: Bog bude biti tebe, stěno (~zide[sr]) běljena! I ty sědiš i sudiš mene po zakonu (~prawu[pl]), i protiv zakona (~prawa[pl]) prikazyvaješ mene biti?
+4 I ti, ktori (~koji) stojali pri njem, rěkli: Najvysšego kaplana Božjego bogohuliš?
+5 A Pavel rěkl: Ne znal jesm, brati, da (~že) jest najvysši kaplan. Ibo (~zatože) jest napisano: Na vladyku tvojego naroda ne budeš govoriti zlo.
+6 A Pavel znal, da (~že) jedna čest byli saduceji a druga fariseji, i zakričal v sobranju: Muži brati, ja jesm farisej, syn farisejev; za naděju i vozkrešenje mrtvyh mene sudet.
+7 I kogda to rěkl, nastal razdor medžu farisejami i saducejami, i množstvo se razdělilo.
+8 Ibo (~zatože) saduceji govoret, da (~že) ne jest vozkrešenja ni angela ni duha; a fariseji izpovědajut (~priznavajut) oboje.
+9 I nastal veliky krik (~vik[bg]). I vstali něktori iz farisejev i sporili, govoreči: Ničego zlogo ne nahodimo v tom člověku; a čto, jestli k njemu govoril duh ili (~abo) angel?
+10 I kogda nastal veliky razdor, tysečnik (~načelnik) se bojal, da (~že) Pavla razdrli, i prikazal vojakam sojdti i vzeti jego iz srědiny jih i odvesti jego v lager.
+11 A v slědujuču noč stal pri njem Gospod i rěkl: Budi postojanny (~stały[pl]); ibo (~zatože) kako jesi o Mně svědčil v Jerusalemu, tako ti trěba svědčiti i v Rimu.
+12 A kogda nastal denj, sobrali se něktori iz Židov (~Jevrejev) i zakleli (~prisegli) se, govoreči, da (~že) ne budut ni jesti ni piti, poka (~dok[jug],dokato[bg]) ne ubijut Pavla.
+13 A bylo bolje než (~nego[jug],otkolkoto[bg]) četyrideset mužev, ktori (~koji) učinili toj zagovor (~spisek[pl]).
+14 Oni prišli k najvysšim kaplanam i starějšim i rěkli: Prisegoju jesmo se zakleli (~prisegli), da (~že) ničego ne budemo jesti, poka (~dok[jug],dokato[bg]) ne ubijemo Pavla.
+15 Togda nyně vy so sobranjem javite tysečniku (~načelniku), daby jego privedl k vam, kako byste htěli (~iskali[bg]) točněje (~dokładniej[pl],přesněji[cs]) něčto o njem uznati. A my jesmo gotovi jego ubiti, prěd tym než (~nego[jug],otkolkoto[bg]) se približi.
+16 A kogda o toj zasadě uslyšal syn Pavlovoj sestry, prišel i vstupil v lager i pověděl (~govoril) to Pavlu.
+17 I Pavel pozval k sobě jednogo iz sotnikov i rěkl: Vedi (~Vodi) togo mladogo člověka (~junaka) k tysečniku (~načelniku), ibo (~zatože) ima jemu něčto javiti.
+18 I on jego vzel i privedl k tysečniku (~načelniku) i rěkl: Svezany Pavel mene pozval i prosil, dabyh togo mladogo člověka (~junaka) privedl k tobě, ibo (~zatože) ima ti něčto skazati (~povědati).
+19 I tysečnik (~načelnik) vzel jego za ruku, odšel s njim na stranu i pytal (~sprosil[ru]) jego: Čto jest to, čto mi imaš javiti?
+20 A on rěkl: Židi (~Jevreji) se dogovorili, da (~že) tebe budut prositi, daby zautra privedl Pavla v sobranje, kako by htěli (~iskali[bg]) něčto točněje (~dokładniej[pl],přesněji[cs]) o njem izslědovati.
+21 Ale ty jim ne věri, ibo (~zatože) jemu stavjajut zasadu bolje než (~nego[jug],otkolkoto[bg]) četyrideset mužev iz njih, ktori (~koji) se zakleli (~prisegli) ne jesti ni piti, poka (~dok[jug],dokato[bg]) jego ne ubijut; i nyně sut gotovi i čekajut tvojego oběčanja.
+22 Togda tysečnik (~načelnik) pustil mladogo člověka (~junaka) i prikazal jemu, daby nikomu ne govoril, da (~že) jemu to javil.
+23 I pozval dvoh sotnikov i rěkl jim: Prigotovite dvěstě vojakov, daby šli až do Cezarije, i sedmdeset konnikov (~jezdců[cs]) i dvěstě vojakov s kopijami od tretjej časiny noči;
+24 i prigotovite životiny (~zvířata[cs]), daby vsadili Pavla i zdravo jego provedli k Feliksu naměstniku.
+25 (Ibo (~zatože) se bojal, da (~že) Židi (~Jevreji) jego, može byti, shvatet i ubijut, a on sam potom (~poslě) bude oklevetany (~oczerniony[pl]), kako by vzel pěnezy (~monety).)
+26 I napisal pismo s takym sodržanjem (~treścią[pl],obsahem[cs,sk]): Klavdij Lisijas najdostojnějšemu naměstniku Feliksu, pozdrav (~zdravje).
+27 Toj muž byl shvačeny od Židov (~Jevrejev), i kogda jego uže (~veče) počeli (~načeli) ubivati, prišel jesm s vojskom i izbavil (~spasl) jego, ibo (~zatože) jesm uznal, da (~že) jest Rimjanin.
+28 I htěl (~iskal[bg]) jesm znati pričinu, za ktoru (~koju) jego obvinjali, i privedl jesm jego v jih sobranje.
+29 I našel jesm, da (~že) jego obvinjajut za spory o jih zakonu (~prawu[pl]), ale ne iměl nikakoj viny dostojnoj smrti ili (~abo) okovov.
+30 I kogda mi bylo povědano (~govoreno) o zasadě, ktoru (~koju) mu prigotovili, poslal jesm jego k tobě i prikazal i tym, ktori (~koji) jego obvinjajut, daby govorili prěd toboju. Budi zdrav.
+31 Togda vojaki po prikazu vzeli Pavla i v noči jego odvedli v Antipatridu.
+32 A na drugy denj ostavili konnikov (~jezdců[cs]), daby šli s njim, i vratili se v lager.
+33 Kogda oni prišli v Cezariju i prědali pismo naměstniku, postavili prěd njim i Pavla.
+34 I kogda pročital i pytal (~sprosil[ru]), iz kakoj provincije jest, i uznal, da (~že) iz Kilikije,
+35 rěkl: Budu tebe slušati, kogda prijdut ti, ktori (~koji) tebe obvinjajut. I prikazal jego strěgti v palacu (~dvoru) Heroda.
 
 ## Razděl 24
 
-1 I po peti dnjah prišel vrhovny svečennik Ananijas s staršimi i s Tertullom, někakym govoriteljem, ktori stanuli prěd naměstnikom protiv Pavlu.
-2 A kogdy byl pozvany, načel na njego žalovati Tertullus, govoreči:
-3 Navet my velikogo pokoja dostignuli i mnogo se dobrogo tomu narodu stalo prěz tvoju opeku, vsegda i vesde to s velikym dekovanjem priznajemo, velomožny Felikse!
-4 No že by ja tebe dolgo ne sodržali, prošu, bys nas kratko poslušal po tvojej milosrdju.
-5 Navet jesmo iznašli togo muža kako čuma i tvoritelja buntov medžu vsimi Židami po cělom sveti, i načelnika toj sekty Nazarejcev.
-6 On proboval tož oskvrniti crkvu; jesmo go hvatili i po našemu zakonu htěli suditi.
-7 Togdy prišel hetman Lizijas s velikoj močju, vzel jego iz ruk naših.
-8 Razkazavši tym, ktori na njego žalet, idti do tebe. Od njego ty sam možeš se, dověděti vsego, za čto my jego sudimo.
-9 To podkrěpili Židi, govoreči, da to tako jest.
-10 Togdy Pavel odpověděl, kogdy na njego naměstnik mahnul, aby govoril: Od mnogyh lět znajuči tebe byti sudju tomu narodu, s ohotoju dam pravdu o tom, čto mene dotyče.
-11 Daže ty znaješ, da ne jest bolje dnev než dvanadset, odkud ja prišel do Jerusalema, daby ja se molil.
-12 Do togo ne našli mene v crkvi s kym govorečego abo buntovavšego ljud, ni v synagogah, ni v gradu;
-13 Togo ne mogut dokazati, za čto tu tutčas na mene žalet.
-14 To jedino prěd toboju priznaju, da po toj naukě, ktoru oni povědajut byti heretičnoju, služu otcevskomu Bogu. Věru vse, čto napisano v zakonu i v tekstah prorokov,
-15 Imajuči naděju v Bogu, da bude, na čto i oni čekajut, vozkrešenje pravednyh, i nepravednyh.
-16 I sam staraju se o to spěšno, byh vsegda iměl sověst bez pogrěšky prěd Bogom i prěd ljudami.
-17 A po mnogyh godah jesm prišel, byh prinesl milosti mojemu narodu i požrtvovati.
-18 Pri tom našli mene v crkvi očiščenogo (ne s ljudami ni s buntom) něktori Židi iz Azije.
-19 Ti iměli stati prěd toboju i žalovati se, jestli by něčto iměli protiv mene.
-20 Ili nehaj ti sami povědut, jestli našli vo mně kakoju nepravost, kogda jesm stojal prěd radoju;
-21 Kromě toliko jednogo glasa, da jesm medžu njimi stoječi, kazal: Za vozkrešenja mrtvyh ja dnes sudženy jesm od vas.
-22 A uslyšavši to Feliks, ktory znal novu dragu dobro, pověděl: Kogda tu hetman Lizijas prijede, razsudžu vaše věči.
-23 I razkazal generalu, aby strěgl Pavla i lagodno odnosil do njego. Aby ne zabranil nikomu iz jego prijateljev posluživati jemu.
-24 A po několiko dnjah priježdžal Feliks s Drusilloju, ženoju svoju, ktora byla Židovkoju, kazal kazati do sebe Pavla i slušal jego o věrě v Hristosa.
-25 A ibo on govoril o spravědlivosti i o čistosti i o budučem sudu, prěstrašil se Feliks i odgovoril: Už nyně odidi, a kogdy najdu čas, kažu tebe do sebe.
-26 A pri tom očekyval, da mu Pavel da pěnezy, aby jego pustil; zatože tym čestěje jego kazal do sebe, razgovarjal s njim.
-27 A po dvoh letah iměl po sobě Feliks naslědnika, Porcija Festa; a hčuči sobě Feliks laska iziskati u Židov, ostavil Pavla v vezenju.
+1 A poslě pet dnjev sošel najvysši kaplan Ananijas s něktorymi starějšimi i s jednym govoriteljem Tertulom, i oni prišli k naměstniku protiv Pavla.
+2 I kogda Pavel byl pozvany, Tertul počel (~načel) jego obvinjati, govoreči: Ibo (~zatože) črěz (~prěz) tebe živemo v velikom miru i mnogo se popravja črěz (~prěz) tvoje staranje,
+3 to vsegda (~vždy[zap]) i na vsakom městu prijmajemo, najdostojnějši Felikse, so vseju blagodarnostju (~vděčností[cs],wdzięcznością[pl]).
+4 A daby tebe dolgo ne mučil, prošu, poslušaj nas kratko po tvojej milosti.
+5 Našli jesmo, da (~že) toj člověk jest kako čuma (~mor) i pobudža bunty medžu vsimi Židami (~Jevrejami) po vsem světu, i jest načelnik bunta sekty Nazaretskyh.
+6 On i proboval oskvrniti (~skalać[pl]) hram; i my jesmo jego shvatili i htěli (~iskali[bg]) jesmo jego suditi po našemu zakonu (~prawu[pl]).
+7 Ale prišel tysečnik (~načelnik) Lisijas i s velikoju siloju vzel jego iz naših ruk,
+8 i prikazal tym, ktori (~koji) jego obvinjajut, prijdti k tobě. Od njego možeš sam, kogda jego izpytaš (~izslěduješ), uznati o vsem tom, za čto my jego obvinjajemo.
+9 I Židi (~Jevreji) dodali i govorili, da (~že) to tako jest.
+10 A Pavel odgovoril (~odpověděl), kogda mu naměstnik dal znak, daby govoril: Ibo (~zatože) znaju, da (~že) jesi uže (~veče) mnogo lět (~godov) sudja tomu narodu, s dobrym srdcem govorim v svoju obranu (~zaščitu).
+11 Ibo (~zatože) možeš uznati, da (~že) ne jest bolje než (~nego[jug],otkolkoto[bg]) dvanadset dnjev, odkogda (~otkako[sr,bg]) jesm šel gor pokloniti se v Jerusalem;
+12 i ne našli mene ni v hramu, kogda by s někym sporil ili (~abo) sbiral narod, ni v synagogah, ni v gradu (~městu[cs,sk]);
+13 i ne mogut tobě dokazati to, za čto mene nyně obvinjajut.
+14 Ale to tobě izpovědaju (~priznavaju), da (~že) po tom puti (~stežkě), ktory (~koj) oni nazyvajut sektoju, tako služu Bogu mojih otcev, i věrim vsemu, čto jest napisano v zakonu (~prawu[pl]) i v prorokah,
+15 imajuči naděju v Boga, ktoru (~koju) i oni sami čekajut, da (~že) bude vozkrešenje spravědlivyh i nespravědlivyh (~nepravednih[sr]).
+16 I za to se i ja staram, daby vsegda (~vždy[zap]) iměl čistu sověst (~sumienie[pl],svědomí[cs]) prěd Bogom i prěd ljudami.
+17 A poslě mnogyh lět (~godov) jesm prišel, daby prinesl milostynje mojemu narodu i žrtvy i zavěty.
+18 Pri tom mene našli očiščenogo v hramu, ne s tolpoju (~množstvom ljudij) ni s šumom.
+19 Ale něktori Židi (~Jevreji) iz Azije, ktori (~koji) iměli byti tut prěd toboju i obvinjati, jestli by iměli něčto protiv mene;
+20 ili (~abo) nehaj sami ti tut skažut (~povědajut), či (~li) našli na mně něčto nespravědlivo (~nepravedno[sr]), kogda jesm stojal prěd sobranjem,
+21 kromě jedino (~toliko) toj jedinoj rěči, ktoru (~koju) jesm zakričal, stoječi medžu njimi: Za vozkrešenje mrtvyh mene vy dnes sudite.
+22 A Feliks jih odložil, ibo (~zatože) dobro znal o tom puti (~stežkě), i rěkl: Kogda prijde tysečnik (~načelnik) Lisijas, budu vas slušati.
+23 I prikazal sotniku strěgti jego, ale dati jemu oddyh (~odmor[sr],odpoczynek[pl]) i ne zabraniti nikomu iz jego bližnjih služiti jemu.
+24 A poslě několiko dnjev prišel Feliks so svojeju ženoju Druziloju, ktora (~koja) byla Židovka (~Jevrejka), i pozval Pavla i slušal od njego o věrě v Hristosa Jesusa.
+25 A kogda on govoril o spravědlivosti i o čistotě i o budučem sudu, Feliks se prěstrašil i odgovoril (~odpověděl): Za nyně idi; a kogda budu iměti vrěme, pozovu tebe.
+26 Pri tom se i nadějal, da (~že) mu Pavel da pěnezy (~monety); zato jego i čestěje pozval i razgovarjal s njim.
+27 A kogda minuli dva lěta (~goda), Feliks dostal naslědnika Porcija Festa. I ibo (~zatože) htěl (~iskal[bg]) Židam (~Jevrejam) učiniti ugodno, ostavil Pavla v okovah.
 
 ## Razděl 25
 
-1 I kogda Festus, prijel v gubernatorstvo, po treh dnjah prišel do Jerusalema iz Cezareje.
-2 I stanuli prěd njim najvysši svečenniki i glavnějši od Židov protiv Pavlu, i prosili jego,
-3 daby on učinil lasku protiv njemu, daby on kazal privesti jego do Jerusalema, učinivši atak, by jego ubili na dragě.
-4 No Festus rěkl: Pavel jest pod stražeju v Cezareji, a ja sam tudy skoro pojdu.
-5 Kto iz vas jest dostatočny, rěkl on, nehaj ide s nami; a jestli jest někaka vina v tom mužu, nehaj žalujut na njego.
-6 A byvavši u njih ne bolje než deseti dnev, on odjehal do Cezareje, a zautra sěděvši na tronu suda, kazal Pavla privesti.
-7 I kogdy on prišel, obstupili jego ti Židi, ktori prišli iz Jerusalema, prinesli mnogo i težkyh žalob protiv Pavlu, ktoryh dokazati ne mogli;
-8 kogda on daval odgovor o sobě: Jesm ni protiv židovskomu zakonu, ni protiv crkvi, ni protiv cěsaru ničego ne sgrěšil.
-9 No Festus hčuči sobě dostati lasku u Židov, odgovoril Pavlu: Hčeš li idti do Jerusalema, a tam o tyh věčah byti sudženy prěd mnoju?
-10 No Pavel rěkl: Prěd carskym sudom stoju, kde mene suditi trěba; Židov ja v ničem ne krivdil, kako i ty bolje znaš.
-11 Ibo jestli jesm v čem ne pravy i čto zasluživajuče smrti učinil, ne odkažu se umrti; no jestli ne jest ničego takogo iz tyh věči, o ktoryh na mně se žalujut, nikto mene jim izdati ne može; apeluju do cěsara.
-12 Togdy Festus posovětovavši se s radoju, odvětoval: Do cěsara jesi apeloval? Do cěsara pojdeš!
-13 A po několiko dnjah, kralj Agripa i Bernike prišli do Cezareje, privitati Festa.
-14 A po nemalo dnjah, Festus položil prěd kralja dělo Pavla, govoreči: Někaky muž ostavjeny jest od Feliksa v vezenju.
-15 Iz povoda jego, kogda jesm byl v Jerusalemu, stanuli prěd mnoju najvysši svečenniki i starši židovski, proseči o dekret protiv njemu.
-16 Na to jesm jim odgovoril, da ne jest obyčaj pri Rimjanah, aby kakogo člověka izdali na smrt, až obvinjeny ne iměje prěd soboju tyh, ktori na njego se žalujut, i ne bude mu dano možlivosti odgovoriti na to, v čem jego obvinjajut.
-17 I tako, kogda se tu sobrali, směsta v nastupnom dnju sěděvši v sudu, jesm kazal privesti togo muža.
-18 Ti protiv njego ne žalovali se nikakoj viny o njem, kak jesm očekyval.
-19 Jedino někake spory o svojim zakonu iměli protiv njemu i o někakom Jesusu mrtvym, o ktorom Pavel tvrdi, da živy jest.
-20 Jesm ne razuměju se na tom, o čem byl spor. Togda jesm rěkl: Či by htěl pojdti do Jerusalema, aby tam byl sudženy?
-21 No jednako Pavel apeloval, aby Avgustus o tom sudil. Jesm kazal go hraniti, až jego ne poslju do cěsara.
-22 Togda Agripa rěkl Festusu: Jesm by htěl slyšati togo člověka. A on rěkl: Zautra jego uslyšiš.
-23 Zautra kogda prišel Agripa i Bernike s velikoju pyšnostju, i vošli v sudny dom s vojvodami i mužaki prvymi ovogo grada, na kazanje Festusa privedli Pavla.
-24 I rěkl Festus: Kralju Agripa i vsi muži, ktori jeste tu s nami! Vidite togo, o kogo mene cěly židovsky narod prosil, i v Jerusalemu i tu. Kričeči, da ne jest pravedno, aby on dalše živy byl.
-25 A ja myslim, da ne učinil ničego smrti dostojnogo. Ibo on sam apeloval k Avgustu, jesm učinil dekret, aby byl poslany.
-26 Čto byh iměl cěsaru pisati, ne věm. Zato jesm kazal jego prěd vas privesti, a največšej prěd tebe, kralju Agripo! Aby jesm, po izslušanju jego věči črěz vas, by iměl, čto pisati.
-27 Ibo mi se ne pravedno vidi, poslati veznja, a o čem jego obvinjajut, ne deklarovati.
+1 Kogda Fest prišel v provinciju, poslě trěh dnjev šel gor iz Cezarije v Jerusalem.
+2 I prišli k njemu najvysši kaplani i prvi iz Židov (~Jevrejev) protiv Pavla i prosili jego,
+3 i iskali milost (~łaskę[pl]) protiv njego, daby prikazal privesti jego v Jerusalem; ibo (~zatože) mu stavjali zasadu, daby jego ubili na puti (~stežkě).
+4 Ale Fest odgovoril (~odpověděl), da (~že) Pavel jest pod stražeju v Cezariji i da (~že) sam skoro tam pojde.
+5 Togda ti iz vas, rěkl, ktori (~koji) mogut, nehaj sojdut so mnoju, i jestli jest v tom mužu kaka vina, nehaj jego obvinjajut.
+6 I kogda ostal medžu njimi ne bolje než (~nego[jug],otkolkoto[bg]) osm ili (~abo) deset dnjev, sošel v Cezariju; i na drugy denj sědl na sudny tron i prikazal privesti Pavla.
+7 I kogda jego privedli, obstupili (~okružili) jego Židi (~Jevreji), ktori (~koji) prišli iz Jerusalema, i prinosili mnoge i težke obvinjenja, ktore (~koje) ne mogli dokazati,
+8 a Pavel se obranjal: Ni protiv zakona (~prawa[pl]) Židov (~Jevrejev), ni protiv hrama, ni protiv cěsara jesm ničego ne sgrěšil.
+9 Ale Fest htěl (~iskal[bg]) Židam (~Jevrejam) učiniti ugodno i odgovoril (~odpověděl) Pavlu: Hčeš (~iskaš[bg]) idti gor v Jerusalem i tam byti sudženy o tom prěd mnoju?
+10 A Pavel rěkl: Stoju prěd sudom cěsara; tam mi trěba byti sudženy. Židam (~Jevrejam) jesm ničego zlogo ne učinil, kako ty dobro znaješ.
+11 Ibo (~zatože) jestli jesm učinil zlo ili (~abo) něčto dostojno smrti, ne odrěkaju se umrěti; ale jestli ne jest ničto iz togo, za čto mene ti obvinjajut, nikto mene ne može jim prědati. Apeluju k cěsaru.
+12 Togda Fest pogovoril so sovětom i odgovoril (~odpověděl): K cěsaru jesi apeloval? K cěsaru pojdeš.
+13 I kogda minulo několiko dnjev, kralj Agripa i Berenika sošli v Cezariju pozdraviti Festa.
+14 I kogda tam ostali mnogo dnjev, Fest pověděl (~govoril) kralju o Pavlu, govoreči: Jest tut jedin muž, ktorogo (~kojego) Feliks ostavil svezanogo,
+15 o ktorom (~kojem), kogda jesm byl v Jerusalemu, prišli ko mně najvysši kaplani i starějši Židov (~Jevrejev) i prosili, daby jego osudil.
+16 Jim jesm odgovoril (~odpověděl), da (~že) Rimjani ne imajut obyčaj osuditi někakogo člověka, prěd tym než (~nego[jug],otkolkoto[bg]) obvinjeny ima prěd soboju tyh, ktori (~koji) jego obvinjajut, i dostane město obraniti (~zaščititi) se protiv obvinjenja.
+17 Kogda se tut sobrali, bez odkladanja, na drugy denj jesm sědl na sudny tron i prikazal privesti togo muža.
+18 Kogda okolo njego stali ti, ktori (~koji) jego obvinjajut, ne prinesli nikakoj viny o zlom, o ktorom (~kojem) jesm myslil,
+19 ale iměli protiv njego někake spory o svojej věrě i o někakom umrlom Jesusu, o ktorom (~kojem) Pavel tvrdil, da (~že) žive.
+20 A ja, ne znajuči, kako rěšiti (~rozstrzygnąć[pl],rozhodnout[cs]) taky spor, pytal (~sprosil[ru]) jesm, či (~li) by htěl (~iskal[bg]) idti v Jerusalem i tam o tom byti sudženy.
+21 Ale kogda Pavel apeloval, daby byl ostavjeny na sud Avgusta, prikazal jesm jego strěgti, poka (~dok[jug],dokato[bg]) jego ne pošlju k cěsaru.
+22 A Agripa rěkl Festu: I ja sam htěl (~iskal[bg]) byh slyšati togo člověka. Zautra, rěkl, budeš jego slušati.
+23 A na drugy denj prišli Agripa i Berenika s velikoju pyšnostju (~przepychem[pl],raskošju[sr]) i vstupili v sudny dom s tysečnikami (~načelnikami) i prvymi mužami grada (~města[cs,sk]), i na prikaz Festa privedli Pavla.
+24 I Fest rěkl: Kralju Agripa i vsi muži, ktori (~koji) jeste tut s nami, vidite togo, za ktorogo (~kojego) mene vse množstvo Židov (~Jevrejev) prosilo v Jerusalemu i tut, kričeči, da (~že) on ne može dalje žiti.
+25 Ale ja jesm uznal, da (~že) ne učinil ničego dostojnogo smrti. A ibo (~zatože) sam apeloval k Avgustu, rěšil (~postanowił[pl],rozhodl[cs],odlučil[sr]) jesm jego poslati.
+26 O njem ne imam ničego istinnogo, čto byh pisal gospodinu. Zato jesm jego privedl prěd vas, a najbolje prěd tebe, kralju Agripa, daby, kogda bude izslušany (~doprošeny), iměl čto pisati.
+27 Ibo (~zatože) mi se vidi nerazumno poslati veznja i ne pokazati, za čto jego obvinjajut.
 
 ## Razděl 26
 
-1 Togda Agripa rěkl Pavlu: Dopušča se tobě, bys sam za sebe govoril. Togda Pavel, iztegnul ruku, taku obranu podal:
-2 Za to vse, čim mene obvinjajut Židi, kralju Agripo! Uvažaju se byti udačlivym, da dnes imam odgovoriti prěd toboju.
-3 A doskonalo jest, da ty znaješ vse obyčaje i spory, ktore sut medžu Židami; zato te molju, bys ty mene trpělivo poslušal.
-4 Moje žitje od mladosti, kako bylo od načetka posrěd mojego naroda v Jerusalemu, znajut vsi Židi,
-5 buduči svědkami mojimi od davna, (jestli by svědočstvo dati hotěli), da po najstrožějšej sektě našej religije, jesm žil, buduči Farizejem.
-6 A tutčas s povoda naději ovogo oběčanja Boga otcam našij, stoju prěd sudom;
-7 Za ktoro dvanadset naših plemen v neustalosti dnem i nočju služili Bogu. Črěz tu naděju oni to učinili; o tu naděju žalujut se na mene Židi, o kralju Agripo!
-8 Čemu do věry nepodobno sudite, da Bog mrtvyh vozkreša?
-9 I tož jesm dumal, čto povinen protiv imena Jesusa Nazaretskogo mnogo falšivyh děl činiti.
-10 Jesm činil to v Jerusalemu, i mnogo jesm ja svetyh sudil do vezenja, vzevši moč od najvysših svečennikov; a kogdy iměli byti ubiti, jesm glasoval protiv njim.
-11 I po vsih synagogah često jih pokaral, jesm podstrěkal jih ogovarjati, a vse bolje gorlivo jih gnati. Jesm prěslědoval jih až i do čudžih gradov.
-12 Kogdy jesm do Damaska jehal, imajuči vlast i nakaz od najvysših svečennikov,
-13 v poldnju, v dragě buduči, jesm viděl, o kralju! světlo iz neba, jasnějše nad jasnostju solnca, ktoro osvětilo mene i tyh, ktori jehali so mnoju.
-14 A kogdy jesmo vsi upadli na zemju, jesm uslyšal glasa govoreči do mene i govoreči židovskym jezykom: Saule! Saule! Po čto jesi prěslěduješ? Trudno tobě protiv bodcev izbivati.
-15 A jem rěkl: Kto jesi, Gospodine? A on rěkl: Jesm Jesus, kogo ty prěslěduješ.
-16 No vstani i stoj na nogah tvojih; ibo jesm se tobě pokazal, da byh učinil te slugoju i svědkom tako toj věči, ktoroj jesi viděl, kako i drugyh, v ktoryh se tobě pokažu.
-17 oddělju tebe od togo naroda i od poganov, do ktoryh te nyně posylaju,
-18 Da bys otvoril oči jih, daby se obratili od tmy do světla, a od oblasti djabolskoj do Boga, daby tako prijeli odpuščenje grěhov i naslědstvo posrěd svetyh črěz věru v mene.
-19 Zato, o kralju Agripo! Jesm byl pokorny tomu nebeskomu javjenju.
-20 No najprvo tym, ktori sut v Damasku i v Jerusalemu, i vo vsej zemji židovskoj, i poganam jesm povědal, daby pokajali se i obratili se do Boga, čineči děla dostojne pokajanja.
-21 Za te věči Židi v crkvi mene pojmavši, htěli mene ubiti.
-22 No za pomočju Božju ješče do dnešnjego dnja stoju, svědčeči i malomu, i velikomu, ničto ne govoreči kromě togo, čto povědali proroki i Mojzes, da se imělo stanuti;
-23 To jest, da Hristos iměl stradati, a byvši prvym od vozkrešenja povědati iměl světlo narodu tomu i poganam.
-24 Ibo on to v obraně svojej pověděl, rěkl Festus glasom velikym: Šalěješ, Pavle! Velika nauka privodi te do šalěnja.
-25 No on rěkl: Ne šalěju, najsilnějši Feste! No istinne i zdrave slova povědaju.
-26 Vědě i kralj o tyh věčah, prěd ktorym bezstrašno govorju, ibo ne myslju, daby něčto iz tyh věčij u njego bylo tajno. Ibo to se ne v kutu dělalo.
-27 Věriš, kralju Agripo, prorokam? Věm, da věriš.
-28 Zato Agripa rěkl do Pavla: Malo bys mene ne podgovoril, da byh stal se hristijaninom.
-29 No Pavel rěkl: Jesm byh želal od Boga, da skoro ne toliko ty, no i vsi, ktori mene dnes slušajut, stali se takymi, kakym i ja jesm. Volny iz tyh lancuhov.
-30 A kogdy on to rěkl, vstal kralj i naměstnik, i Bernike, i ti, ktori sěděli s njim.
-31 Odstupivši bokom, rěkli jedni k drugym, govoreči: Ničto zasluživajuče smrti ili temnice ne čini toj čelověk.
-32 Agripa že rěkl Festu: Mogl by toj člověk byti osvobodženy, daby ne apeloval cěsaru.
+1 A Agripa rěkl Pavlu: Jest ti dozvoljeno govoriti za sebe. Togda Pavel iztegnul (~vytegnul) ruku i počel (~načel) se obranjati:
+2 O vsem, za čto mene obvinjajut Židi (~Jevreji), kralju Agripa, myslim, da (~že) jesm blažen, ibo (~zatože) se dnes imam obranjati prěd toboju,
+3 najbolje ibo (~zatože) ty znaješ vse obyčaje i spory, ktore (~koje) sut medžu Židami (~Jevrejami); zato te prošu, poslušaj mene trpělivo.
+4 Moj život (~žitje) od mladosti, ktory (~koj) byl od početka medžu mojim narodom v Jerusalemu, znajut vsi Židi (~Jevreji);
+5 oni mene znajut od početka (jestli hčut svědčiti), da (~že) jesm žil kako farisej po najstrožejšej sektě našej věry.
+6 I nyně stoju prěd sudom za naděju na oběčanje, ktoro (~koje) Bog dal našim otcam,
+7 do ktorogo (~kojego) naših dvanadset plemen, služeči Bogu noč i denj, se nadějut dojdti. Za tu naděju mene obvinjajut Židi (~Jevreji), kralju.
+8 Čemu se u vas sudi za nemožno, da (~že) Bog vozkrešaje mrtvyh?
+9 I ja sam jesm myslil, da (~že) imam mnogo činiti protiv imena Jesusa Nazaretskogo,
+10 čto jesm i činil v Jerusalemu; i mnogyh svetyh jesm zatvarjal (~zamykał[pl]) v vezenje (~tjurmu[ru],zatvor[sr]), kogda jesm prijel vlast od najvysših kaplanov; i kogda jih ubivali, jesm dal svoj glas protiv njih.
+11 I po vsih synagogah jesm jih čestěje kaznil (~karal) i nudil (~prisilil) bogohuliti; i v velikom gněvu protiv njih, prěslědoval jesm jih až do čudžih gradov (~měst[cs,sk]).
+12 Pri tom, kogda jesm šel v Damask s vlastju i dozvoljenjem najvysših kaplanov,
+13 v poludnje (~podne[sr]) na puti (~stežkě), kralju, viděl jesm, kako okolo mene i tyh, ktori (~koji) šli so mnoju, iz neba zasvětilo světlo, jasnějše od solnca.
+14 I kogda jesmo vsi padli na zemju, uslyšal jesm glas, ktory (~koj) mi govoril po jevrejsky: Saule, Saule, čemu Mene prěslěduješ? Trudno ti jest kopati protiv bodca (~ostrja,kolca[pl]).
+15 A ja jesm rěkl: Kto (~koj) jesi, Gospodine? A Gospod rěkl: Ja jesm Jesus, ktorogo (~kojego) ty prěslěduješ.
+16 Ale vstani i stani na svoje nogy; ibo (~zatože) jesm ti se zato javil, dabyh te postavil za slugu i svědka togo, čto jesi viděl, i togo, v čem ti se javju,
+17 izbavjajuči (~spasavajuči) tebe od naroda i od poganov, k ktorym (~kojim) te Ja nyně posylaju,
+18 daby otvoril jih oči, daby se obratili od tmy k světlu i od vlasti Satana (~djabla) k Bogu, daby prijeli odpuščenje grěhov i naslědstvo medžu posvečenymi črěz (~prěz) věru v Mene.
+19 Zato, kralju Agripa, ne byl jesm neposlušny nebesnomu viděnju,
+20 ale najprvo tym, ktori (~koji) sut v Damasku i v Jerusalemu, i po vsej krajině Judeje, i poganam jesm glasil, daby se pokajali i obratili k Bogu i činili děla dostojne pokajanja.
+21 Za to mene Židi (~Jevreji) shvatili, kogda jesm byl v hramu, i probovali mene ubiti.
+22 Ale s pomočju Božjeju stoju až do dnešnjego (~dzisiejszego[pl],segodnjašnjego[ru]) dnja i svědču malym i velikym, ne govoreči ničego drugogo kromě togo, čto proroki i Mojzes govorili, da (~že) se imaje stati:
+23 da (~že) Hristos iměl stradati, da (~že) iměl byti prvy iz vozkrešenja mrtvyh i glasiti světlo narodu i poganam.
+24 Kogda to govoril i se obranjal, Fest rěkl silnym glasom: Ty jesi bezumny (~szalony[pl],šílený[cs]), Pavle; veliko učenje te dělaje bezumnym (~szalonym[pl],šíleným[cs]).
+25 A Pavel rěkl: Ne jesm bezumny (~szalony[pl],šílený[cs]), najdostojnějši Feste, ale govorim slova pravdy (~istiny) i trězvosti.
+26 Ibo (~zatože) kralj, k ktoromu (~kojemu) smělo govorim, znaje o tom; ibo (~zatože) myslim, da (~že) jemu ničto iz togo ne jest skryto; ibo (~zatože) ničto iz togo ne bylo dělano v kutu (~uglu[ru]).
+27 Věriš, kralju Agripa, prorokam? Znaju, da (~že) věriš.
+28 A Agripa rěkl Pavlu: Malo ne mene uvěrjaješ, dabyh stal hristijanom.
+29 A Pavel rěkl: Želal (~Hotěl) byh od Boga, malo ili (~abo) mnogo, da (~že) ne jedino (~toliko) ty, ale i vsi, ktori (~koji) mene dnes slušajut, stali takymi, kaky jesm ja, kromě tyh okovov.
+30 I vstal kralj i naměstnik i Berenika i ti, ktori (~koji) sěděli s njimi.
+31 I kogda odšli na stranu, govorili jedin k drugomu: Toj člověk ničego ne učinil, čto by bylo dostojno smrti ili (~abo) okovov.
+32 A Agripa rěkl Festu: Toj člověk mogl by byti osvobodženy, jestli by ne byl apeloval k cěsaru.
 
 ## Razděl 27
 
-1 Po tym, kogda bylo rěšeno, da imajemo pluti do Italije. Prědali Pavla i něktoryh inyh veznjev polkovniku po imenu Julius iz vojska Avgusta.
-2 Togda jesmo vstupili na korab Adrumitensky, imajuči pluti podle krajin Azije. Jesmo odpluli od brěga, a s nami byl Aristarhus, Makedonec iz Salonika.
-3 A drugogo dnja my pripluli do Sidona, kde Julius čestno postupal s Pavlom i dozvolil jemu pojdti k prijateljam, bys odpočel.
-4 A od tam odpluvši, my jesmo pripluli pod Cypr, ibo byli větry protivni.
-5 A prěpluvši ovo morje, ktoro jest podle Cilicije i Pamfilije, jesmo pribyli do Mira, grada Lystry.
-6 A tam polkovnik našel korab Aleksandrijsky, ktory plul do Italije, i vsadil nas do njego.
-7 A kogda jesmo črěz mnogo dnev pomalo pluli i ledva protiv Knida prijehali, nam už větr ne dopustil, my popluli pod Kreto podle Salmona.
-8 A Ledva jih preminuvši, jesmo došli do gradaa něktorogo, ktorogo nazyvajut Krasnymi Portami, od ktorogo blizko byl grad Laseja.
-9 A kogda čas nemaly minul i už bylo nebezpečno pluti, ibo už post prěšel, Pavel napominal jim:
-10 "Muži, vidžu ja, da nebezpečnostju i s velikym poškodženjem ne toliko tovarov i korabov, no takože duš naših ta jezda nam grozi.".
-11 Jednako polkovnik boljše věril korabniku i sterovniku než tomu, čto Pavel povědal.
-12 A kogda ne bylo porta sposobnogo za zimovanja, mnogo ljudij radilo odpluti odtud, aby kako mogli prěpluti do Fenicije i prězimovati v Kretskym portu, ktory leži medžu větrom južnym i zapadnym.
-13 A kogda dul větr od juga, myslili, da svoje prědprijemstvo mogut dostignuti, odpluvši od brěga, pluli blizko Krety.
-14 No ne dolgo potom udaril na njih větr silny, ktory nazyvajut Euroklidon.
-15 A kogda korab byl vozneseny i ne mogl se oprěti větru, jesmo se oddali i pluli.
-16 I kogda my pripluli pod někaky maly ostrov, ktory zovut Kauda, ledva jesmo mogli korab zadržati.
-17 Kogdy vozdvignuli to, pomočju uživali, napinavši šnury okolo koraba, a boječi se, aby ne vpadl na hak, spustivši větrilo, tako pluli.
-18 Ibo nami burja mnogo metala, zautra tovary jesmo izkydnuli.
-19 A tretjego dnja rukami našimi koraby orudovanje jesmo izkydnuli.
-20 No kogda se ni solnce, ni zvězdy črěz mnogo dnev ne ukazali, a burja nemala nalegala, na konec odjeta byla vsaka naděja, aby jesmo mogli byti prěžiti.
-21 Ibo jesmo dolgo ne jedli, Pavel stoječi posrěd jih rěkl: Byste iměli uslyšati mene i ne puščati se od Krety, a tak obhoditi toj strah i škodu.
-22 No i tutčas napominam vas, byste byli dobroj mysli; ibo ne sgne iz vas nijedna duša, kromě koraba.
-23 Ibo stanul pri mně toj noči Angel Boga togo, ktorogo ja jesm i ktoromu služu;
-24 Govoreči: Ne boj se, Pavle! trěba tobě stavati se prěd cěsara, a vot daroval ti Bog vsih, ktori plovut s toboju.
-25 Zato budte dobroj mysli, muži! ibo věrju Bogu, da tak bude, kako mi pověděno.
-26 A trěba dostavati se na někaky ostrov.
-27 A kogda prišla noč četyrinadseta, a jesmo su blukali po morju Adryjatyckom, okolo polnoči stalo se morjeplavateljam, da se jim okazyvala někaka krajina.
-28 Togdy spustivši šnur s olovom, našli gluboke dvadeseti nitok; a ne daleko, snova spustili olovo i našli petnadseti nitok.
-29 A boječi se, byhmo na měst ostryh ne vpadli, izkydnuli četyri kotvy iz zada koraba, očekyvali, aby den byl.
-30 A kogda morjeplavatelji htěli iz koraba utekti i spustili lodku na more, htěli kako se tvrdi od prěda koraba izkydnuti kotvy,
-31 Rěkl Pavel polkovniku i vojinam: Jestli se ti ne ostanut v korabu, vy ne možete byti spaseni.
-32 Togda vojini odsěkli šnury u koraba i dopustili jemu odpasti.
-33 A medžu tym, poka ne nastupil den, napominal Pavel vsim, aby prijeli jedu, govoreči: Dnes jest četyrinadseti den, kako čekajuči trvajete bez jedy, ničego ne jeduči.
-34 Zato prošu vas, byste prijeli jedu; ibo to služi k vašemu spasenju i nijednomu iz vas vlas iz glavy ne opade.
-35 A to revši i hlěb vzevši, podekoval Bogu prěd vsimi i slomil go i počel jesti.
-36 Potom vsi, byvši lěpšego smysla, i sami krmili se.
-37 A bylo nas vsih duš v korabu dvěstě sedmdeset i šest.
-38 Byvši tu jedoju nasyčeni, oblegčenje činili korabu,ibo izkydnuli zrno v morje.
-39 A kogda byl den, ne poznali zemji; no zauvažili brěg, k komu radili, jestli jest možlivo, pribiti korab.
-40 A iztegnuvši kotvu, pustili se na morje; a razpustivši ster i vozdvignuli větrilo po větru, napravjati se do brěga;
-41 No napadši na město, ktoro imělo iz oboju stran morje, razbil se korab; a prěd koraba zatknul i ostal se, a zad razbil se od nasilnyh valov.
-42 Togda vojini radili, aby vezenjev ubili, daby nikto izplyvši ne utekl.
-43 No polkovnik htěl hraniti Pavla, obstanovil jih od togo děla i razkazal tym, ktori mogli plavati, aby se najprvo v morje pustili i na brěg izšli;
-44 Něktori na doskah, a něktori na čestah koraba. I tak se stalo, da vsi zdravo izšli na zemju.
+1 A kogda bylo rěšeno (~postanowiono[pl],rozhodnuto[cs],odlučeno[sr]), da (~že) on ima pluti (~płynąć[pl],plavam[bg]) v Italiju, i daby Pavla s drugymi veznjami prědali sotniku, imenem Julij, iz kohorty Avgusta,
+2 vstupili jesmo na korab iz Adrumeta, ktory (~koj) iměl pluti (~płynąć[pl],plavam[bg]) okolo měst Azije, i odpluli (~odpłynęli[pl],otplavali[bg]) jesmo; i s nami byl Aristarh, Makedonec iz Tesaloniki.
+3 A na drugy denj jesmo prišli v Sidon. I Julij s Pavlom ljudsko postupal i dozvolil jemu idti k prijateljam i dostati od njih pomoč.
+4 I kogda jesmo odtud odpluli (~odpłynęli[pl],otplavali[bg]), pluli (~płynęli[pl],plavali[bg]) jesmo pod Ciprom, ibo (~zatože) větry byli protivni.
+5 I kogda jesmo prěpluli (~przepłynęli[pl]) morje pri Kilikiji i Pamfiliji, prišli jesmo v Listru, ktora (~koja) jest v Likiji.
+6 I tam sotnik našel korab iz Aleksandrije, ktory (~koj) plul (~płynął[pl],plaval[bg]) v Italiju, i prěvedl nas na njego.
+7 I kogda jesmo mnogo dnjev pomalo (~medlenno[ru],sporo[sr],bavno[bg]) pluli (~płynęli[pl],plavali[bg]) i ledva (~jedva) prišli naprotiv Knida, ibo (~zatože) nam větr ne dopustil, pluli (~płynęli[pl],plavali[bg]) jesmo pod Kretoju pri Salmonu;
+8 i ledva (~jedva) jesmo ju prošli i prišli do jednogo města, ktoro (~koje) se nazyvaje Dobre Pristanišča (~Porty), blizko ktorogo (~kojego) byl grad (~město[cs,sk]) Talassa.
+9 A kogda minulo mnogo vrěmene i uže (~veče) ne bylo bezpečno (~bezopasno[ru],bezbedno[sr]) pluti (~płynąć[pl],plavam[bg]), ibo (~zatože) i post uže (~veče) minul, Pavel jih utěšal,
+10 govoreči jim: Muži, vidžu, da (~že) plavanje počinaje byti s opasnostju (~niebezpieczeństwem[pl],nebezpečím[cs]) i s velikoju škodoju ne jedino (~toliko) tovara i koraba, ale i naših duš.
+11 Ale sotnik bolje věril kapitanu i vlastniku (~vladělcu[ru]) koraba než (~nego[jug],otkolkoto[bg]) tomu, čto Pavel govoril.
+12 I ibo (~zatože) pristanišče (~port) ne bylo dobro za zimu, mnogi dali sovět odpluti (~odpłynąć[pl],otplavam[bg]) odtud, jestli by mogli kako dojdti do Feniksa i tam ostati črěz (~prěz) zimu; to jest pristanišče (~port) na Kretě, ktoro (~koje) gledi na jugozapad i sěverozapad (~północny zachód[pl]).
+13 I kogda počel (~načel) duti južny (~południowy[pl]) větr, myslili, da (~že) dostignut svoj cělj, i kogda odpluli (~odpłynęli[pl],otplavali[bg]) iz Assona, pluli (~płynęli[pl],plavali[bg]) blizko Krety.
+14 Ale ne dolgo potom (~poslě) udaril protiv njej burny větr, ktory (~koj) se nazyvaje Evroakvilon.
+15 I kogda korab byl shvačeny i ne mogl idti protiv větru, pustili jesmo korab větram i pluli (~płynęli[pl],plavali[bg]).
+16 I kogda jesmo běgli pod jedin ostrov (~wyspa[pl]), ktory (~koj) se nazyvaje Kauda, ledva (~jedva) jesmo mogli udržati lodku (~čoln, malu lod).
+17 Kogda ju vzeli gor, uživali (~ispolzovali[ru]) pomočne srědstva i obvezali korab; i ibo (~zatože) se bojali, da (~že) ne vpadut (~popadut[ru]) na Sirtu, spustili větrilo (~jedrilo,żagiel[pl],parus[ru]) i tako se nosili.
+18 A ibo (~zatože) nas silna burja metala, na drugy denj metnuli tovar v morje,
+19 i tretji denj svojimi rukami metnuli orudja (~sprzęt[pl],výstroj[cs]) koraba.
+20 I kogda ni solnce ni zvězdy ne byli vidne mnogo dnjev i burja ne mala nalegala, uže (~veče) byla izgubjena vsa naděja na naše spasenje.
+21 I kogda uže (~veče) dolgo ne jedli, Pavel stal posrěd njih i rěkl: Trěba bylo, o muži, poslušati mene i ne odpluti (~odpłynąć[pl],otplavam[bg]) od Krety, i izběgti (~izbegnuti[sr],izbežat[ru]) toj škody i izguby (~straty[pl],ztráty[cs],poterji[ru]).
+22 I nyně vam radim byti dobroj mysli; ibo (~zatože) ni jedna duša iz vas ne pogyne, jedino (~toliko) korab.
+23 Ibo (~zatože) toju nočju stal pri mně angel Boga, ktorogo (~kojego) jesm i ktoromu (~kojemu) služu,
+24 i rěkl: Ne boj se, Pavle; trěba ti stati prěd cěsarem; i gledaj, Bog ti daroval vsih, ktori (~koji) plovut (~płyną[pl],plavat[bg]) s toboju.
+25 Zato budite dobroj mysli, muži; ibo (~zatože) věrim Bogu, da (~že) bude tako, kako mi bylo skazano (~povědano).
+26 Ale trěba nam dojdti na někaky ostrov (~wyspa[pl]).
+27 A kogda nastala četyrinadseta noč, kogda jesmo pluli (~płynęli[pl],plavali[bg]) po Adriji, okolo polnoči korabniki (~marynarze[pl],mornari[sr]) myslili, da (~že) se jim približaje někaka zemja.
+28 I spustili olovo (~svinec[ru]) i našli dvadeset sažnjev (~měr glubiny); i malo dalje snova spustili i našli petnadset sažnjev (~měr glubiny).
+29 I ibo (~zatože) se bojali, da (~že) ne vpademo (~popademo[ru]) na kamenne města, spustili iz zadnjej česti koraba četyri kotvy (~jakorja[ru]) i čekali, kogda nastane denj.
+30 A kogda korabniki (~marynarze[pl],mornari[sr]) iskali utekti iz koraba i spustili lodku (~čoln, malu lod) v morje, kako by htěli (~iskali[bg]) iz prědnjej česti koraba spustiti kotvy (~jakorja[ru]),
+31 Pavel rěkl sotniku i vojakam: Jestli ti ne ostanut v korabu, vy ne možete byti spaseni.
+32 Togda vojaki odsěkli lina lodky (~čolna, maloj lodi) i pustili ju odpasti.
+33 A kogda počelo (~načelo) byti světlo, Pavel prosil vsih, daby jedli, govoreči: Dnes jest četyrinadsety denj, kako čekajete i ostavate bez jedla i ničego ne jeste.
+34 Zato vas prošu, jedite, ibo (~zatože) to jest za vaše spasenje; ibo (~zatože) ni jednomu iz vas ne pogyne vlas iz glavy.
+35 I kogda to rěkl, vzel hlěb, blagodaril Bogu prěd vsimi, razlomil i počel (~načel) jesti.
+36 Togda vsi byli dobroj mysli i takože jedli.
+37 A vsih nas v korabu bylo dvěstě sedmdeset šest duš.
+38 I kogda se najedli, oblegčali (~olakšali[sr]) korab i metali pšenicu v morje.
+39 A kogda nastal denj, ne poznali zemju; ale uviděli jedin zaliv, ktory (~koj) iměl brěg, na ktory (~koj) htěli (~iskali[bg]), jestli by mogli, izvesti korab.
+40 I kogda vzeli gor kotvy (~jakorja[ru]), prědali se morju, i razvezali lina krmil, dvignuli prědnje větrilo (~jedrilo,żagiel[pl],parus[ru]) po větru i napravjali se k brěgu.
+41 I kogda jesmo prišli na město, ktoro (~koje) imělo morje s oboh stran, nasadili korab; i prědnja čest koraba ostala stojati i ne dvigala se, a zadnja čest se razbivala od sily morja.
+42 A vojaki iměli sovět ubiti veznjev, daby nikto ne utekl plavajuči.
+43 Ale sotnik htěl (~iskal[bg]) spasti Pavla i zabranil to, i prikazal tym, ktori (~koji) umějut plavati, daby se prvi spustili v morje i izšli na zemju,
+44 a ostali, jedni na doskah, drugi na tom, čto bylo iz koraba. I tako stalo se, da (~že) vse duše se spasli na zemju.
 
 ## Razděl 28
 
-1 Jesmo byli spaseni i poznali, da toj ostrov Maltoju nazyvajut.
-2 No ov gruby narod pokazal nam nemalo ljudskosti; ibo zapalivše stog drěv, prijeli nas vsih radi dožda padajučego i radi zimy.
-3 A kogdy Pavel nahvatal kupu hrusta i kladl na ogonj, prišla zmija iz povoda žara, pripela se k rukě jego.
-4 A kogdy ov narod uzrěl ovogo gada visečego u ruky jego, govorili jedni k drugym: Istinno toj člověk jest ubijceju; ibo črěz to,čto iz morja ušel, mu pomsta živym byti ne dopustila.
-5 No on otresavši ovogo gada v ogonj, ničego zlogo ne utrpěl.
-6 A oni čekali, aby opuhnul, abo naglo upadl mrtvy; a kogdy togo dolgo čekali, a viděli, čto mu se ničego zlogo ne stalo, izměnivši se, govorili, da jest Bogom.
-7 A pri ovyh městah iměl folvarky najbogatějši ovogo ostrova, imenom Publijus, ktory prijevši nas, črěz tri dni prijateljsko gostil.
-8 I stalo se, da otec ovogo Publijusa, imajuči gorečku i diareju, ležal; k njemu Pavel postupil, aby moliti se, i vloživši na njego ruky uzdravil jego.
-9 Kogda to se stalo, prihodili drugi, ktori byli bolězlivi na ovom ostrovu, i byli uzdravjeni;
-10 ktori nam tož veliku vdečnost pokazyvali. Kogda jesmo proč pluti iměli, nakladali nam, čego bylo trěba.
-11 A po treh měsecah jesmo pustili se na korabu Aleksandrijskom, ktory zimoval na ovom ostrovu, imějučim za gerb Kastora i Polluksa.
-12 A pripluvši do Sirakusa, jesmo žili tam tri dni.
-13 A odtud jesmo pluti kolom, jesmo pribyli do Regium, a po jednom dni, kogdy povstal větr jugovy, jesmo pluli vtorogo dnja do Puteoli.
-14 Tam jesmo našli bratov. Prosili nas byti u njih, byhmo žili u njih črěz sedm dnev; a tako jesmo šli do Rima.
-15 Odtud, kde uslyšali brati o nas, izšli naprotiv nas až do trga Apii i do Trěh Krčem; ktoryh kogdy Pavel jih uzrěl, podekovavši Bogu, vzel smělost.
-16 A kogda jesmo prišli do Rima, polkovnik Pavlu dopustili byvati samym s vojinom, ktory jego strěže.
-17 I stalo se po trěh dnjah, da kazal do sebe Pavel najbogatějših od Židov; a kogda se sjedinili, rěkl jim: Brati! ja ničego ne učinivši protiv ljudu i obyčajem otcev, byl svezany v Jerusalemu, prědany v ruky Rimjanov;
-18 Kogda izslušali mene, htěli mene izpustiti, ibo vo mně nikakoj viny godnoj smrti ne bylo.
-19 No kogda se tomu protivili Židi, mně bylo trěba apelovati do cěsara; ne, da byh iměl narod moj v čem obvinjati.
-20 Iz togo povoda jesm kazal vas do mene, byh se s vami viděl i razgovoril; ibo za naděju naroda Izraelskogo tu jesm v lancuhah.
-21 No oni rěkli jemu: Jesmo ni pism dostali o tobě iz židovskoj zemji, ni někto od bratov prišel objaviti abo govoriti o tobě něčego zlogo.
-22 A hčemo od tebe slyšati, čto dumaješ; ibo o toj sektě věmo, da vsego protiv njej ljudi govoret.
-23 A postanovivši jemu den, prišlo jih jemu do kvartiry nemalo, s ktorymi s izkušenjem izkladal kraljevstvo Božje, podgovoriti jih do tyh věčij, ktore sut o Jesusu, iz zakona Mojzesa i iz prorokov, od utra až do večera.
-24 Togdy něktori uvěrili tomu, čto govoril, a něktori ne uvěrili.
-25 A byvši nejedinomyslnymi medžu soboju, razdělili se, kogda Pavel rěkl to jedno slovo: Dobro Duh Svety pověděl črěz Izaiasa proroka, do otcev naših,
-26 Govoreči: Idi do togo naroda, a govori: Ušami slušati budete, no ne razumějete, a očami viděti budete, no ničego ne uzrite;
-27 Ibo otvrdělo se srdce naroda togo, a težko ušami slušali i zamknuli oči svoje, aby očami ne viděli, a ušima ne slyšali, i srdcem ne razuměli, i ne odvratili se, byh jih uzdravil.
-28 Nehaj že vam togdy vědomo bude, da poganam poslano jest to spasenje Božje, a oni slušati budut.
-29 A kogda on to rěkl, odšli Židi, imajuči medžu soboju veliky spor.
-30 I byval Pavel črěz cěle dva lěta v najemnoj kvartirě svojej, i prijmal vsih, ktori prihodili do njego;
-31 Prědpovědajuči o kraljevstvu Božjem i učeči voljno tyh věčij, ktore sut o Panu Jesusu Hristosu, bez prěpon.
-
+1 I kogda jesmo se spasli, togda jesmo poznali, da (~že) se ostrov (~wyspa[pl]) nazyvaje Melita. A tamošnji ljudi (~varvari) nam pokazali ne malu ljudskost (~čelověčnost[ru]).
+2 Ibo (~zatože) zapalili ogonj i prijeli nas vsih k sobě iz povoda dožda, ktory (~koj) padal, i iz povoda studena.
+3 A kogda Pavel sobral kupu (~gomilu[sr,bg]) suhyh drěv i položil na ogonj, izlězla zmija iz povoda žara i shvatila jego ruku.
+4 A kogda tamošnji ljudi uviděli zmiju visečeju na jego rukě, govorili jedin drugomu: Istinno toj člověk jest ubijca; on se spasl iz morja, a pomsta (~mest[ru],osveta[sr]) jemu ne dopušča žiti.
+5 Ale on otrěsl (~strząsnął[pl],otresl[sr]) zmiju v ogonj i ničego zlogo ne utrpěl.
+6 A oni myslili, da (~že) opuhne (~oteče[sr]) ili (~abo) naglo (~iznenada[sr],vnezapno[ru]) padne mrtvy. Ale kogda dolgo čekali i viděli, da (~že) se jemu ničto zlo ne stalo, izměnili mněnje i govorili, da (~že) jest bog.
+7 A v tyh městah byli iměnja načelnika ostrova (~wyspy[pl]), imenem Publij; on nas prijel i tri dni nas dobro gostil.
+8 I stalo se, da (~že) otec Publija ležal i trpěl od gorečky i krvavogo prohoda. K njemu Pavel vstupil, i kogda se pomolil i položil na njego ruky, uzdravil jego.
+9 Kogda se to stalo, vsi, ktori (~koji) iměli na ostrovu (~wyspie[pl]) bolěznji, prihodili i byli uzdravjeni;
+10 i oni nas mnogo čtili, i kogda jesmo odpluli (~odpłynęli[pl],otplavali[bg]), dali nam, čto bylo potrěbno.
+11 A poslě trěh měsecev jesmo odpluli (~odpłynęli[pl],otplavali[bg]) na korabu iz Aleksandrije, ktory (~koj) byl črěz (~prěz) zimu na ostrovu (~wyspie[pl]) i iměl znak Dioskurov.
+12 I kogda jesmo prišli v Sirakuzy, ostali jesmo tam tri dni.
+13 Odtud jesmo pluli (~płynęli[pl],plavali[bg]) okolo brěga i prišli v Regij; i poslě jednogo dnja, kogda dul južny (~południowy[pl]) větr, prišli jesmo na drugy denj v Puteoli.
+14 Tam jesmo našli bratov, i oni nas prosili ostati u njih sedm dnjev; i tako jesmo prišli v Rim.
+15 I odtud brati, kogda o nas uslyšali, prišli nam naprotiv až do Apijevogo trga i do Trěh Krčem. Kogda jih Pavel uviděl, blagodaril Bogu i dostal smělost.
+16 A kogda jesmo prišli v Rim, Pavlu bylo dozvoljeno žiti samomu s vojakom, ktory (~koj) jego strěgl.
+17 A poslě trěh dnjev sozval prvyh iz Židov (~Jevrejev). I kogda se sobrali, govoril jim: Muži brati, ja, ktory (~koj) ničego ne učinil protiv naroda ili (~abo) protiv obyčajev otcev, byl jesm svezany iz Jerusalema prědany v ruky Rimjanov.
+18 Oni mene izslušali (~doprosili) i htěli (~iskali[bg]) mene pustiti, ibo (~zatože) ne bylo vo mně nikakoj viny dostojnoj smrti.
+19 Ale ibo (~zatože) se Židi (~Jevreji) protivili, byl jesm prinudženy apelovati k cěsaru, ne kako by iměl něčto, za čto obvinjati svoj narod.
+20 Iz toj pričiny jesm vas prosil, dabyh vas viděl i govoril s vami; ibo (~zatože) za naděju Izraela nosim toj lancuh.
+21 A oni jemu rěkli: My ni ne jesmo prijeli o tobě pisma iz Judeje, ni ne prišel někto iz bratov i ne javil ili (~abo) govoril o tobě něčto zlo.
+22 Ale hčemo od tebe slyšati, čto mysliš; ibo (~zatože) o toj sektě znajemo, da (~že) se jej na vsakom městu protivet.
+23 I kogda jemu ustanovili denj, prišli k njemu v gostinicu mnogi, i on jim objasnjal, svědčeči o Kraljevstvu Božjem i uvěrjajuči jih o Jesusu iz zakona (~prawa[pl]) Mojzesa i iz prorokov, od jutra (~rana) až do večera.
+24 I jedni věrili tomu, čto govoril, a drugi ne věrili.
+25 I kogda ne byli jednoj mysli medžu soboju, odhodili, kogda Pavel rěkl jedno slovo: Dobro govoril Duh Svety črěz (~prěz) proroka Izaju k našim otcam,
+26 govoreči: Idi k tomu narodu i povědaj (~govori) jim: Uhom budete slušati, i ne budete razuměti, i gledajuči budete gledati, i ne budete viděti.
+27 Ibo (~zatože) srdce togo naroda otvrdělo, i ušami težko slyšali, i zatvorili svoje oči, daby ne viděli očami i ne slyšali ušami i ne razuměli srdcem i ne obratili se, i Ja jih ne uzdravil.
+28 Togda nehaj vam bude znano, da (~že) poganam jest poslano to spasenje Božje, i oni budut slušati.
+29 I kogda to rěkl, Židi (~Jevreji) odšli od njego i iměli medžu soboju veliky spor.
+30 I Pavel ostal cěle dva lěta (~goda) v svojem najetom domu i prijmal vsih, ktori (~koji) k njemu prihodili,
+31 propovědajuči (~glaseči) Kraljevstvo Božje i učeči o Gospodu Jesusu Hristosu so vsej smělostju, bez zabrany.
