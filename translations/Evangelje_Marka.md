@@ -248,7 +248,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 36 Odpusti jih, daby pošli do blizkyh sel i malyh gradov kupiti sobě jedlo, daby iměli čto jesti.
 37 A odgovorivši, rěkl jim: Vy dajte jim jesti. I rěkli Jemu: Pojdemo, kupimo za dvěstě denarijev (~srěbrnyh monet) hlěba i damo jim jesti.
 38 I pytal (~sprosil[ru]) jih: Koliko hlěbov imate? Idite i pogledajte. A kogdy uznali, rěkli: Pet i dvě ryby.
-39 I prikazal jim, daby vsi sědnuli v grupah na zelenu travu. 
+39 I prikazal jim, daby vsi sědli v grupah na zelenu travu. 
 40 I sěděli po stu i po petdeseti. 
 41 A vzevši pet hlěbov i dvě ryby, gleděl na nebo, blagoslovil i razlomil hlěby, i daval učenikam Svojim, daby kladli je prěd njimi; i dvě ryby razdělil medžu vsimi. 
 42 I jeldi vsi, i nasytili se. 
