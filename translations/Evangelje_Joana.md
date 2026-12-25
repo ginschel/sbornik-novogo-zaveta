@@ -239,7 +239,7 @@
 7 Filip Jemu odgovoril (~odpověděl): Hlěbov za dvěstě denarijev (~srěbrnyh monet) jim ne dostane, daby každy (~vsaky) vzel hot malo.
 8 Rěkl Jemu jedin iz Jego učenikov, Andrej, brat Simona Petra:
 9 Jest tu jedin mlady člověk (~junak), ktory (~koj) ima pet ječmennyh hlěbov i dvě ryby. Ale čto to jest za toliko mnogyh?
-10 Togda Jesus rěkl: Prikažite ljudam sěsti. A na tom městu bylo mnogo travy. Togda sědnuli muži, v čislu okolo pet tysečij.
+10 Togda Jesus rěkl: Prikažite ljudam sěsti. A na tom městu bylo mnogo travy. Togda sědli muži, v čislu okolo pet tysečij.
 11 Togda Jesus vzel hlěby, blagodaril i razdal sědečim, i takože od ryb, koliko htěli (~iskali[bg]).
 12 A kogda se nasytili, rěkl Svojim učenikam: Sberite ostatky, ktore (~koje) ostali, daby ničto ne bylo izgubjeno.
 13 Togda sobrali i napolnili dvanadset košev ostatkov od pet ječmennyh hlěbov, ktore (~koje) ostali od tyh, ktori (~koji) jedli.
@@ -361,7 +361,7 @@
 ## Razděl 8
 
 1 A Jesus odšel na Olivnu goru (~planinu[bg]).
-2 I rano utrom snova prišel v svetilišče, i ves (~cěly) narod prišel k Njemu, i On sědnuvši učil jih.
+2 I rano utrom snova prišel v svetilišče, i ves (~cěly) narod prišel k Njemu, On sědl i učil jih.
 3 I učeni v Pismu i fariseji privedli ženu, pojmanu v prěljubstvu, i postavili ju na srědinu,
 4 i rěkli Jemu: Učitelju, ta žena tutčas (~nyně) byla pojmana v prěljubstvu.
 5 A v zakonu (~prawie[pl]) nam Mojzes prikazal (~skomandoval) takyh kamenovati (~ubivati kamenjem). A Ty čto govoriš?
@@ -635,7 +635,7 @@
 9 Rěkl Jemu Simon Petr: Gospodine, ne jedino (~toliko) moje nogy, ale i ruky i glavu.
 10 Rěkl jemu Jesus: Kto (~koj) jest umyty, ne trěbuje ničego, jedino (~toliko) umyti nogy, ale jest cěly čisty. I vy jeste čisti, ale ne vsi.
 11 Ibo (~zatože) znal, kto (~koj) Jego prěda; zato rěkl: Ne vsi jeste čisti.
-12 Togda, kogda umyl jih nogy i vzel Svoju odědžu (~obleklo[bg]), i snova sědnul u stola, rěkl jim: Či (~li) znajete, čto jesm vam učinil?
+12 Togda, kogda umyl jih nogy i vzel Svoju odědžu (~obleklo[bg]), i snova sědl u stola, rěkl jim: Či (~li) znajete, čto jesm vam učinil?
 13 Vy Mene nazyvajete Učitelju i Gospodine, i dobro govorite, ibo (~zatože) jesm.
 14 Togda, jestli Ja, Gospod i Učitelj, jesm umyl vaše nogy, i vy jeste povinni (~dolžni) umyvati nogy jedin drugomu.
 15 Ibo (~zatože) jesm vam dal priklad (~primer[ru,bg,srbcr]), daby i vy činili tako, kako Ja jesm vam učinil.
@@ -849,7 +849,7 @@
 10 Togda Jemu rěkl Pilat: Mně ne govoriš? Ne znaješ, da (~že) imam vlast Tebe ukrižovati (~razpeti na križu) i imam vlast Tebe pustiti?
 11 Jesus odgovoril (~odpověděl): Ne iměl by nijednoj vlasti nad Mnoju, jestliby tobě ne bylo dano od gory (~svyše). Zato toj, ktory (~koj) Mene tobě prědal, ima večši grěh.
 12 I od togo Pilat iskal, kako by Jego pustil. Ale Židi (~Jevreji) kričali, govoreči: Jestli Jego pustiš, ne jesi prijatelj cěsara. Ibo (~zatože) vsaky, kto (~koj) se čini kraljem, protivi se cěsaru.
-13 A Pilat, kogda uslyšal te slova, izvedl Jesusa von i sědnul na sudno krěslo, na městu, ktoro (~koje) se nazyvaje Litostrotos, a po jevrejsky Gabbata.
+13 A Pilat, kogda uslyšal te slova, izvedl Jesusa von i sědl na sudno krěslo, na městu, ktoro (~koje) se nazyvaje Litostrotos, a po jevrejsky Gabbata.
 14 A byl denj prigotovjenja Pashy, okolo šestoj časiny. I rěkl Židam (~Jevrejam): Gledajte, vaš kralj!
 15 A oni kričali: Vozmi, vozmi, ukrižuj (~razpni na križu) Jego! Rěkl jim Pilat: Vašego kralja imam ukrižovati (~razpeti na križu)? Najvysši kaplani odgovorili (~odpověděli): Ne imamo kralja, jedino (~toliko) cěsara.
 16 Togda jim Jego prědal, daby byl ukrižovany (~razpety na križu). I vzeli Jesusa i izvedli.
