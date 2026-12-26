@@ -767,7 +767,7 @@
 4 I provodil jego Sopater, syn Pira, iz Bereje, a iz Tesaloniki Aristarh i Sekund, i Gaj iz Derby, i Timotej, a iz Azije Tihik i Trofim.
 5 Oni šli naprěd i čekali nas v Troadě.
 6 A my jesmo odpluli (~odpłynęli[pl],otplavali[bg]) iz Filipi poslě dnjev Mac (~hlěba bez kvasa) i za pet dnjev prišli k njim v Troadu, kde jesmo ostali sedm dnjev.
-7 A v prvy denj tydnja (~sedmicy), kogda jesmo se sobrali, daby lomiti hlěb, Pavel razgovarjal s njimi, ibo (~zatože) iměl odidti na drugy denj, i prodolžil slovo až do polnoči.
+7 A v prvy denj tydnja (~sedmicy), kogda jesmo se sobrali, daby lomili hlěb, Pavel razgovarjal s njimi, ibo (~zatože) iměl odidti na drugy denj, i prodolžil slovo až do polnoči.
 8 A bylo mnogo světilnikov (~lamp) v gornjoj (~vyšnjej) komnatě, kde jesmo byli sobrani.
 9 I jedin mlady člověk (~junak), imenem Eutih, sěděl na oknu (~prozorcu[bg]), i kogda jego zahvatil težky son, ibo (~zatože) Pavel dolgo govoril, zaspal i padl dolu iz tretjego etaža, i vzeli jego mrtvogo.
 10 Pavel sošel k njemu, legl na njego, objel jego i rěkl: Ne smučajte (~uznemiravajte[sr]) se, ibo (~zatože) jego duša jest v njem.
