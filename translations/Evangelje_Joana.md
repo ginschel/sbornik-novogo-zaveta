@@ -490,7 +490,7 @@
 22 I bylo v Jerusalemu Sveto Posvečenja svetilišča, i byla zima.
 23 I Jesus hodil v svetilišču, v halji Salomona.
 24 Togda Jego okružili Židi (~Jevreji) i govorili Jemu: Dokolě budeš držati našu dušu v čekanju? Jestli Ty jesi Hristos, govori nam javno.
-25 Jesus jim odgovoril (~odpověděl): Govorju vam, a ne věrite. Děla, ktore (~koje) Ja tvorju v imenu Mojego Otca, ti svědčet o Mně.
+25 Jesus jim odgovoril (~odpověděl): Govorju vam, a ne věrite. Děla, ktore (~koje) Ja tvorju v imenu Mojego Otca, te svědčet o Mně.
 26 Ale vy ne věrite, ibo (~zatože) ne jeste iz Mojih ovec.
 27 Moje ovce slušajut Moj glas, i Ja je znaju, i idut za Mnoju.
 28 I Ja jim davaju život (~žitje) věčny, i ne pogynut na věky, i nikto jih ne izrve iz Mojej ruky.
