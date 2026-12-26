@@ -169,7 +169,7 @@
 4 Ibo (~zatože) često byl svezany okovami na nogah i lancuhami, ale lancuhy raztrgal i okovy razdrobil, i nikto ne mogl jego pokoriti.
 5 I vsegda (~vždy[zap]) v dnju i v noči v grobah i v gorah (~planinah[bg]) byl, kričal i rězal (~ranil) sebe kamenjami.
 6 Kogda izdaleka uviděl Jesusa, priběgl i poklonil se Jemu,
-7 i kričavši glasno, rěkl: Čto mně s Toboju, Jesuse, Syne Boga Najvysšego? Zaklinam Te pri Bogu, ne muči mene!
+7 i kričavši glasno, rěkl: Čto mně s Toboju, Jesuse, Syne Boga Najvysšego? Zaklinam Tebe pri Bogu, ne muči mene!
 8 Ibo (~zatože) Jesus rěkl jemu: Vyjdi (~izojdi), duše (~duhu[sěv]) nečisty, iz člověka!
 9 I pytal (~sprosil[ru]) jego: Kako jest tvoje ime? I rěkl Jemu: Ime mi Legion, ibo (~zatože) nas jest mnogo.
 10 I prosil Jego velmi (~mnogo), daby ne izgnal jego iz kraja.
@@ -197,7 +197,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 31 A Jego učeniki Jemu govorili: Vidiš, kako tolpa tiskne Tebe, a govoriš: Kto (~koj) Mene dotknul?
 32 I On se obziral (~razgledal) po narodu, daby viděl tu, ktora (~koja) to učinila.
 33 A žena, boječi se i tresuči se, ibo (~zatože) znala, čto se s njeju stalo, prišla i upadla prěd Njim a pověděla (~govorila) Jemu vsu pravdu (~istinu).
-34 A On jej rěkl: Dočerko, tvoja věra tebe spasla (~uzdravila). Idi v mir i budi zdrava od tvojej bolěznji (~hvoroby).
+34 A On jej rěkl: Dočerko, tvoja věra tebe spasla (~uzdravila). Idi s mirom i budi zdrava od tvojej bolěznji (~hvoroby).
 35 A kogdy On ješče govoril, prišli ljudi od načelnika synagogy i rěkli: Tvoja dočerka umrla. Čemu ješče trudiš učitelja?
 36 A Jesus uslyšavši slova, ktore (~koje) pověděli (~govorili), rěkl načelniku synagogy: Ne boji se, jedino (~toliko) věri.
 37 I ne dopustil nikomu idti za Njim, jedino Petru i Jakobu, i Joanu, bratu Jakoba.
@@ -223,7 +223,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 11 A kogdy někto by vas ne prijmal ni vas slyšal, odidite odtud, potresite prah iz nog vaših na svědočstvo jim.
 12 I učeniki vyšli (~izšli) i propovědali (~glasili), daby ljudi pokajali (~obratili) se.
 13 I izgnali mnogo demonov (~črtov), i mnogo hvoryh (~boljnyh) olejem mazali, i uzdravjali.
-14 I uslyšal car Herod (ibo (~zatože) ime Jego bylo razglašeno), i govoril: Joan Krestitelj vstal iz mrtvyh i zato v njem se čudesa okazyvajut.
+14 I uslyšal kralj Herod (ibo (~zatože) ime Jego bylo razglašeno), i govoril: Joan Krestitelj vstal iz mrtvyh i zato v njem se čudesa okazyvajut.
 15 A drugi govorili: To jest Ilija. Drugi ale govorili: On jest prorok, kak jedin iz prorokov.
 16 I čuvši to Herod, rěkl: Joan, ktorogo (~kojego) jesm ja obezglavil, vstal iz mrtvyh.
 17 Ibo (~zatože) Herod poslal ljudij, daby shvatili Joana, svezali jego i zatvorili v vezenju (~tjurmě[ru],zatvoru[sr]) poradi Herodjady, ženy Filipa, brata jego, ktoru (~koju) on za svoju ženu vzel.
@@ -231,11 +231,11 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 19 A Herodjada gotovila zasady protiv njego i htěla (~iskala[bg]) jego ubiti, no ne mogla.
 20 Ibo Herod bojal se Joana, znavši, da (~že) on jest muž pravedny i svety. I bral jego v ohranu. A slušajuči jego, mnogo činil i rad byl jego slyšati.
 21 I nastal ugodny denj. V denj svojego rodženja Herod prigotovil večerju svojim gospodinam, vojennym načelnikam i najvažnějšim ljudam Galileje.
-22 I kogdy vošla dočera (~dočerka) toj Herodjady i tancevala, spodobala se Herodu i sědečim s njim. Rěkl car děvčině: Prosi mene, o čem hčeš (~iskaš[bg]), i dam to tobě.
+22 I kogdy vošla dočera (~dočerka) toj Herodjady i tancevala, spodobala se Herodu i sědečim s njim. Rěkl kralj děvčině: Prosi mene, o čem hčeš (~iskaš[bg]), i dam to tobě.
 23 I prisegnul jej: O čto bys prosila, dam tobě, daže polovinu kraljevstva mojego.
 24 No ona vyševši (~izševši), pytala (~sprosila[ru]) svoju mati (~majku[bg]): O čem imam prositi? A ona rěkla: O glavě Joana Krestitelja.
-25 I kogdy vošla bystro (~brzo) s pospěhom do cara, prosila: Hču (~iskam[bg]), abys mi momentalno dal na talirkě glavu Joana Krestitelja.
-26 I car stal se smutny. Povodom prisegy (~kletvy[bg]) i povodom sědečih s njim ne htěl (~iskal[bg]) pričiniti jej žalost,
+25 I kogdy vošla bystro (~brzo) s pospěhom do kralja, prosila: Hču (~iskam[bg]), abys mi momentalno dal na talirkě glavu Joana Krestitelja.
+26 I kralj stal se smutny. Povodom prisegy (~kletvy[bg]) i povodom sědečih s njim ne htěl (~iskal[bg]) pričiniti jej žalost,
 27 no poslavši kata, prikazal prinesti glavu jego na talirkě.
 28 I kat (~palač[rus,jug]) obezglavil Joana v temnici (~vezenju) i prinesl glavu jego na talirkě i oddal ju děvčině, a děvčina oddala ju materi (~majkoj[bg]) svojej.
 29 Učeniki jego to čuvši prišli i vzeli tělo jego i položili jego v grobu.
@@ -251,7 +251,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 39 I prikazal jim, daby vsi sědli v grupah na zelenu travu. 
 40 I sěděli po stu i po petdeseti. 
 41 A vzevši pet hlěbov i dvě ryby, gleděl na nebo, blagoslovil i razlomil hlěby, i daval učenikam Svojim, daby kladli je prěd njimi; i dvě ryby razdělil medžu vsimi. 
-42 I jeldi vsi, i nasytili se. 
+42 I jedli vsi, i nasytili se. 
 43 I sobrali dvanadset polnyh košev ostatkov hlěba i ryb.
 44 A tyh, ktori (~koji) jedli, bylo pet tyseč mužev. 
 45 I momentalno poslal svojih učenikov vstupiti v lodku (~čoln, malu lod) i plyvti prěd Njim na drugy brěg, do Betsaidy, poka (~dok[jug],dokato[bg]) On odpusti tolpu.
@@ -262,7 +262,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 50 Ibo (~zatože) vsi Jego viděli i prěstrašili se. A momentalno govoril s njimi i rěkl: Imajte dověrje (~budte odvažni)! To jesm Ja. Ne bojite se.
 51 I vstupil do njih v lodku (~čoln, malu lod), i prěstal větr. I tym věče sami byli začudženi,
 52 ibo (~zatože) ne razuměli togo o hlěbah, zatože jih srdca byli oslěpjene.
-53 I prěplyvši, prišli do zemji Genezaret i pribyli (~došli) do brěga.
+53 I prěplyvši, prišli do zemje Genezaret i pribyli (~došli) do brěga.
 54 I kogda vyšli (~izšli) iz lodky (~čolna, maloj lodi), ljudi momentalno razpoznali Jesusa.
 55 I běgali po cěloj krajině i počeli nositi na ložah hvoryh (~boljnyh) tamo, kde, kako slyšali, byl Jesus.
 56 I kde-nebud prišel do malyh gradov ili (~abo) do sel (~vesij), ili do gradov, kladli hvoryh (~boljnyh) po ulicah i prosili Jego, daby dotknuli jedino (~toliko) kraj odědže (~oblekla[bg]) Jego: a vsi, ktori (~koji) Jego dotknuli, zdravi se stali.
@@ -277,7 +277,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 6 A On rěkl jim: Dobro Izaja o vas, liceměrah, prorokoval, kako jest napisano: Ljud toj čti Mene ustami, no jego srdce jest daleko od Mene.
 7 No naprazdno Mene čtet, učeči naukam i zapovědam ljudskym.
 8 Ibo (~zatože) ostavjajete zapověd Božju i držite se ljudskoj tradicije: umyvanje džbankov i čašek (~kubkov[pl]) i mnogo drugyh věčij (~stvar) tomu podobnyh činite.
-9 I govoril jim: Dobro umějete odvrgnuti zapověd Božju, daby ohraniti svoju tradiciju.
+9 I govoril jim: Dobro umějete odvrgnuti zapověd Božju, daby ohranili svoju tradiciju.
 10 Ibo (~zatože) Mojzes rěkl: Čti otca tvojego i mati (~majku) tvoju. Kto (~koj) klne na otca ili (~abo) mati (~majku), nehaj smrtju umre.
 11 A vy govorite: Jestli člověk rěče otcu ili materi (~majkoj[bg]): To, čim byh mogl tobě pomogti, jest Korban (to jest dar),
 12 to vy uže (~veče) ne dopuščajete jemu ničto učiniti svojemu otcu ili materi (~majkoj[bg]),
@@ -318,7 +318,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 8 I vsi jedli i nasytili se. I sobrali sedm košev ostatkov.
 9 A bylo tyh, ktori (~koji) jedli, okolo četyri tyseči. I odpustil jih.
 10 I momentalno vstupil v lodku (~čoln, malu lod) s učenikami Svojimi, prišel v stranu Dalmanuty.
-11 I prišli fariseji i počeli sporiti s Njim. Htěli (~iskali[bg]) od Njego znamenje iz neba, daby Jego pokušati.
+11 I prišli fariseji i počeli sporiti s Njim. Htěli (~iskali[bg]) od Njego znamenje iz neba, daby Jego pokušali.
 12 I vozdyhavši v duhu, rěkl: Čemu to pokoljenje išče znamenja? Zapravdu govorju vam, nijedno znamenje ne bude dano tomu pokoljenju.
 13 I odpustivši jih, snova vstupil do lodky (~čolna, maloj lodi) i odplyvl na drugy brěg.
 14 I zabezpametili vzeti hlěba so soboju, iměli jedino jedin hlěb v lodkě (~čolnu, maloj lodi).
@@ -456,7 +456,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 
 ## Razděl 11
 
-1 I kogdy byli blizko Jerusalemu i Betaniji, pri Olivnoj Gorě, poslal dvoh iz Svojih učenikov
+1 I kogdy byli blizko Jerusalema i Betanije, pri Olivnoj Gorě, poslal dvoh iz Svojih učenikov
 2 i rěkl jim: Idite do sela, ktoro (~koje) jest prěd vami, a kogdy vojdete do sela, momentalno najdete privezano žrěbe (~osle, mladogo osla), na ktorom (~kojem) nikto iz ljudij ješče ne sěděl. Odvežite je i privedite!
 3 I jestli by vam kto (~koj) rěkl: Čto činite? Govorite, da (~že) jego Gospod potrěbuje, a momentalno je tu pusti.
 4 I odševši, našli žrěbe (~osle) privezano vně doma prěd dverami (~vratami) na razputju (~kde se shodet dvě stežky) i odvezali je.
@@ -468,12 +468,12 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 10 Blagoslovjeno Kraljevstvo otca našego Davida, ktoro (~koje) prihodi. Hosanna na vyšinah!
 11 I vstupil v Jerusalem do svetilišča, i obgleděl vse, kogdy už (~veče) večerna časina byla, vyšel (~izšel) do Betanije s dvanadsetju.
 12 I zautra, kogdy izšli iz Betanije, On byl gladny.
-13 I viděl iz daleka figovo drěvo s listami, prišel, daby se dověděti (~doznati), či (~li) by mogl něčto na njem najdti. I prišel do njego, ničego ne našel než (~nego[jug],otkolkoto[bg]) listy, ibo (~zatože) ne byl čas (~vrěme) na figy.
+13 I viděl iz daleka figovo drěvo s listami, prišel, daby se dověděl (~doznati), či (~li) by mogl něčto na njem najdti. I prišel do njego, ničego ne našel než (~nego[jug],otkolkoto[bg]) listy, ibo (~zatože) ne byl čas (~vrěme) na figy.
 14 I odgovarjajuči, rěkl jemu: Nehaj nikto od nyně na věky ne je ploda od tebe. I slyšali učeniki Jego.
 15 I prišli do Jerusalema. I vstupil v svetilišče, počel (~načel) izganjati tyh, ktori (~koji) prodavali i kupovali v svetilišču. I provrgnul stoly tyh, ktori (~koji) měnjali pěnezy (~monety), i lavky (~klupy[jug],skamejky[bg]) tyh, ktori (~koji) prodavali golubov,
 16 i ne dopustil, daby někto nesl posudu črěz (~prěz) svetilišče.
 17 I učil jih i govoril jim: Či (~li) ne jest napisano, da (~že) Moj dom bude nazvany domom molitvy dlja vsih narodov? A vy jeste učinili jego jamoju razbojnikov.
-18 Uslyšavši to, glavni kaplani i učeni v Pismu iskali, kako by Jego ubiti. Bojali se Jego, zatože (~ibo) cěla tolpa (~množstvo ljudij) se divila Jego učenju.
+18 Uslyšavši to, glavni kaplani i učeni v Pismu iskali, kako by Jego ubili. Bojali se Jego, zatože (~ibo) cěla tolpa (~množstvo ljudij) se divila Jego učenju.
 19 A večerom izhodil iz grada (~města[cz,sk]).
 20 A rano, iduči mimo (~pokraj[bg]), viděli, da (~že) drěvo figovo izsohnulo od korenjev.
 21 I Petr pripomněl sobě, rěkl Jemu: Rabbi, gledaj, drěvo figovo, ktoro (~koje) jesi proklel, izsohnulo.
@@ -523,7 +523,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 29 A Jesus jemu odgovoril: Prva iz vsih zapovědij jest: Slušaj, Izraelu! Gospodin, Bog tvoj, jest jediny Bog.
 30 a budeš ljubiti Gospodina Boga tvojego iz cělogo srdca tvojego i iz cěloj duše tvojej, i iz cělogo umysla tvojego, i iz cěloj sily tvojej. To jest prva zapověd.
 31 Druga jest tomu podobna: Budeš ljubiti bližnjego svojego kako samogo sebe. Ne ima inoj (~drugoj) zapovědi večšej od tyh dvoh.
-32 I rěkl Jemu učeny v Pismu: Dobro, Učitelju, zapravdu Jesi pověděl (~govoril), da (~že) jedin jest Bog, i ne ima inogo (~drugogo) kromě (~osven[bg],osim[srbcr],oprócz[pl]) Jego.
+32 I rěkl Jemu učeny v Pismu: Dobro, Učitelju, zapravdu Jesi pověděl (~govoril), da (~že) jedin jest Bog, i ne ima inogo (~drugogo) kromě (~osven[bg],osim[srbcr],oprócz[pl]) Njego.
 33 I ljubiti Jego iz cělogo srdca, iz cělogo uma, iz cěloj duše i iz cěloj sily, i ljubiti bližnjego kako samogo sebe jest važnějše od vsih žrtv, ktore (~koje) palet v cělosti, i vsih drugyh žrtv.
 34 A viděvši Jesus, da (~že) razumno odgovoril, rěkl jemu: Nedaleko jesi od Kraljevstva Božjego. I ne směl Jego už (~veče) nikto pytati.
 35 A Jesus učil v svetilišču i govoril: Kako govoret učeni v Pismu, da (~že) Hristos jest Syn Davida?
@@ -673,7 +673,7 @@ On sěděl oblěčeny i byl pri zdravom razumu. I oni se prěstrašili.
 17 I oděli (~oblekli[bg]) Jego v purpur, i položili na Njego koronu iz trna, ktoru (~koju) spletli.
 18 I počeli Jego pozdravjati: Vitaj, kralju židovsky (~jevrejsky)!
 19 I bili Jego glavu trstinoju, i pljuvali na Njego, a padajuči na kolěna, klanjali se Jemu.
-20 A kogdy se iz Njego smějali, sjeli iz Njego purpur i oděli (~oblekli[bg]) Jego v Jego odědžu (~obleklo[bg]). I izvedli Jego, daby Jego ukrižovati (~razpeti na križu).
+20 A kogdy se iz Njego smějali, sjeli iz Njego purpur i oděli (~oblekli[bg]) Jego v Jego odědžu (~obleklo[bg]). I izvedli Jego, daby Jego ukrižovali (~razpeti na križu).
 21 I prinudili někakogo mimo (~pokraj[bg]) idučego, Simona iz Kireny, idučego iz sela, otca Aleksandra i Rufa, daby nesl Jego križ.
 22 I privedli Jego na město Golgota, čto znači město čerepa (~czaszki[pl],čerepu[uk]).
 23 I davali Jemu piti vino s mirroju. I ne vzel.
